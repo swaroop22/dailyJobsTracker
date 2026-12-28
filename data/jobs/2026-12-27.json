@@ -14,7 +14,7 @@
   "dedupe_key": "cheap sweep|senior software engineer|remote",
   "date_posted": "2026-12-27",
   "first_seen_at": "2026-12-28T03:55:14Z",
-  "last_seen_at": "2026-12-28T03:55:14Z",
+  "last_seen_at": "2026-12-28T04:12:39Z",
   "sources": [
    {
     "platform": "Indeed",
@@ -38,7 +38,7 @@
   "dedupe_key": "medical mutual of ohio|software developer ai transformation|cleveland oh",
   "date_posted": "2026-12-27",
   "first_seen_at": "2026-12-28T03:55:14Z",
-  "last_seen_at": "2026-12-28T03:55:14Z",
+  "last_seen_at": "2026-12-28T04:12:39Z",
   "sources": [
    {
     "platform": "Indeed",
@@ -62,7 +62,7 @@
   "dedupe_key": "clera|mid level machine learning engineer|san francisco ca",
   "date_posted": "2026-12-27",
   "first_seen_at": "2026-12-28T03:55:14Z",
-  "last_seen_at": "2026-12-28T03:55:14Z",
+  "last_seen_at": "2026-12-28T04:12:39Z",
   "sources": [
    {
     "platform": "Indeed",
@@ -86,7 +86,7 @@
   "dedupe_key": "base 2 solutions|systems engineer 3 ai focused|annapolis junction md",
   "date_posted": "2026-12-27",
   "first_seen_at": "2026-12-28T03:55:14Z",
-  "last_seen_at": "2026-12-28T03:55:14Z",
+  "last_seen_at": "2026-12-28T04:12:39Z",
   "sources": [
    {
     "platform": "Indeed",
@@ -110,7 +110,7 @@
   "dedupe_key": "smithers group|senior data engineer|fairlawn oh",
   "date_posted": "2026-12-27",
   "first_seen_at": "2026-12-28T03:55:14Z",
-  "last_seen_at": "2026-12-28T03:55:14Z",
+  "last_seen_at": "2026-12-28T04:12:39Z",
   "sources": [
    {
     "platform": "Indeed",
@@ -134,11 +134,16 @@
   "dedupe_key": "guidehouse|java full stack engineer|bethesda md",
   "date_posted": "2026-12-27",
   "first_seen_at": "2026-12-28T03:55:14Z",
-  "last_seen_at": "2026-12-28T03:55:14Z",
+  "last_seen_at": "2026-12-28T04:13:15Z",
   "sources": [
    {
     "platform": "Indeed",
     "url": "https://www.indeed.com/viewjob?jk=c06e7147188f96f2",
+    "seen_day": "2026-12-27"
+   },
+   {
+    "platform": "LinkedIn",
+    "url": "https://www.linkedin.com/jobs/view/4506654824",
     "seen_day": "2026-12-27"
    }
   ]
@@ -158,7 +163,7 @@
   "dedupe_key": "guidehouse|software developers|mclean va",
   "date_posted": "2026-12-27",
   "first_seen_at": "2026-12-28T03:55:14Z",
-  "last_seen_at": "2026-12-28T03:55:14Z",
+  "last_seen_at": "2026-12-28T04:12:39Z",
   "sources": [
    {
     "platform": "Indeed",
@@ -182,7 +187,7 @@
   "dedupe_key": "guidehouse|full stack developer with cloud and devops experience|bethesda md",
   "date_posted": "2026-12-27",
   "first_seen_at": "2026-12-28T03:55:14Z",
-  "last_seen_at": "2026-12-28T03:55:14Z",
+  "last_seen_at": "2026-12-28T04:12:39Z",
   "sources": [
    {
     "platform": "Indeed",
@@ -206,7 +211,7 @@
   "dedupe_key": "guidehouse|journeyman appian developer|san antonio tx",
   "date_posted": "2026-12-27",
   "first_seen_at": "2026-12-28T03:55:14Z",
-  "last_seen_at": "2026-12-28T03:55:14Z",
+  "last_seen_at": "2026-12-28T04:12:39Z",
   "sources": [
    {
     "platform": "Indeed",
@@ -230,7 +235,7 @@
   "dedupe_key": "guidehouse|senior appian developer|washington dc",
   "date_posted": "2026-12-27",
   "first_seen_at": "2026-12-28T03:55:14Z",
-  "last_seen_at": "2026-12-28T03:55:14Z",
+  "last_seen_at": "2026-12-28T04:12:39Z",
   "sources": [
    {
     "platform": "Indeed",
@@ -254,7 +259,7 @@
   "dedupe_key": "prescient edge|junior software developer|mclean va",
   "date_posted": "2026-12-27",
   "first_seen_at": "2026-12-28T03:55:14Z",
-  "last_seen_at": "2026-12-28T03:55:14Z",
+  "last_seen_at": "2026-12-28T04:12:39Z",
   "sources": [
    {
     "platform": "Indeed",
@@ -278,7 +283,7 @@
   "dedupe_key": "xylo consulting|senior software engineer|neptune city nj",
   "date_posted": "2026-12-27",
   "first_seen_at": "2026-12-28T03:55:14Z",
-  "last_seen_at": "2026-12-28T03:55:14Z",
+  "last_seen_at": "2026-12-28T04:12:39Z",
   "sources": [
    {
     "platform": "Indeed",
@@ -302,7 +307,7 @@
   "dedupe_key": "jpmorganchase|full stack react software engineer iii|jersey city nj",
   "date_posted": "2026-12-27",
   "first_seen_at": "2026-12-28T03:55:14Z",
-  "last_seen_at": "2026-12-28T03:55:14Z",
+  "last_seen_at": "2026-12-28T04:12:39Z",
   "sources": [
    {
     "platform": "Indeed",
@@ -326,7 +331,7 @@
   "dedupe_key": "planetary science institute|web developer and site administrator|tucson az",
   "date_posted": "2026-12-27",
   "first_seen_at": "2026-12-28T03:55:14Z",
-  "last_seen_at": "2026-12-28T03:55:14Z",
+  "last_seen_at": "2026-12-28T04:12:39Z",
   "sources": [
    {
     "platform": "Indeed",
@@ -350,7 +355,7 @@
   "dedupe_key": "visual soft|senior software developer top secret fully onsite|huntsville al",
   "date_posted": "2026-12-27",
   "first_seen_at": "2026-12-28T03:55:14Z",
-  "last_seen_at": "2026-12-28T03:55:14Z",
+  "last_seen_at": "2026-12-28T04:12:39Z",
   "sources": [
    {
     "platform": "Indeed",
@@ -374,7 +379,7 @@
   "dedupe_key": "base 2 solutions|software web developer|dayton oh",
   "date_posted": "2026-12-27",
   "first_seen_at": "2026-12-28T03:55:14Z",
-  "last_seen_at": "2026-12-28T03:55:14Z",
+  "last_seen_at": "2026-12-28T04:12:39Z",
   "sources": [
    {
     "platform": "Indeed",
@@ -398,7 +403,7 @@
   "dedupe_key": "avero|qa engineer software|elkhart in",
   "date_posted": "2026-12-27",
   "first_seen_at": "2026-12-28T03:55:14Z",
-  "last_seen_at": "2026-12-28T03:55:14Z",
+  "last_seen_at": "2026-12-28T04:12:39Z",
   "sources": [
    {
     "platform": "Indeed",
@@ -422,7 +427,7 @@
   "dedupe_key": "clera|full stack software engineer reinforcement learning|san francisco ca",
   "date_posted": "2026-12-27",
   "first_seen_at": "2026-12-28T03:55:14Z",
-  "last_seen_at": "2026-12-28T03:55:14Z",
+  "last_seen_at": "2026-12-28T04:12:39Z",
   "sources": [
    {
     "platform": "Indeed",
@@ -446,7 +451,7 @@
   "dedupe_key": "caddis solutions|senior software engineer|annapolis junction md",
   "date_posted": "2026-12-27",
   "first_seen_at": "2026-12-28T03:55:14Z",
-  "last_seen_at": "2026-12-28T03:55:14Z",
+  "last_seen_at": "2026-12-28T04:12:39Z",
   "sources": [
    {
     "platform": "Indeed",
@@ -470,7 +475,7 @@
   "dedupe_key": "caddis solutions|senior software integration engineer|annapolis junction md",
   "date_posted": "2026-12-27",
   "first_seen_at": "2026-12-28T03:55:14Z",
-  "last_seen_at": "2026-12-28T03:55:14Z",
+  "last_seen_at": "2026-12-28T04:12:39Z",
   "sources": [
    {
     "platform": "Indeed",
@@ -494,7 +499,7 @@
   "dedupe_key": "q2ebanking|senior software engineer in test|austin tx",
   "date_posted": "2026-12-27",
   "first_seen_at": "2026-12-28T03:55:14Z",
-  "last_seen_at": "2026-12-28T03:55:14Z",
+  "last_seen_at": "2026-12-28T04:12:39Z",
   "sources": [
    {
     "platform": "Indeed",
@@ -518,7 +523,7 @@
   "dedupe_key": "the realreal|salesforce administrator|bellflower ca",
   "date_posted": "2026-12-27",
   "first_seen_at": "2026-12-28T03:55:14Z",
-  "last_seen_at": "2026-12-28T03:55:14Z",
+  "last_seen_at": "2026-12-28T04:12:39Z",
   "sources": [
    {
     "platform": "Indeed",
@@ -542,7 +547,7 @@
   "dedupe_key": "clera|cto technical lead|austin tx",
   "date_posted": "2026-12-27",
   "first_seen_at": "2026-12-28T03:55:14Z",
-  "last_seen_at": "2026-12-28T03:55:14Z",
+  "last_seen_at": "2026-12-28T04:12:39Z",
   "sources": [
    {
     "platform": "Indeed",
@@ -566,7 +571,7 @@
   "dedupe_key": "torus|network engineer ii|salt lake city ut",
   "date_posted": "2026-12-27",
   "first_seen_at": "2026-12-28T03:55:14Z",
-  "last_seen_at": "2026-12-28T03:55:14Z",
+  "last_seen_at": "2026-12-28T04:12:39Z",
   "sources": [
    {
     "platform": "Indeed",
@@ -590,7 +595,7 @@
   "dedupe_key": "high performance technologies inc hptech|senior pavement engineer|mclean va",
   "date_posted": "2026-12-27",
   "first_seen_at": "2026-12-28T03:55:14Z",
-  "last_seen_at": "2026-12-28T03:55:14Z",
+  "last_seen_at": "2026-12-28T04:12:39Z",
   "sources": [
    {
     "platform": "Indeed",
@@ -614,7 +619,7 @@
   "dedupe_key": "high performance technologies inc hptech|senior database engineer|mclean va",
   "date_posted": "2026-12-27",
   "first_seen_at": "2026-12-28T03:55:14Z",
-  "last_seen_at": "2026-12-28T03:55:14Z",
+  "last_seen_at": "2026-12-28T04:12:39Z",
   "sources": [
    {
     "platform": "Indeed",
@@ -638,7 +643,7 @@
   "dedupe_key": "bae systems usa|cyber architect|hudson nh",
   "date_posted": "2026-12-27",
   "first_seen_at": "2026-12-28T03:55:14Z",
-  "last_seen_at": "2026-12-28T03:55:14Z",
+  "last_seen_at": "2026-12-28T04:12:39Z",
   "sources": [
    {
     "platform": "Indeed",
@@ -662,7 +667,7 @@
   "dedupe_key": "ancile|junior ai engineer|dallas tx",
   "date_posted": "2026-12-27",
   "first_seen_at": "2026-12-28T03:55:14Z",
-  "last_seen_at": "2026-12-28T03:55:14Z",
+  "last_seen_at": "2026-12-28T04:13:15Z",
   "sources": [
    {
     "platform": "LinkedIn",
@@ -686,7 +691,7 @@
   "dedupe_key": "thomson reuters|senior machine learning engineer nlp llm|brooklyn ny",
   "date_posted": "2026-12-27",
   "first_seen_at": "2026-12-28T03:55:14Z",
-  "last_seen_at": "2026-12-28T03:55:14Z",
+  "last_seen_at": "2026-12-28T04:13:15Z",
   "sources": [
    {
     "platform": "LinkedIn",
@@ -710,7 +715,7 @@
   "dedupe_key": "deloitte|senior agentic ai engineer healthcare ai|miami fl",
   "date_posted": "2026-12-27",
   "first_seen_at": "2026-12-28T03:55:14Z",
-  "last_seen_at": "2026-12-28T03:55:14Z",
+  "last_seen_at": "2026-12-28T04:13:15Z",
   "sources": [
    {
     "platform": "LinkedIn",
@@ -734,7 +739,7 @@
   "dedupe_key": "deloitte|senior agentic ai engineer healthcare ai|greater sacramento",
   "date_posted": "2026-12-27",
   "first_seen_at": "2026-12-28T03:55:14Z",
-  "last_seen_at": "2026-12-28T03:55:14Z",
+  "last_seen_at": "2026-12-28T04:13:15Z",
   "sources": [
    {
     "platform": "LinkedIn",
@@ -758,7 +763,7 @@
   "dedupe_key": "thomson reuters|senior machine learning engineer nlp llm|frisco tx",
   "date_posted": "2026-12-27",
   "first_seen_at": "2026-12-28T03:55:14Z",
-  "last_seen_at": "2026-12-28T03:55:14Z",
+  "last_seen_at": "2026-12-28T04:13:15Z",
   "sources": [
    {
     "platform": "LinkedIn",
@@ -782,7 +787,7 @@
   "dedupe_key": "plenful|senior machine learning engineer|san francisco bay area",
   "date_posted": "2026-12-27",
   "first_seen_at": "2026-12-28T03:55:14Z",
-  "last_seen_at": "2026-12-28T03:55:14Z",
+  "last_seen_at": "2026-12-28T04:13:15Z",
   "sources": [
    {
     "platform": "LinkedIn",
@@ -806,7 +811,7 @@
   "dedupe_key": "ahold delhaize usa|ai ml engineer iii enterprise ai|quincy ma",
   "date_posted": "2026-12-27",
   "first_seen_at": "2026-12-28T03:55:14Z",
-  "last_seen_at": "2026-12-28T03:55:14Z",
+  "last_seen_at": "2026-12-28T04:13:15Z",
   "sources": [
    {
     "platform": "LinkedIn",
@@ -830,7 +835,7 @@
   "dedupe_key": "evlo ai|llm genai engineer|austin tx",
   "date_posted": "2026-12-27",
   "first_seen_at": "2026-12-28T03:55:14Z",
-  "last_seen_at": "2026-12-28T03:55:14Z",
+  "last_seen_at": "2026-12-28T04:13:15Z",
   "sources": [
    {
     "platform": "LinkedIn",
@@ -854,7 +859,7 @@
   "dedupe_key": "scale|machine learning engineer public sector|honolulu hi",
   "date_posted": "2026-12-27",
   "first_seen_at": "2026-12-28T03:55:14Z",
-  "last_seen_at": "2026-12-28T03:55:14Z",
+  "last_seen_at": "2026-12-28T04:13:15Z",
   "sources": [
    {
     "platform": "LinkedIn",
@@ -878,7 +883,7 @@
   "dedupe_key": "booz allen hamilton|software data engineer|honolulu hi",
   "date_posted": "2026-12-27",
   "first_seen_at": "2026-12-28T03:55:14Z",
-  "last_seen_at": "2026-12-28T03:55:14Z",
+  "last_seen_at": "2026-12-28T04:13:15Z",
   "sources": [
    {
     "platform": "LinkedIn",
@@ -902,7 +907,7 @@
   "dedupe_key": "deloitte|data engineer ii|mclean va",
   "date_posted": "2026-12-27",
   "first_seen_at": "2026-12-28T03:55:14Z",
-  "last_seen_at": "2026-12-28T03:55:14Z",
+  "last_seen_at": "2026-12-28T04:13:15Z",
   "sources": [
    {
     "platform": "LinkedIn",
@@ -926,7 +931,7 @@
   "dedupe_key": "plaid|senior data engineer|greater seattle area",
   "date_posted": "2026-12-27",
   "first_seen_at": "2026-12-28T03:55:14Z",
-  "last_seen_at": "2026-12-28T03:55:14Z",
+  "last_seen_at": "2026-12-28T04:13:15Z",
   "sources": [
    {
     "platform": "LinkedIn",
@@ -950,7 +955,7 @@
   "dedupe_key": "superhuman|data engineer foundations|seattle wa",
   "date_posted": "2026-12-27",
   "first_seen_at": "2026-12-28T03:55:14Z",
-  "last_seen_at": "2026-12-28T03:55:14Z",
+  "last_seen_at": "2026-12-28T04:13:15Z",
   "sources": [
    {
     "platform": "LinkedIn",
@@ -974,7 +979,7 @@
   "dedupe_key": "vertiv|data engineer cloud ai|westerville oh",
   "date_posted": "2026-12-27",
   "first_seen_at": "2026-12-28T03:55:14Z",
-  "last_seen_at": "2026-12-28T03:55:14Z",
+  "last_seen_at": "2026-12-28T04:13:15Z",
   "sources": [
    {
     "platform": "LinkedIn",
@@ -998,7 +1003,7 @@
   "dedupe_key": "church and dwight|data engineer|ewing nj",
   "date_posted": "2026-12-27",
   "first_seen_at": "2026-12-28T03:55:14Z",
-  "last_seen_at": "2026-12-28T03:55:14Z",
+  "last_seen_at": "2026-12-28T04:13:15Z",
   "sources": [
    {
     "platform": "LinkedIn",
@@ -1022,7 +1027,7 @@
   "dedupe_key": "superhuman|data engineer foundations|san francisco ca",
   "date_posted": "2026-12-27",
   "first_seen_at": "2026-12-28T03:55:14Z",
-  "last_seen_at": "2026-12-28T03:55:14Z",
+  "last_seen_at": "2026-12-28T04:13:15Z",
   "sources": [
    {
     "platform": "LinkedIn",
@@ -1046,7 +1051,7 @@
   "dedupe_key": "havi|data engineer|chicago il",
   "date_posted": "2026-12-27",
   "first_seen_at": "2026-12-28T03:55:14Z",
-  "last_seen_at": "2026-12-28T03:55:14Z",
+  "last_seen_at": "2026-12-28T04:13:15Z",
   "sources": [
    {
     "platform": "LinkedIn",
@@ -1070,7 +1075,7 @@
   "dedupe_key": "evlo ai|data engineer|minneapolis mn",
   "date_posted": "2026-12-27",
   "first_seen_at": "2026-12-28T03:55:14Z",
-  "last_seen_at": "2026-12-28T03:55:14Z",
+  "last_seen_at": "2026-12-28T04:13:15Z",
   "sources": [
    {
     "platform": "LinkedIn",
@@ -1094,7 +1099,7 @@
   "dedupe_key": "saic|data engineer|washington dc",
   "date_posted": "2026-12-27",
   "first_seen_at": "2026-12-28T03:55:14Z",
-  "last_seen_at": "2026-12-28T03:55:14Z",
+  "last_seen_at": "2026-12-28T04:13:15Z",
   "sources": [
    {
     "platform": "LinkedIn",
@@ -1118,7 +1123,7 @@
   "dedupe_key": "synechron|core java developer with project experience in fixed income|new york ny",
   "date_posted": "2026-12-27",
   "first_seen_at": "2026-12-28T03:55:14Z",
-  "last_seen_at": "2026-12-28T03:55:14Z",
+  "last_seen_at": "2026-12-28T04:13:15Z",
   "sources": [
    {
     "platform": "LinkedIn",
@@ -1142,7 +1147,7 @@
   "dedupe_key": "synechron|java microservices engineer flexcube obpm and corporate banking|new york ny",
   "date_posted": "2026-12-27",
   "first_seen_at": "2026-12-28T03:55:14Z",
-  "last_seen_at": "2026-12-28T03:55:14Z",
+  "last_seen_at": "2026-12-28T04:13:15Z",
   "sources": [
    {
     "platform": "LinkedIn",
@@ -1166,7 +1171,7 @@
   "dedupe_key": "jpmorganchase|software engineer iii java aws kafka|tampa fl",
   "date_posted": "2026-12-27",
   "first_seen_at": "2026-12-28T03:55:14Z",
-  "last_seen_at": "2026-12-28T03:55:14Z",
+  "last_seen_at": "2026-12-28T04:13:15Z",
   "sources": [
    {
     "platform": "LinkedIn",
@@ -1190,7 +1195,7 @@
   "dedupe_key": "enterprise mobility|senior software engineer java|st louis mo",
   "date_posted": "2026-12-27",
   "first_seen_at": "2026-12-28T03:55:14Z",
-  "last_seen_at": "2026-12-28T03:55:14Z",
+  "last_seen_at": "2026-12-28T04:13:15Z",
   "sources": [
    {
     "platform": "LinkedIn",
@@ -1214,7 +1219,7 @@
   "dedupe_key": "conduent|java developer|atlanta ga",
   "date_posted": "2026-12-27",
   "first_seen_at": "2026-12-28T03:55:14Z",
-  "last_seen_at": "2026-12-28T03:55:14Z",
+  "last_seen_at": "2026-12-28T04:13:15Z",
   "sources": [
    {
     "platform": "LinkedIn",
@@ -1238,7 +1243,7 @@
   "dedupe_key": "synechron|python developer|charlotte nc",
   "date_posted": "2026-12-27",
   "first_seen_at": "2026-12-28T03:55:14Z",
-  "last_seen_at": "2026-12-28T03:55:14Z",
+  "last_seen_at": "2026-12-28T04:13:15Z",
   "sources": [
    {
     "platform": "LinkedIn",
@@ -1262,7 +1267,7 @@
   "dedupe_key": "ccc intelligent solutions|senior software engineer python ai insurance saas|new york ny",
   "date_posted": "2026-12-27",
   "first_seen_at": "2026-12-28T03:55:14Z",
-  "last_seen_at": "2026-12-28T03:55:14Z",
+  "last_seen_at": "2026-12-28T04:13:15Z",
   "sources": [
    {
     "platform": "LinkedIn",
@@ -1286,7 +1291,7 @@
   "dedupe_key": "jpmorganchase|senior lead software engineer python ai llm|plano tx",
   "date_posted": "2026-12-27",
   "first_seen_at": "2026-12-28T03:55:14Z",
-  "last_seen_at": "2026-12-28T03:55:14Z",
+  "last_seen_at": "2026-12-28T04:13:15Z",
   "sources": [
    {
     "platform": "LinkedIn",
@@ -1310,7 +1315,7 @@
   "dedupe_key": "disney experiences|lead software engineer java ai|orlando fl",
   "date_posted": "2026-12-27",
   "first_seen_at": "2026-12-28T03:55:16Z",
-  "last_seen_at": "2026-12-28T03:55:16Z",
+  "last_seen_at": "2026-12-28T04:12:47Z",
   "sources": [
    {
     "platform": "Dice",
@@ -1334,7 +1339,7 @@
   "dedupe_key": "disney entertainment and espn product and technology|senior machine learning engineering manager ad platforms|seattle wa",
   "date_posted": "2026-12-27",
   "first_seen_at": "2026-12-28T03:55:16Z",
-  "last_seen_at": "2026-12-28T03:55:16Z",
+  "last_seen_at": "2026-12-28T04:12:47Z",
   "sources": [
    {
     "platform": "Dice",
@@ -1358,7 +1363,7 @@
   "dedupe_key": "disney entertainment and espn product and technology|manager machine learning engineering ad platforms|seattle wa",
   "date_posted": "2026-12-27",
   "first_seen_at": "2026-12-28T03:55:16Z",
-  "last_seen_at": "2026-12-28T03:55:16Z",
+  "last_seen_at": "2026-12-28T04:12:47Z",
   "sources": [
    {
     "platform": "Dice",
@@ -1382,7 +1387,7 @@
   "dedupe_key": "dell|senior principal software engineer agentic ai development it|round rock tx",
   "date_posted": "2026-12-27",
   "first_seen_at": "2026-12-28T03:55:16Z",
-  "last_seen_at": "2026-12-28T03:55:16Z",
+  "last_seen_at": "2026-12-28T04:12:47Z",
   "sources": [
    {
     "platform": "Dice",
@@ -1406,7 +1411,7 @@
   "dedupe_key": "dell|principal ai pc performance architect|austin tx",
   "date_posted": "2026-12-27",
   "first_seen_at": "2026-12-28T03:55:16Z",
-  "last_seen_at": "2026-12-28T03:55:16Z",
+  "last_seen_at": "2026-12-28T04:12:47Z",
   "sources": [
    {
     "platform": "Dice",
@@ -1430,7 +1435,7 @@
   "dedupe_key": "jpmorgan chase and|senior lead software engineer java ai|jersey city nj",
   "date_posted": "2026-12-27",
   "first_seen_at": "2026-12-28T03:55:16Z",
-  "last_seen_at": "2026-12-28T03:55:16Z",
+  "last_seen_at": "2026-12-28T04:12:47Z",
   "sources": [
    {
     "platform": "Dice",
@@ -1454,7 +1459,7 @@
   "dedupe_key": "jpmorgan chase and|software engineer iii java springboot and ai|tampa fl",
   "date_posted": "2026-12-27",
   "first_seen_at": "2026-12-28T03:55:16Z",
-  "last_seen_at": "2026-12-28T03:55:16Z",
+  "last_seen_at": "2026-12-28T04:12:47Z",
   "sources": [
    {
     "platform": "Dice",
@@ -1478,7 +1483,7 @@
   "dedupe_key": "colgate palmolive|ai product engineer|piscataway nj",
   "date_posted": "2026-12-27",
   "first_seen_at": "2026-12-28T03:55:16Z",
-  "last_seen_at": "2026-12-28T03:55:16Z",
+  "last_seen_at": "2026-12-28T04:12:47Z",
   "sources": [
    {
     "platform": "Dice",
@@ -1502,7 +1507,7 @@
   "dedupe_key": "vanguard|lead ai engineer|charlotte nc",
   "date_posted": "2026-12-27",
   "first_seen_at": "2026-12-28T03:55:16Z",
-  "last_seen_at": "2026-12-28T03:55:16Z",
+  "last_seen_at": "2026-12-28T04:12:47Z",
   "sources": [
    {
     "platform": "Dice",
@@ -1526,7 +1531,7 @@
   "dedupe_key": "vanguard|ai engineer|charlotte nc",
   "date_posted": "2026-12-27",
   "first_seen_at": "2026-12-28T03:55:16Z",
-  "last_seen_at": "2026-12-28T03:55:16Z",
+  "last_seen_at": "2026-12-28T04:12:47Z",
   "sources": [
    {
     "platform": "Dice",
@@ -1550,7 +1555,7 @@
   "dedupe_key": "dataannotation|ux engineer part time work from home ai trainer|stow ma",
   "date_posted": "2026-12-27",
   "first_seen_at": "2026-12-28T03:55:16Z",
-  "last_seen_at": "2026-12-28T03:55:16Z",
+  "last_seen_at": "2026-12-28T04:12:47Z",
   "sources": [
    {
     "platform": "Dice",
@@ -1574,7 +1579,7 @@
   "dedupe_key": "dataannotation|ux engineer part time work from home ai trainer|wasilla ak",
   "date_posted": "2026-12-27",
   "first_seen_at": "2026-12-28T03:55:16Z",
-  "last_seen_at": "2026-12-28T03:55:16Z",
+  "last_seen_at": "2026-12-28T04:12:47Z",
   "sources": [
    {
     "platform": "Dice",
@@ -1598,7 +1603,7 @@
   "dedupe_key": "dataannotation|ux engineer part time work from home ai trainer|kodiak ak",
   "date_posted": "2026-12-27",
   "first_seen_at": "2026-12-28T03:55:16Z",
-  "last_seen_at": "2026-12-28T03:55:16Z",
+  "last_seen_at": "2026-12-28T04:12:47Z",
   "sources": [
    {
     "platform": "Dice",
@@ -1622,7 +1627,7 @@
   "dedupe_key": "dataannotation|ux engineer part time work from home ai trainer|roanoke tx",
   "date_posted": "2026-12-27",
   "first_seen_at": "2026-12-28T03:55:16Z",
-  "last_seen_at": "2026-12-28T03:55:16Z",
+  "last_seen_at": "2026-12-28T04:12:47Z",
   "sources": [
    {
     "platform": "Dice",
@@ -1646,7 +1651,7 @@
   "dedupe_key": "dataannotation|ux engineer part time work from home ai trainer|south san francisco ca",
   "date_posted": "2026-12-27",
   "first_seen_at": "2026-12-28T03:55:16Z",
-  "last_seen_at": "2026-12-28T03:55:16Z",
+  "last_seen_at": "2026-12-28T04:12:47Z",
   "sources": [
    {
     "platform": "Dice",
@@ -1670,7 +1675,7 @@
   "dedupe_key": "dataannotation|ux engineer part time work from home ai trainer|juneau ak",
   "date_posted": "2026-12-27",
   "first_seen_at": "2026-12-28T03:55:16Z",
-  "last_seen_at": "2026-12-28T03:55:16Z",
+  "last_seen_at": "2026-12-28T04:12:47Z",
   "sources": [
    {
     "platform": "Dice",
@@ -1694,7 +1699,7 @@
   "dedupe_key": "dataannotation|ux engineer part time work from home ai trainer|kingman az",
   "date_posted": "2026-12-27",
   "first_seen_at": "2026-12-28T03:55:16Z",
-  "last_seen_at": "2026-12-28T03:55:16Z",
+  "last_seen_at": "2026-12-28T04:12:47Z",
   "sources": [
    {
     "platform": "Dice",
@@ -1718,7 +1723,7 @@
   "dedupe_key": "dataannotation|ux engineer part time work from home ai trainer|chattanooga tn",
   "date_posted": "2026-12-27",
   "first_seen_at": "2026-12-28T03:55:16Z",
-  "last_seen_at": "2026-12-28T03:55:16Z",
+  "last_seen_at": "2026-12-28T04:12:47Z",
   "sources": [
    {
     "platform": "Dice",
@@ -1742,7 +1747,7 @@
   "dedupe_key": "dataannotation|ux engineer part time work from home ai trainer|brookline ma",
   "date_posted": "2026-12-27",
   "first_seen_at": "2026-12-28T03:55:16Z",
-  "last_seen_at": "2026-12-28T03:55:16Z",
+  "last_seen_at": "2026-12-28T04:12:47Z",
   "sources": [
    {
     "platform": "Dice",
@@ -1766,7 +1771,7 @@
   "dedupe_key": "dataannotation|ux engineer part time work from home ai trainer|bethesda md",
   "date_posted": "2026-12-27",
   "first_seen_at": "2026-12-28T03:55:16Z",
-  "last_seen_at": "2026-12-28T03:55:16Z",
+  "last_seen_at": "2026-12-28T04:12:47Z",
   "sources": [
    {
     "platform": "Dice",
@@ -1790,7 +1795,7 @@
   "dedupe_key": "dataannotation|ux engineer part time work from home ai trainer|charlotte nc",
   "date_posted": "2026-12-27",
   "first_seen_at": "2026-12-28T03:55:16Z",
-  "last_seen_at": "2026-12-28T03:55:16Z",
+  "last_seen_at": "2026-12-28T04:12:47Z",
   "sources": [
    {
     "platform": "Dice",
@@ -1814,7 +1819,7 @@
   "dedupe_key": "dataannotation|ui engineer part time work from home ai trainer|phoenix az",
   "date_posted": "2026-12-27",
   "first_seen_at": "2026-12-28T03:55:16Z",
-  "last_seen_at": "2026-12-28T03:55:16Z",
+  "last_seen_at": "2026-12-28T04:12:47Z",
   "sources": [
    {
     "platform": "Dice",
@@ -1838,7 +1843,7 @@
   "dedupe_key": "dataannotation|ui engineer part time work from home ai trainer|paterson nj",
   "date_posted": "2026-12-27",
   "first_seen_at": "2026-12-28T03:55:16Z",
-  "last_seen_at": "2026-12-28T03:55:16Z",
+  "last_seen_at": "2026-12-28T04:12:47Z",
   "sources": [
    {
     "platform": "Dice",
@@ -1862,7 +1867,7 @@
   "dedupe_key": "dataannotation|ui engineer part time work from home ai trainer|somerville nj",
   "date_posted": "2026-12-27",
   "first_seen_at": "2026-12-28T03:55:16Z",
-  "last_seen_at": "2026-12-28T03:55:16Z",
+  "last_seen_at": "2026-12-28T04:12:47Z",
   "sources": [
    {
     "platform": "Dice",
@@ -1886,7 +1891,7 @@
   "dedupe_key": "dataannotation|ui engineer part time work from home ai trainer|provo ut",
   "date_posted": "2026-12-27",
   "first_seen_at": "2026-12-28T03:55:16Z",
-  "last_seen_at": "2026-12-28T03:55:16Z",
+  "last_seen_at": "2026-12-28T04:12:47Z",
   "sources": [
    {
     "platform": "Dice",
@@ -1910,7 +1915,7 @@
   "dedupe_key": "dataannotation|ui engineer part time work from home ai trainer|princeton nj",
   "date_posted": "2026-12-27",
   "first_seen_at": "2026-12-28T03:55:16Z",
-  "last_seen_at": "2026-12-28T03:55:16Z",
+  "last_seen_at": "2026-12-28T04:12:47Z",
   "sources": [
    {
     "platform": "Dice",
@@ -1934,7 +1939,7 @@
   "dedupe_key": "dataannotation|ui engineer part time work from home ai trainer|northport al",
   "date_posted": "2026-12-27",
   "first_seen_at": "2026-12-28T03:55:16Z",
-  "last_seen_at": "2026-12-28T03:55:16Z",
+  "last_seen_at": "2026-12-28T04:12:47Z",
   "sources": [
    {
     "platform": "Dice",
@@ -1958,7 +1963,7 @@
   "dedupe_key": "dataannotation|ui engineer part time work from home ai trainer|grand forks nd",
   "date_posted": "2026-12-27",
   "first_seen_at": "2026-12-28T03:55:16Z",
-  "last_seen_at": "2026-12-28T03:55:16Z",
+  "last_seen_at": "2026-12-28T04:12:47Z",
   "sources": [
    {
     "platform": "Dice",
@@ -1982,7 +1987,7 @@
   "dedupe_key": "dataannotation|ui engineer part time work from home ai trainer|notre dame in",
   "date_posted": "2026-12-27",
   "first_seen_at": "2026-12-28T03:55:16Z",
-  "last_seen_at": "2026-12-28T03:55:16Z",
+  "last_seen_at": "2026-12-28T04:12:47Z",
   "sources": [
    {
     "platform": "Dice",
@@ -2006,7 +2011,7 @@
   "dedupe_key": "dataannotation|ui engineer part time work from home ai trainer|council bluffs ia",
   "date_posted": "2026-12-27",
   "first_seen_at": "2026-12-28T03:55:16Z",
-  "last_seen_at": "2026-12-28T03:55:16Z",
+  "last_seen_at": "2026-12-28T04:12:47Z",
   "sources": [
    {
     "platform": "Dice",
@@ -2030,7 +2035,7 @@
   "dedupe_key": "dataannotation|ui engineer part time work from home ai trainer|costa mesa ca",
   "date_posted": "2026-12-27",
   "first_seen_at": "2026-12-28T03:55:16Z",
-  "last_seen_at": "2026-12-28T03:55:16Z",
+  "last_seen_at": "2026-12-28T04:12:47Z",
   "sources": [
    {
     "platform": "Dice",
@@ -2054,7 +2059,7 @@
   "dedupe_key": "disney experiences|lead data engineer|celebration fl",
   "date_posted": "2026-12-27",
   "first_seen_at": "2026-12-28T03:55:16Z",
-  "last_seen_at": "2026-12-28T03:55:16Z",
+  "last_seen_at": "2026-12-28T04:12:47Z",
   "sources": [
    {
     "platform": "Dice",
@@ -2078,7 +2083,7 @@
   "dedupe_key": "general dynamics|ncis data engineer active secret clearance|quantico va",
   "date_posted": "2026-12-27",
   "first_seen_at": "2026-12-28T03:55:16Z",
-  "last_seen_at": "2026-12-28T03:55:16Z",
+  "last_seen_at": "2026-12-28T04:12:47Z",
   "sources": [
    {
     "platform": "Dice",
@@ -2102,7 +2107,7 @@
   "dedupe_key": "dataannotation|data software engineer part time work from home ai trainer|west lafayette in",
   "date_posted": "2026-12-27",
   "first_seen_at": "2026-12-28T03:55:16Z",
-  "last_seen_at": "2026-12-28T03:55:16Z",
+  "last_seen_at": "2026-12-28T04:12:47Z",
   "sources": [
    {
     "platform": "Dice",
@@ -2126,7 +2131,7 @@
   "dedupe_key": "dataannotation|data software engineer part time work from home ai trainer|somerville nj",
   "date_posted": "2026-12-27",
   "first_seen_at": "2026-12-28T03:55:16Z",
-  "last_seen_at": "2026-12-28T03:55:16Z",
+  "last_seen_at": "2026-12-28T04:12:47Z",
   "sources": [
    {
     "platform": "Dice",
@@ -2150,7 +2155,7 @@
   "dedupe_key": "dataannotation|data software engineer part time work from home ai trainer|rochester ny",
   "date_posted": "2026-12-27",
   "first_seen_at": "2026-12-28T03:55:16Z",
-  "last_seen_at": "2026-12-28T03:55:16Z",
+  "last_seen_at": "2026-12-28T04:12:47Z",
   "sources": [
    {
     "platform": "Dice",
@@ -2174,7 +2179,7 @@
   "dedupe_key": "dataannotation|data software engineer part time work from home ai trainer|lubbock tx",
   "date_posted": "2026-12-27",
   "first_seen_at": "2026-12-28T03:55:16Z",
-  "last_seen_at": "2026-12-28T03:55:16Z",
+  "last_seen_at": "2026-12-28T04:12:47Z",
   "sources": [
    {
     "platform": "Dice",
@@ -2198,7 +2203,7 @@
   "dedupe_key": "dataannotation|data software engineer part time work from home ai trainer|orange ca",
   "date_posted": "2026-12-27",
   "first_seen_at": "2026-12-28T03:55:16Z",
-  "last_seen_at": "2026-12-28T03:55:16Z",
+  "last_seen_at": "2026-12-28T04:12:47Z",
   "sources": [
    {
     "platform": "Dice",
@@ -2222,7 +2227,7 @@
   "dedupe_key": "dataannotation|data software engineer part time work from home ai trainer|plano tx",
   "date_posted": "2026-12-27",
   "first_seen_at": "2026-12-28T03:55:16Z",
-  "last_seen_at": "2026-12-28T03:55:16Z",
+  "last_seen_at": "2026-12-28T04:12:47Z",
   "sources": [
    {
     "platform": "Dice",
@@ -2246,7 +2251,7 @@
   "dedupe_key": "dataannotation|data software engineer part time work from home ai trainer|menlo park ca",
   "date_posted": "2026-12-27",
   "first_seen_at": "2026-12-28T03:55:16Z",
-  "last_seen_at": "2026-12-28T03:55:16Z",
+  "last_seen_at": "2026-12-28T04:12:47Z",
   "sources": [
    {
     "platform": "Dice",
@@ -2270,7 +2275,7 @@
   "dedupe_key": "dataannotation|data software engineer part time work from home ai trainer|fairhope al",
   "date_posted": "2026-12-27",
   "first_seen_at": "2026-12-28T03:55:16Z",
-  "last_seen_at": "2026-12-28T03:55:16Z",
+  "last_seen_at": "2026-12-28T04:12:47Z",
   "sources": [
    {
     "platform": "Dice",
@@ -2294,7 +2299,7 @@
   "dedupe_key": "dataannotation|data software engineer part time work from home ai trainer|college park md",
   "date_posted": "2026-12-27",
   "first_seen_at": "2026-12-28T03:55:16Z",
-  "last_seen_at": "2026-12-28T03:55:16Z",
+  "last_seen_at": "2026-12-28T04:12:47Z",
   "sources": [
    {
     "platform": "Dice",
@@ -2318,7 +2323,7 @@
   "dedupe_key": "dataannotation|data software engineer part time work from home ai trainer|dearborn mi",
   "date_posted": "2026-12-27",
   "first_seen_at": "2026-12-28T03:55:16Z",
-  "last_seen_at": "2026-12-28T03:55:16Z",
+  "last_seen_at": "2026-12-28T04:12:47Z",
   "sources": [
    {
     "platform": "Dice",
@@ -2342,7 +2347,7 @@
   "dedupe_key": "dataannotation|data software engineer part time work from home ai trainer|woodbridge township nj",
   "date_posted": "2026-12-27",
   "first_seen_at": "2026-12-28T03:55:16Z",
-  "last_seen_at": "2026-12-28T03:55:16Z",
+  "last_seen_at": "2026-12-28T04:12:47Z",
   "sources": [
    {
     "platform": "Dice",
@@ -2366,7 +2371,7 @@
   "dedupe_key": "dataannotation|data software engineer part time work from home ai trainer|bloomfield hills mi",
   "date_posted": "2026-12-27",
   "first_seen_at": "2026-12-28T03:55:16Z",
-  "last_seen_at": "2026-12-28T03:55:16Z",
+  "last_seen_at": "2026-12-28T04:12:47Z",
   "sources": [
    {
     "platform": "Dice",
@@ -2390,7 +2395,7 @@
   "dedupe_key": "bright sol|need capital one candidates data engineer remote|",
   "date_posted": "2026-12-27",
   "first_seen_at": "2026-12-28T03:55:16Z",
-  "last_seen_at": "2026-12-28T03:55:16Z",
+  "last_seen_at": "2026-12-28T04:12:47Z",
   "sources": [
    {
     "platform": "Dice",
@@ -2414,7 +2419,7 @@
   "dedupe_key": "dataannotation|data software engineer part time work from home ai trainer|fort myers fl",
   "date_posted": "2026-12-27",
   "first_seen_at": "2026-12-28T03:55:16Z",
-  "last_seen_at": "2026-12-28T03:55:16Z",
+  "last_seen_at": "2026-12-28T04:12:47Z",
   "sources": [
    {
     "platform": "Dice",
@@ -2438,7 +2443,7 @@
   "dedupe_key": "disney experiences|lead software engineer java backend|bay lake fl",
   "date_posted": "2026-12-27",
   "first_seen_at": "2026-12-28T03:55:16Z",
-  "last_seen_at": "2026-12-28T03:55:16Z",
+  "last_seen_at": "2026-12-28T04:12:47Z",
   "sources": [
    {
     "platform": "Dice",
@@ -2462,7 +2467,7 @@
   "dedupe_key": "jpmorgan chase and|software engineer iii java aws|tampa fl",
   "date_posted": "2026-12-27",
   "first_seen_at": "2026-12-28T03:55:16Z",
-  "last_seen_at": "2026-12-28T03:55:16Z",
+  "last_seen_at": "2026-12-28T04:12:47Z",
   "sources": [
    {
     "platform": "Dice",
@@ -2486,7 +2491,7 @@
   "dedupe_key": "jpmorgan chase and|java aws senior lead software engineer|jersey city nj",
   "date_posted": "2026-12-27",
   "first_seen_at": "2026-12-28T03:55:16Z",
-  "last_seen_at": "2026-12-28T03:55:16Z",
+  "last_seen_at": "2026-12-28T04:12:47Z",
   "sources": [
    {
     "platform": "Dice",
@@ -2510,7 +2515,7 @@
   "dedupe_key": "jpmorgan chase and|java aws lead software engineer|jersey city nj",
   "date_posted": "2026-12-27",
   "first_seen_at": "2026-12-28T03:55:16Z",
-  "last_seen_at": "2026-12-28T03:55:16Z",
+  "last_seen_at": "2026-12-28T04:12:47Z",
   "sources": [
    {
     "platform": "Dice",
@@ -2534,7 +2539,7 @@
   "dedupe_key": "jpmorgan chase and|backend software engineer iii java springboot|chicago il",
   "date_posted": "2026-12-27",
   "first_seen_at": "2026-12-28T03:55:16Z",
-  "last_seen_at": "2026-12-28T03:55:16Z",
+  "last_seen_at": "2026-12-28T04:12:47Z",
   "sources": [
    {
     "platform": "Dice",
@@ -2558,7 +2563,7 @@
   "dedupe_key": "vanguard|full stack technical lead aws java|malvern pa",
   "date_posted": "2026-12-27",
   "first_seen_at": "2026-12-28T03:55:16Z",
-  "last_seen_at": "2026-12-28T03:55:16Z",
+  "last_seen_at": "2026-12-28T04:12:47Z",
   "sources": [
    {
     "platform": "Dice",
@@ -2582,7 +2587,7 @@
   "dedupe_key": "virtu financial|software engineer client trading infrastructure java|new york ny",
   "date_posted": "2026-12-27",
   "first_seen_at": "2026-12-28T03:55:16Z",
-  "last_seen_at": "2026-12-28T03:55:16Z",
+  "last_seen_at": "2026-12-28T04:12:47Z",
   "sources": [
    {
     "platform": "Dice",
@@ -2606,7 +2611,7 @@
   "dedupe_key": "connexions data|python fastapi backend engineer investment ai|jersey city nj",
   "date_posted": "2026-12-27",
   "first_seen_at": "2026-12-28T03:55:16Z",
-  "last_seen_at": "2026-12-28T03:55:16Z",
+  "last_seen_at": "2026-12-28T04:12:47Z",
   "sources": [
    {
     "platform": "Dice",
@@ -2630,7 +2635,7 @@
   "dedupe_key": "the walt disney studios|staff machine learning engineer|burbank ca",
   "date_posted": "2026-12-27",
   "first_seen_at": "2026-12-28T03:55:16Z",
-  "last_seen_at": "2026-12-28T03:55:16Z",
+  "last_seen_at": "2026-12-28T04:12:47Z",
   "sources": [
    {
     "platform": "Dice",
@@ -2654,7 +2659,7 @@
   "dedupe_key": "the walt disney company corporate|applied ml engineer inference and model systems|san francisco ca",
   "date_posted": "2026-12-27",
   "first_seen_at": "2026-12-28T03:55:16Z",
-  "last_seen_at": "2026-12-28T03:55:16Z",
+  "last_seen_at": "2026-12-28T04:12:47Z",
   "sources": [
    {
     "platform": "Dice",
@@ -2678,7 +2683,7 @@
   "dedupe_key": "the walt disney company corporate|applied ml engineer gpu platform and compute infrastructure|san francisco ca",
   "date_posted": "2026-12-27",
   "first_seen_at": "2026-12-28T03:55:16Z",
-  "last_seen_at": "2026-12-28T03:55:16Z",
+  "last_seen_at": "2026-12-28T04:12:47Z",
   "sources": [
    {
     "platform": "Dice",
@@ -2702,7 +2707,7 @@
   "dedupe_key": "disney entertainment and espn product and technology|senior principal machine learning engineer ad platforms|seattle wa",
   "date_posted": "2026-12-27",
   "first_seen_at": "2026-12-28T03:55:16Z",
-  "last_seen_at": "2026-12-28T03:55:16Z",
+  "last_seen_at": "2026-12-28T04:12:47Z",
   "sources": [
    {
     "platform": "Dice",
@@ -2726,7 +2731,7 @@
   "dedupe_key": "disney entertainment and espn product and technology|senior principal machine learning engineer ad platforms|san francisco ca",
   "date_posted": "2026-12-27",
   "first_seen_at": "2026-12-28T03:55:16Z",
-  "last_seen_at": "2026-12-28T03:55:16Z",
+  "last_seen_at": "2026-12-28T04:12:47Z",
   "sources": [
    {
     "platform": "Dice",
@@ -2750,7 +2755,7 @@
   "dedupe_key": "disney entertainment and espn product and technology|senior principal machine learning engineer ad platforms|glendale ca",
   "date_posted": "2026-12-27",
   "first_seen_at": "2026-12-28T03:55:16Z",
-  "last_seen_at": "2026-12-28T03:55:16Z",
+  "last_seen_at": "2026-12-28T04:12:47Z",
   "sources": [
    {
     "platform": "Dice",
@@ -2774,7 +2779,7 @@
   "dedupe_key": "disney entertainment and espn product and technology|principal machine learning engineer|seattle wa",
   "date_posted": "2026-12-27",
   "first_seen_at": "2026-12-28T03:55:16Z",
-  "last_seen_at": "2026-12-28T03:55:16Z",
+  "last_seen_at": "2026-12-28T04:12:47Z",
   "sources": [
    {
     "platform": "Dice",
@@ -2798,7 +2803,7 @@
   "dedupe_key": "disney entertainment and espn product and technology|principal machine learning engineer|glendale ca",
   "date_posted": "2026-12-27",
   "first_seen_at": "2026-12-28T03:55:16Z",
-  "last_seen_at": "2026-12-28T03:55:16Z",
+  "last_seen_at": "2026-12-28T04:12:47Z",
   "sources": [
    {
     "platform": "Dice",
@@ -2822,11 +2827,1595 @@
   "dedupe_key": "jobot|senior machine learning scientist|wake forest nc",
   "date_posted": "2026-12-27",
   "first_seen_at": "2026-12-28T03:55:16Z",
-  "last_seen_at": "2026-12-28T03:55:16Z",
+  "last_seen_at": "2026-12-28T04:12:47Z",
   "sources": [
    {
     "platform": "Dice",
     "url": "https://www.dice.com/job-detail/857bce75-4f68-4d95-96a7-e0262fc360fc",
+    "seen_day": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": 119,
+  "title": "Senior Machine Learning Engineer - Fraud",
+  "company": "Plaid",
+  "location": "Greater Seattle Area",
+  "category": "AI/ML",
+  "is_remote": false,
+  "salary_min": null,
+  "salary_max": null,
+  "salary_interval": null,
+  "salary_currency": null,
+  "salary_annual": null,
+  "dedupe_key": "plaid|senior machine learning engineer fraud|greater seattle area",
+  "date_posted": "2026-12-27",
+  "first_seen_at": "2026-12-28T04:13:15Z",
+  "last_seen_at": "2026-12-28T04:13:15Z",
+  "sources": [
+   {
+    "platform": "LinkedIn",
+    "url": "https://www.linkedin.com/jobs/view/4466498024",
+    "seen_day": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": 120,
+  "title": "Senior Machine Learning Engineer - Fraud",
+  "company": "Plaid",
+  "location": "San Francisco Bay Area",
+  "category": "AI/ML",
+  "is_remote": false,
+  "salary_min": null,
+  "salary_max": null,
+  "salary_interval": null,
+  "salary_currency": null,
+  "salary_annual": null,
+  "dedupe_key": "plaid|senior machine learning engineer fraud|san francisco bay area",
+  "date_posted": "2026-12-27",
+  "first_seen_at": "2026-12-28T04:13:15Z",
+  "last_seen_at": "2026-12-28T04:13:15Z",
+  "sources": [
+   {
+    "platform": "LinkedIn",
+    "url": "https://www.linkedin.com/jobs/view/4466489132",
+    "seen_day": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": 121,
+  "title": "Senior Machine Learning Engineer  I // II",
+  "company": "Signifyd",
+  "location": "Chicago, IL, USA",
+  "category": "AI/ML",
+  "is_remote": false,
+  "salary_min": null,
+  "salary_max": null,
+  "salary_interval": null,
+  "salary_currency": null,
+  "salary_annual": null,
+  "dedupe_key": "signifyd|senior machine learning engineer i ii|chicago il",
+  "date_posted": "2026-12-27",
+  "first_seen_at": "2026-12-28T04:13:15Z",
+  "last_seen_at": "2026-12-28T04:13:15Z",
+  "sources": [
+   {
+    "platform": "LinkedIn",
+    "url": "https://www.linkedin.com/jobs/view/4401363513",
+    "seen_day": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": 122,
+  "title": "Machine Learning Engineer",
+  "company": "Evlo AI",
+  "location": "New York, NY, USA",
+  "category": "AI/ML",
+  "is_remote": false,
+  "salary_min": null,
+  "salary_max": null,
+  "salary_interval": null,
+  "salary_currency": null,
+  "salary_annual": null,
+  "dedupe_key": "evlo ai|machine learning engineer|new york ny",
+  "date_posted": "2026-12-27",
+  "first_seen_at": "2026-12-28T04:13:15Z",
+  "last_seen_at": "2026-12-28T04:13:15Z",
+  "sources": [
+   {
+    "platform": "LinkedIn",
+    "url": "https://www.linkedin.com/jobs/view/4505537140",
+    "seen_day": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": 123,
+  "title": "Machine Learning Engineer",
+  "company": "Clay",
+  "location": "San Francisco, CA, USA",
+  "category": "AI/ML",
+  "is_remote": false,
+  "salary_min": null,
+  "salary_max": null,
+  "salary_interval": null,
+  "salary_currency": null,
+  "salary_annual": null,
+  "dedupe_key": "clay|machine learning engineer|san francisco ca",
+  "date_posted": "2026-12-27",
+  "first_seen_at": "2026-12-28T04:13:15Z",
+  "last_seen_at": "2026-12-28T04:13:15Z",
+  "sources": [
+   {
+    "platform": "LinkedIn",
+    "url": "https://www.linkedin.com/jobs/view/4489875048",
+    "seen_day": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": 124,
+  "title": "Machine Learning Engineer, Level 4",
+  "company": "Snap Inc.",
+  "location": "Bellevue, WA, USA",
+  "category": "AI/ML",
+  "is_remote": false,
+  "salary_min": null,
+  "salary_max": null,
+  "salary_interval": null,
+  "salary_currency": null,
+  "salary_annual": null,
+  "dedupe_key": "snap|machine learning engineer level 4|bellevue wa",
+  "date_posted": "2026-12-27",
+  "first_seen_at": "2026-12-28T04:13:15Z",
+  "last_seen_at": "2026-12-28T04:13:15Z",
+  "sources": [
+   {
+    "platform": "LinkedIn",
+    "url": "https://www.linkedin.com/jobs/view/4474545703",
+    "seen_day": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": 125,
+  "title": "Machine Learning Engineer",
+  "company": "UST",
+  "location": "Alpharetta, GA, USA",
+  "category": "AI/ML",
+  "is_remote": false,
+  "salary_min": null,
+  "salary_max": null,
+  "salary_interval": null,
+  "salary_currency": null,
+  "salary_annual": null,
+  "dedupe_key": "ust|machine learning engineer|alpharetta ga",
+  "date_posted": "2026-12-27",
+  "first_seen_at": "2026-12-28T04:13:15Z",
+  "last_seen_at": "2026-12-28T04:13:15Z",
+  "sources": [
+   {
+    "platform": "LinkedIn",
+    "url": "https://www.linkedin.com/jobs/view/4472631614",
+    "seen_day": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": 126,
+  "title": "Machine Learning Engineer, Level 5",
+  "company": "Snap Inc.",
+  "location": "San Francisco, CA, USA",
+  "category": "AI/ML",
+  "is_remote": false,
+  "salary_min": null,
+  "salary_max": null,
+  "salary_interval": null,
+  "salary_currency": null,
+  "salary_annual": null,
+  "dedupe_key": "snap|machine learning engineer level 5|san francisco ca",
+  "date_posted": "2026-12-27",
+  "first_seen_at": "2026-12-28T04:13:15Z",
+  "last_seen_at": "2026-12-28T04:13:15Z",
+  "sources": [
+   {
+    "platform": "LinkedIn",
+    "url": "https://www.linkedin.com/jobs/view/4474547524",
+    "seen_day": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": 127,
+  "title": "Machine Learning Engineer III, Data",
+  "company": "ACV Auctions",
+  "location": "Buffalo, NY, USA",
+  "category": "AI/ML",
+  "is_remote": false,
+  "salary_min": null,
+  "salary_max": null,
+  "salary_interval": null,
+  "salary_currency": null,
+  "salary_annual": null,
+  "dedupe_key": "acv auctions|machine learning engineer iii data|buffalo ny",
+  "date_posted": "2026-12-27",
+  "first_seen_at": "2026-12-28T04:13:15Z",
+  "last_seen_at": "2026-12-28T04:13:15Z",
+  "sources": [
+   {
+    "platform": "LinkedIn",
+    "url": "https://www.linkedin.com/jobs/view/4475096668",
+    "seen_day": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": 128,
+  "title": "Machine Learning Engineer Graduate (E-Commerce Risk Control)- 2027 Start",
+  "company": "ByteDance",
+  "location": "Seattle, WA, USA",
+  "category": "AI/ML",
+  "is_remote": false,
+  "salary_min": null,
+  "salary_max": null,
+  "salary_interval": null,
+  "salary_currency": null,
+  "salary_annual": null,
+  "dedupe_key": "bytedance|machine learning engineer graduate e commerce risk control 2027 start|seattle wa",
+  "date_posted": "2026-12-27",
+  "first_seen_at": "2026-12-28T04:13:15Z",
+  "last_seen_at": "2026-12-28T04:13:15Z",
+  "sources": [
+   {
+    "platform": "LinkedIn",
+    "url": "https://www.linkedin.com/jobs/view/4474551495",
+    "seen_day": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": 129,
+  "title": "Senior Machine Learning Engineer, Public Sector",
+  "company": "Scale",
+  "location": "Honolulu, HI, USA",
+  "category": "AI/ML",
+  "is_remote": false,
+  "salary_min": null,
+  "salary_max": null,
+  "salary_interval": null,
+  "salary_currency": null,
+  "salary_annual": null,
+  "dedupe_key": "scale|senior machine learning engineer public sector|honolulu hi",
+  "date_posted": "2026-12-27",
+  "first_seen_at": "2026-12-28T04:13:15Z",
+  "last_seen_at": "2026-12-28T04:13:15Z",
+  "sources": [
+   {
+    "platform": "LinkedIn",
+    "url": "https://www.linkedin.com/jobs/view/4465844336",
+    "seen_day": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": 130,
+  "title": "Machine Learning Engineer, EPD Ads",
+  "company": "Pinterest",
+  "location": "Seattle, WA, USA",
+  "category": "AI/ML",
+  "is_remote": false,
+  "salary_min": null,
+  "salary_max": null,
+  "salary_interval": null,
+  "salary_currency": null,
+  "salary_annual": null,
+  "dedupe_key": "pinterest|machine learning engineer epd ads|seattle wa",
+  "date_posted": "2026-12-27",
+  "first_seen_at": "2026-12-28T04:13:15Z",
+  "last_seen_at": "2026-12-28T04:13:15Z",
+  "sources": [
+   {
+    "platform": "LinkedIn",
+    "url": "https://www.linkedin.com/jobs/view/3981020696",
+    "seen_day": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": 131,
+  "title": "Senior AI/ML Engineer - Agentic AI",
+  "company": "SAP",
+  "location": "Newport Beach, CA, USA",
+  "category": "AI/ML",
+  "is_remote": false,
+  "salary_min": null,
+  "salary_max": null,
+  "salary_interval": null,
+  "salary_currency": null,
+  "salary_annual": null,
+  "dedupe_key": "sap|senior ai ml engineer agentic ai|newport beach ca",
+  "date_posted": "2026-12-27",
+  "first_seen_at": "2026-12-28T04:13:15Z",
+  "last_seen_at": "2026-12-28T04:13:15Z",
+  "sources": [
+   {
+    "platform": "LinkedIn",
+    "url": "https://www.linkedin.com/jobs/view/4446438625",
+    "seen_day": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": 132,
+  "title": "Machine Learning Engineer, Level 5",
+  "company": "Snap Inc.",
+  "location": "Los Angeles, CA, USA",
+  "category": "AI/ML",
+  "is_remote": false,
+  "salary_min": null,
+  "salary_max": null,
+  "salary_interval": null,
+  "salary_currency": null,
+  "salary_annual": null,
+  "dedupe_key": "snap|machine learning engineer level 5|los angeles ca",
+  "date_posted": "2026-12-27",
+  "first_seen_at": "2026-12-28T04:13:15Z",
+  "last_seen_at": "2026-12-28T04:13:15Z",
+  "sources": [
+   {
+    "platform": "LinkedIn",
+    "url": "https://www.linkedin.com/jobs/view/4474561007",
+    "seen_day": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": 133,
+  "title": "Senior Data Engineer",
+  "company": "eNGINE",
+  "location": "Cleveland, OH, USA",
+  "category": "Data Engineer",
+  "is_remote": false,
+  "salary_min": null,
+  "salary_max": null,
+  "salary_interval": null,
+  "salary_currency": null,
+  "salary_annual": null,
+  "dedupe_key": "engine|senior data engineer|cleveland oh",
+  "date_posted": "2026-12-27",
+  "first_seen_at": "2026-12-28T04:13:15Z",
+  "last_seen_at": "2026-12-28T04:13:15Z",
+  "sources": [
+   {
+    "platform": "LinkedIn",
+    "url": "https://www.linkedin.com/jobs/view/4506677022",
+    "seen_day": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": 134,
+  "title": "Data Engineer",
+  "company": "Valorem Reply",
+  "location": "Philadelphia, PA, USA",
+  "category": "Data Engineer",
+  "is_remote": false,
+  "salary_min": null,
+  "salary_max": null,
+  "salary_interval": null,
+  "salary_currency": null,
+  "salary_annual": null,
+  "dedupe_key": "valorem reply|data engineer|philadelphia pa",
+  "date_posted": "2026-12-27",
+  "first_seen_at": "2026-12-28T04:13:15Z",
+  "last_seen_at": "2026-12-28T04:13:15Z",
+  "sources": [
+   {
+    "platform": "LinkedIn",
+    "url": "https://www.linkedin.com/jobs/view/4457360721",
+    "seen_day": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": 135,
+  "title": "NCIS Data Engineer | Active Secret clearance",
+  "company": "General Dynamics Information Technology",
+  "location": "Quantico, VA, USA",
+  "category": "Data Engineer",
+  "is_remote": false,
+  "salary_min": null,
+  "salary_max": null,
+  "salary_interval": null,
+  "salary_currency": null,
+  "salary_annual": null,
+  "dedupe_key": "general dynamics information technology|ncis data engineer active secret clearance|quantico va",
+  "date_posted": "2026-12-27",
+  "first_seen_at": "2026-12-28T04:13:15Z",
+  "last_seen_at": "2026-12-28T04:13:15Z",
+  "sources": [
+   {
+    "platform": "LinkedIn",
+    "url": "https://www.linkedin.com/jobs/view/4506630760",
+    "seen_day": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": 136,
+  "title": "Senior Data Engineer",
+  "company": "Fuze Health",
+  "location": "Texas, USA",
+  "category": "Data Engineer",
+  "is_remote": false,
+  "salary_min": null,
+  "salary_max": null,
+  "salary_interval": null,
+  "salary_currency": null,
+  "salary_annual": null,
+  "dedupe_key": "fuze health|senior data engineer|tx",
+  "date_posted": "2026-12-27",
+  "first_seen_at": "2026-12-28T04:13:15Z",
+  "last_seen_at": "2026-12-28T04:13:15Z",
+  "sources": [
+   {
+    "platform": "LinkedIn",
+    "url": "https://www.linkedin.com/jobs/view/4497527809",
+    "seen_day": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": 137,
+  "title": "Data Engineer-Consultant- AI&E",
+  "company": "Deloitte",
+  "location": "Williamsville, NY, USA",
+  "category": "Data Engineer",
+  "is_remote": false,
+  "salary_min": null,
+  "salary_max": null,
+  "salary_interval": null,
+  "salary_currency": null,
+  "salary_annual": null,
+  "dedupe_key": "deloitte|data engineer consultant ai and e|williamsville ny",
+  "date_posted": "2026-12-27",
+  "first_seen_at": "2026-12-28T04:13:15Z",
+  "last_seen_at": "2026-12-28T04:13:15Z",
+  "sources": [
+   {
+    "platform": "LinkedIn",
+    "url": "https://www.linkedin.com/jobs/view/4482841437",
+    "seen_day": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": 138,
+  "title": "Data Engineer II, AI Native",
+  "company": "Torentify",
+  "location": "USA",
+  "category": "Data Engineer",
+  "is_remote": false,
+  "salary_min": null,
+  "salary_max": null,
+  "salary_interval": null,
+  "salary_currency": null,
+  "salary_annual": null,
+  "dedupe_key": "torentify|data engineer ii ai native|",
+  "date_posted": "2026-12-27",
+  "first_seen_at": "2026-12-28T04:13:15Z",
+  "last_seen_at": "2026-12-28T04:13:15Z",
+  "sources": [
+   {
+    "platform": "LinkedIn",
+    "url": "https://www.linkedin.com/jobs/view/4506652194",
+    "seen_day": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": 139,
+  "title": "Data Engineer",
+  "company": "Remote Hunter",
+  "location": "USA",
+  "category": "Data Engineer",
+  "is_remote": false,
+  "salary_min": null,
+  "salary_max": null,
+  "salary_interval": null,
+  "salary_currency": null,
+  "salary_annual": null,
+  "dedupe_key": "remote hunter|data engineer|",
+  "date_posted": "2026-12-27",
+  "first_seen_at": "2026-12-28T04:13:15Z",
+  "last_seen_at": "2026-12-28T04:13:15Z",
+  "sources": [
+   {
+    "platform": "LinkedIn",
+    "url": "https://www.linkedin.com/jobs/view/4505514874",
+    "seen_day": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": 140,
+  "title": "Sr Data Integration Engineer",
+  "company": "HomeServices of America",
+  "location": "Eden Prairie, MN, USA",
+  "category": "Data Engineer",
+  "is_remote": false,
+  "salary_min": null,
+  "salary_max": null,
+  "salary_interval": null,
+  "salary_currency": null,
+  "salary_annual": null,
+  "dedupe_key": "homeservices of america|senior data integration engineer|eden prairie mn",
+  "date_posted": "2026-12-27",
+  "first_seen_at": "2026-12-28T04:13:15Z",
+  "last_seen_at": "2026-12-28T04:13:15Z",
+  "sources": [
+   {
+    "platform": "LinkedIn",
+    "url": "https://www.linkedin.com/jobs/view/4464586387",
+    "seen_day": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": 141,
+  "title": "Data Engineer 4",
+  "company": "Capital One",
+  "location": "McLean, VA, USA",
+  "category": "Data Engineer",
+  "is_remote": false,
+  "salary_min": null,
+  "salary_max": null,
+  "salary_interval": null,
+  "salary_currency": null,
+  "salary_annual": null,
+  "dedupe_key": "capital one|data engineer 4|mclean va",
+  "date_posted": "2026-12-27",
+  "first_seen_at": "2026-12-28T04:13:15Z",
+  "last_seen_at": "2026-12-28T04:13:15Z",
+  "sources": [
+   {
+    "platform": "LinkedIn",
+    "url": "https://www.linkedin.com/jobs/view/4474520081",
+    "seen_day": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": 142,
+  "title": "Data Engineer",
+  "company": "Fonzi AI",
+  "location": "San Francisco, CA, USA",
+  "category": "Data Engineer",
+  "is_remote": false,
+  "salary_min": null,
+  "salary_max": null,
+  "salary_interval": null,
+  "salary_currency": null,
+  "salary_annual": null,
+  "dedupe_key": "fonzi ai|data engineer|san francisco ca",
+  "date_posted": "2026-12-27",
+  "first_seen_at": "2026-12-28T04:13:15Z",
+  "last_seen_at": "2026-12-28T04:13:15Z",
+  "sources": [
+   {
+    "platform": "LinkedIn",
+    "url": "https://www.linkedin.com/jobs/view/4506631460",
+    "seen_day": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": 143,
+  "title": "Java Software Engineer",
+  "company": "BeaconFire Inc.",
+  "location": "New Jersey, USA",
+  "category": "Java",
+  "is_remote": false,
+  "salary_min": null,
+  "salary_max": null,
+  "salary_interval": null,
+  "salary_currency": null,
+  "salary_annual": null,
+  "dedupe_key": "beaconfire|java software engineer|nj",
+  "date_posted": "2026-12-27",
+  "first_seen_at": "2026-12-28T04:13:15Z",
+  "last_seen_at": "2026-12-28T04:13:15Z",
+  "sources": [
+   {
+    "platform": "LinkedIn",
+    "url": "https://www.linkedin.com/jobs/view/4504752311",
+    "seen_day": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": 144,
+  "title": "Software Engineer III (Java/AWS)",
+  "company": "JPMorganChase",
+  "location": "New York, NY, USA",
+  "category": "Java",
+  "is_remote": false,
+  "salary_min": null,
+  "salary_max": null,
+  "salary_interval": null,
+  "salary_currency": null,
+  "salary_annual": null,
+  "dedupe_key": "jpmorganchase|software engineer iii java aws|new york ny",
+  "date_posted": "2026-12-27",
+  "first_seen_at": "2026-12-28T04:13:15Z",
+  "last_seen_at": "2026-12-28T04:13:15Z",
+  "sources": [
+   {
+    "platform": "LinkedIn",
+    "url": "https://www.linkedin.com/jobs/view/4498880977",
+    "seen_day": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": 145,
+  "title": "Java Software Engineer",
+  "company": "Haystack",
+  "location": "USA",
+  "category": "Java",
+  "is_remote": false,
+  "salary_min": null,
+  "salary_max": null,
+  "salary_interval": null,
+  "salary_currency": null,
+  "salary_annual": null,
+  "dedupe_key": "haystack|java software engineer|",
+  "date_posted": "2026-12-27",
+  "first_seen_at": "2026-12-28T04:13:15Z",
+  "last_seen_at": "2026-12-28T04:13:15Z",
+  "sources": [
+   {
+    "platform": "LinkedIn",
+    "url": "https://www.linkedin.com/jobs/view/4505515858",
+    "seen_day": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": 146,
+  "title": "IT Applications Engineer IV, Java, API, Karate, Quarkus, CI/CD",
+  "company": "Kaiser Permanente",
+  "location": "Greensboro, NC, USA",
+  "category": "Java",
+  "is_remote": false,
+  "salary_min": null,
+  "salary_max": null,
+  "salary_interval": null,
+  "salary_currency": null,
+  "salary_annual": null,
+  "dedupe_key": "kaiser permanente|it applications engineer iv java api karate quarkus ci cd|greensboro nc",
+  "date_posted": "2026-12-27",
+  "first_seen_at": "2026-12-28T04:13:15Z",
+  "last_seen_at": "2026-12-28T04:13:15Z",
+  "sources": [
+   {
+    "platform": "LinkedIn",
+    "url": "https://www.linkedin.com/jobs/view/4427415954",
+    "seen_day": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": 147,
+  "title": "AI Engineer – Python",
+  "company": "Synechron",
+  "location": "Charlotte, NC, USA",
+  "category": "AI/ML",
+  "is_remote": false,
+  "salary_min": null,
+  "salary_max": null,
+  "salary_interval": null,
+  "salary_currency": null,
+  "salary_annual": null,
+  "dedupe_key": "synechron|ai engineer python|charlotte nc",
+  "date_posted": "2026-12-27",
+  "first_seen_at": "2026-12-28T04:13:15Z",
+  "last_seen_at": "2026-12-28T04:13:15Z",
+  "sources": [
+   {
+    "platform": "LinkedIn",
+    "url": "https://www.linkedin.com/jobs/view/4501605530",
+    "seen_day": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": 148,
+  "title": "Python Software Engineer",
+  "company": "Superworq",
+  "location": "USA",
+  "category": "Python",
+  "is_remote": false,
+  "salary_min": null,
+  "salary_max": null,
+  "salary_interval": null,
+  "salary_currency": null,
+  "salary_annual": null,
+  "dedupe_key": "superworq|python software engineer|",
+  "date_posted": "2026-12-27",
+  "first_seen_at": "2026-12-28T04:13:15Z",
+  "last_seen_at": "2026-12-28T04:13:15Z",
+  "sources": [
+   {
+    "platform": "LinkedIn",
+    "url": "https://www.linkedin.com/jobs/view/4505508842",
+    "seen_day": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": 149,
+  "title": "Entry-Level Data Science / Python Software Developer Position - US Citizen Only",
+  "company": "AVNIK Defense Solutions, Inc.",
+  "location": "Huntsville, AL, USA",
+  "category": "Python",
+  "is_remote": false,
+  "salary_min": null,
+  "salary_max": null,
+  "salary_interval": null,
+  "salary_currency": null,
+  "salary_annual": null,
+  "dedupe_key": "avnik defense solutions|entry level data science python software developer position us citizen only|huntsville al",
+  "date_posted": "2026-12-27",
+  "first_seen_at": "2026-12-28T04:13:15Z",
+  "last_seen_at": "2026-12-28T04:13:15Z",
+  "sources": [
+   {
+    "platform": "LinkedIn",
+    "url": "https://www.linkedin.com/jobs/view/4504729543",
+    "seen_day": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": 150,
+  "title": "Full Stack Developer - .NET/Python",
+  "company": "Deloitte",
+  "location": "Lake Mary, FL, USA",
+  "category": "Python",
+  "is_remote": false,
+  "salary_min": null,
+  "salary_max": null,
+  "salary_interval": null,
+  "salary_currency": null,
+  "salary_annual": null,
+  "dedupe_key": "deloitte|full stack developer net python|lake mary fl",
+  "date_posted": "2026-12-27",
+  "first_seen_at": "2026-12-28T04:13:15Z",
+  "last_seen_at": "2026-12-28T04:13:15Z",
+  "sources": [
+   {
+    "platform": "LinkedIn",
+    "url": "https://www.linkedin.com/jobs/view/4491060118",
+    "seen_day": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": 151,
+  "title": "Sr. Full Stack Python Developer AWS & Databricks",
+  "company": "Kainos Innovative Solutions",
+  "location": "Houston, TX, USA",
+  "category": "Data Engineer",
+  "is_remote": false,
+  "salary_min": null,
+  "salary_max": null,
+  "salary_interval": null,
+  "salary_currency": null,
+  "salary_annual": null,
+  "dedupe_key": "kainos innovative solutions|senior full stack python developer aws and databricks|houston tx",
+  "date_posted": "2026-12-27",
+  "first_seen_at": "2026-12-28T04:13:15Z",
+  "last_seen_at": "2026-12-28T04:13:15Z",
+  "sources": [
+   {
+    "platform": "LinkedIn",
+    "url": "https://www.linkedin.com/jobs/view/4505537202",
+    "seen_day": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": 152,
+  "title": "Machine Learning Engineer - Fraud Risk",
+  "company": "Rain",
+  "location": "New York, NY, USA",
+  "category": "AI/ML",
+  "is_remote": false,
+  "salary_min": null,
+  "salary_max": null,
+  "salary_interval": null,
+  "salary_currency": null,
+  "salary_annual": null,
+  "dedupe_key": "rain|machine learning engineer fraud risk|new york ny",
+  "date_posted": "2026-12-27",
+  "first_seen_at": "2026-12-28T04:13:15Z",
+  "last_seen_at": "2026-12-28T04:13:15Z",
+  "sources": [
+   {
+    "platform": "LinkedIn",
+    "url": "https://www.linkedin.com/jobs/view/4463914596",
+    "seen_day": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": 153,
+  "title": "Senior Machine Learning Engineer, Premium Discovery",
+  "company": "Scribd, Inc.",
+  "location": "Los Angeles, CA, USA",
+  "category": "AI/ML",
+  "is_remote": false,
+  "salary_min": null,
+  "salary_max": null,
+  "salary_interval": null,
+  "salary_currency": null,
+  "salary_annual": null,
+  "dedupe_key": "scribd|senior machine learning engineer premium discovery|los angeles ca",
+  "date_posted": "2026-12-27",
+  "first_seen_at": "2026-12-28T04:13:15Z",
+  "last_seen_at": "2026-12-28T04:13:15Z",
+  "sources": [
+   {
+    "platform": "LinkedIn",
+    "url": "https://www.linkedin.com/jobs/view/4481645039",
+    "seen_day": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": 154,
+  "title": "ML Engineer",
+  "company": "Fonzi AI",
+  "location": "San Francisco, CA, USA",
+  "category": "AI/ML",
+  "is_remote": false,
+  "salary_min": null,
+  "salary_max": null,
+  "salary_interval": null,
+  "salary_currency": null,
+  "salary_annual": null,
+  "dedupe_key": "fonzi ai|ml engineer|san francisco ca",
+  "date_posted": "2026-12-27",
+  "first_seen_at": "2026-12-28T04:13:15Z",
+  "last_seen_at": "2026-12-28T04:13:15Z",
+  "sources": [
+   {
+    "platform": "LinkedIn",
+    "url": "https://www.linkedin.com/jobs/view/4506626789",
+    "seen_day": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": 155,
+  "title": "Machine Learning Engineer (II-III), Space Agentic AI",
+  "company": "True Anomaly",
+  "location": "Long Beach, CA, USA",
+  "category": "AI/ML",
+  "is_remote": false,
+  "salary_min": null,
+  "salary_max": null,
+  "salary_interval": null,
+  "salary_currency": null,
+  "salary_annual": null,
+  "dedupe_key": "true anomaly|machine learning engineer ii iii space agentic ai|long beach ca",
+  "date_posted": "2026-12-27",
+  "first_seen_at": "2026-12-28T04:13:15Z",
+  "last_seen_at": "2026-12-28T04:13:15Z",
+  "sources": [
+   {
+    "platform": "LinkedIn",
+    "url": "https://www.linkedin.com/jobs/view/4465313835",
+    "seen_day": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": 156,
+  "title": "Senior Machine Learning Engineer, Premium Discovery",
+  "company": "Scribd, Inc.",
+  "location": "Seattle, WA, USA",
+  "category": "AI/ML",
+  "is_remote": false,
+  "salary_min": null,
+  "salary_max": null,
+  "salary_interval": null,
+  "salary_currency": null,
+  "salary_annual": null,
+  "dedupe_key": "scribd|senior machine learning engineer premium discovery|seattle wa",
+  "date_posted": "2026-12-27",
+  "first_seen_at": "2026-12-28T04:13:15Z",
+  "last_seen_at": "2026-12-28T04:13:15Z",
+  "sources": [
+   {
+    "platform": "LinkedIn",
+    "url": "https://www.linkedin.com/jobs/view/4481638528",
+    "seen_day": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": 157,
+  "title": "Senior Machine Learning Engineer",
+  "company": "MrBeast",
+  "location": "San Francisco, CA, USA",
+  "category": "AI/ML",
+  "is_remote": false,
+  "salary_min": null,
+  "salary_max": null,
+  "salary_interval": null,
+  "salary_currency": null,
+  "salary_annual": null,
+  "dedupe_key": "mrbeast|senior machine learning engineer|san francisco ca",
+  "date_posted": "2026-12-27",
+  "first_seen_at": "2026-12-28T04:13:15Z",
+  "last_seen_at": "2026-12-28T04:13:15Z",
+  "sources": [
+   {
+    "platform": "LinkedIn",
+    "url": "https://www.linkedin.com/jobs/view/4430133882",
+    "seen_day": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": 158,
+  "title": "AI Engineer",
+  "company": "Johns Hopkins Applied Physics Laboratory",
+  "location": "Laurel, MD, USA",
+  "category": "AI/ML",
+  "is_remote": false,
+  "salary_min": null,
+  "salary_max": null,
+  "salary_interval": null,
+  "salary_currency": null,
+  "salary_annual": null,
+  "dedupe_key": "johns hopkins applied physics laboratory|ai engineer|laurel md",
+  "date_posted": "2026-12-27",
+  "first_seen_at": "2026-12-28T04:13:15Z",
+  "last_seen_at": "2026-12-28T04:13:15Z",
+  "sources": [
+   {
+    "platform": "LinkedIn",
+    "url": "https://www.linkedin.com/jobs/view/4497719794",
+    "seen_day": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": 159,
+  "title": "Staff Machine Learning Engineer - Fraud",
+  "company": "Plaid",
+  "location": "New York City Metropolitan Area",
+  "category": "AI/ML",
+  "is_remote": false,
+  "salary_min": null,
+  "salary_max": null,
+  "salary_interval": null,
+  "salary_currency": null,
+  "salary_annual": null,
+  "dedupe_key": "plaid|staff machine learning engineer fraud|new york city metropolitan area",
+  "date_posted": "2026-12-27",
+  "first_seen_at": "2026-12-28T04:13:15Z",
+  "last_seen_at": "2026-12-28T04:13:15Z",
+  "sources": [
+   {
+    "platform": "LinkedIn",
+    "url": "https://www.linkedin.com/jobs/view/4466700007",
+    "seen_day": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": 160,
+  "title": "Senior Software Engineer, AI/ML GenAI, Google Cloud AI",
+  "company": "Google",
+  "location": "Sunnyvale, CA, USA",
+  "category": "AI/ML",
+  "is_remote": false,
+  "salary_min": null,
+  "salary_max": null,
+  "salary_interval": null,
+  "salary_currency": null,
+  "salary_annual": null,
+  "dedupe_key": "google|senior software engineer ai ml genai google cloud ai|sunnyvale ca",
+  "date_posted": "2026-12-27",
+  "first_seen_at": "2026-12-28T04:13:15Z",
+  "last_seen_at": "2026-12-28T04:13:15Z",
+  "sources": [
+   {
+    "platform": "LinkedIn",
+    "url": "https://www.linkedin.com/jobs/view/4416342046",
+    "seen_day": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": 161,
+  "title": "AI Engineer — Applied AI",
+  "company": "Savant Bio",
+  "location": "New York, NY, USA",
+  "category": "AI/ML",
+  "is_remote": false,
+  "salary_min": null,
+  "salary_max": null,
+  "salary_interval": null,
+  "salary_currency": null,
+  "salary_annual": null,
+  "dedupe_key": "savant bio|ai engineer applied ai|new york ny",
+  "date_posted": "2026-12-27",
+  "first_seen_at": "2026-12-28T04:13:15Z",
+  "last_seen_at": "2026-12-28T04:13:15Z",
+  "sources": [
+   {
+    "platform": "LinkedIn",
+    "url": "https://www.linkedin.com/jobs/view/4458910326",
+    "seen_day": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": 162,
+  "title": "Principal AI Developer, Industry AI",
+  "company": "SAP",
+  "location": "Palo Alto, CA, USA",
+  "category": "AI/ML",
+  "is_remote": false,
+  "salary_min": null,
+  "salary_max": null,
+  "salary_interval": null,
+  "salary_currency": null,
+  "salary_annual": null,
+  "dedupe_key": "sap|principal ai developer industry ai|palo alto ca",
+  "date_posted": "2026-12-27",
+  "first_seen_at": "2026-12-28T04:13:15Z",
+  "last_seen_at": "2026-12-28T04:13:15Z",
+  "sources": [
+   {
+    "platform": "LinkedIn",
+    "url": "https://www.linkedin.com/jobs/view/4472585123",
+    "seen_day": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": 163,
+  "title": "Data Engineer",
+  "company": "SmartRent",
+  "location": "Phoenix, AZ, USA",
+  "category": "Data Engineer",
+  "is_remote": false,
+  "salary_min": null,
+  "salary_max": null,
+  "salary_interval": null,
+  "salary_currency": null,
+  "salary_annual": null,
+  "dedupe_key": "smartrent|data engineer|phoenix az",
+  "date_posted": "2026-12-27",
+  "first_seen_at": "2026-12-28T04:13:15Z",
+  "last_seen_at": "2026-12-28T04:13:15Z",
+  "sources": [
+   {
+    "platform": "LinkedIn",
+    "url": "https://www.linkedin.com/jobs/view/4490524890",
+    "seen_day": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": 164,
+  "title": "Data Engineer",
+  "company": "Morgan, Lewis & Bockius LLP",
+  "location": "Greater Philadelphia",
+  "category": "Data Engineer",
+  "is_remote": false,
+  "salary_min": null,
+  "salary_max": null,
+  "salary_interval": null,
+  "salary_currency": null,
+  "salary_annual": null,
+  "dedupe_key": "morgan lewis and bockius|data engineer|greater philadelphia",
+  "date_posted": "2026-12-27",
+  "first_seen_at": "2026-12-28T04:13:15Z",
+  "last_seen_at": "2026-12-28T04:13:15Z",
+  "sources": [
+   {
+    "platform": "LinkedIn",
+    "url": "https://www.linkedin.com/jobs/view/4478623830",
+    "seen_day": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": 165,
+  "title": "Data Engineer",
+  "company": "Partner Forces",
+  "location": "Arlington, VA, USA",
+  "category": "Data Engineer",
+  "is_remote": false,
+  "salary_min": null,
+  "salary_max": null,
+  "salary_interval": null,
+  "salary_currency": null,
+  "salary_annual": null,
+  "dedupe_key": "partner forces|data engineer|arlington va",
+  "date_posted": "2026-12-27",
+  "first_seen_at": "2026-12-28T04:13:15Z",
+  "last_seen_at": "2026-12-28T04:13:15Z",
+  "sources": [
+   {
+    "platform": "LinkedIn",
+    "url": "https://www.linkedin.com/jobs/view/4463093064",
+    "seen_day": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": 166,
+  "title": "Data Engineer 4",
+  "company": "Capital One",
+  "location": "Plano, TX, USA",
+  "category": "Data Engineer",
+  "is_remote": false,
+  "salary_min": null,
+  "salary_max": null,
+  "salary_interval": null,
+  "salary_currency": null,
+  "salary_annual": null,
+  "dedupe_key": "capital one|data engineer 4|plano tx",
+  "date_posted": "2026-12-27",
+  "first_seen_at": "2026-12-28T04:13:15Z",
+  "last_seen_at": "2026-12-28T04:13:15Z",
+  "sources": [
+   {
+    "platform": "LinkedIn",
+    "url": "https://www.linkedin.com/jobs/view/4491071036",
+    "seen_day": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": 167,
+  "title": "Principal - Data Engineering",
+  "company": "Ally",
+  "location": "Detroit, MI, USA",
+  "category": "Data Engineer",
+  "is_remote": false,
+  "salary_min": null,
+  "salary_max": null,
+  "salary_interval": null,
+  "salary_currency": null,
+  "salary_annual": null,
+  "dedupe_key": "ally|principal data engineering|detroit mi",
+  "date_posted": "2026-12-27",
+  "first_seen_at": "2026-12-28T04:13:15Z",
+  "last_seen_at": "2026-12-28T04:13:15Z",
+  "sources": [
+   {
+    "platform": "LinkedIn",
+    "url": "https://www.linkedin.com/jobs/view/4474999609",
+    "seen_day": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": 168,
+  "title": "Senior Data Engineer",
+  "company": "Burtch Works",
+  "location": "Chicago, IL, USA",
+  "category": "Data Engineer",
+  "is_remote": false,
+  "salary_min": null,
+  "salary_max": null,
+  "salary_interval": null,
+  "salary_currency": null,
+  "salary_annual": null,
+  "dedupe_key": "burtch works|senior data engineer|chicago il",
+  "date_posted": "2026-12-27",
+  "first_seen_at": "2026-12-28T04:13:15Z",
+  "last_seen_at": "2026-12-28T04:13:15Z",
+  "sources": [
+   {
+    "platform": "LinkedIn",
+    "url": "https://www.linkedin.com/jobs/view/4474550226",
+    "seen_day": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": 169,
+  "title": "Data Engineer 3 - Data Analytics & Business Intelligence",
+  "company": "Comcast",
+  "location": "Philadelphia, PA, USA",
+  "category": "Data Engineer",
+  "is_remote": false,
+  "salary_min": null,
+  "salary_max": null,
+  "salary_interval": null,
+  "salary_currency": null,
+  "salary_annual": null,
+  "dedupe_key": "comcast|data engineer 3 data analytics and business intelligence|philadelphia pa",
+  "date_posted": "2026-12-27",
+  "first_seen_at": "2026-12-28T04:13:15Z",
+  "last_seen_at": "2026-12-28T04:13:15Z",
+  "sources": [
+   {
+    "platform": "LinkedIn",
+    "url": "https://www.linkedin.com/jobs/view/4505523640",
+    "seen_day": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": 170,
+  "title": "Cyber Managed Services - Data Engineer - Senior",
+  "company": "EY",
+  "location": "Alpharetta, GA, USA",
+  "category": "Data Engineer",
+  "is_remote": false,
+  "salary_min": null,
+  "salary_max": null,
+  "salary_interval": null,
+  "salary_currency": null,
+  "salary_annual": null,
+  "dedupe_key": "ey|cyber managed services data engineer senior|alpharetta ga",
+  "date_posted": "2026-12-27",
+  "first_seen_at": "2026-12-28T04:13:15Z",
+  "last_seen_at": "2026-12-28T04:13:15Z",
+  "sources": [
+   {
+    "platform": "LinkedIn",
+    "url": "https://www.linkedin.com/jobs/view/4489316354",
+    "seen_day": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": 171,
+  "title": "Data Engineer",
+  "company": "OpenAI",
+  "location": "Mountain View, CA, USA",
+  "category": "Data Engineer",
+  "is_remote": false,
+  "salary_min": null,
+  "salary_max": null,
+  "salary_interval": null,
+  "salary_currency": null,
+  "salary_annual": null,
+  "dedupe_key": "openai|data engineer|mountain view ca",
+  "date_posted": "2026-12-27",
+  "first_seen_at": "2026-12-28T04:13:15Z",
+  "last_seen_at": "2026-12-28T04:13:15Z",
+  "sources": [
+   {
+    "platform": "LinkedIn",
+    "url": "https://www.linkedin.com/jobs/view/4456062235",
+    "seen_day": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": 172,
+  "title": "Associate, Data Engineer",
+  "company": "BasePoint Group Inc.",
+  "location": "New York, NY, USA",
+  "category": "Data Engineer",
+  "is_remote": false,
+  "salary_min": null,
+  "salary_max": null,
+  "salary_interval": null,
+  "salary_currency": null,
+  "salary_annual": null,
+  "dedupe_key": "basepoint group|associate data engineer|new york ny",
+  "date_posted": "2026-12-27",
+  "first_seen_at": "2026-12-28T04:13:15Z",
+  "last_seen_at": "2026-12-28T04:13:15Z",
+  "sources": [
+   {
+    "platform": "LinkedIn",
+    "url": "https://www.linkedin.com/jobs/view/4440165771",
+    "seen_day": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": 173,
+  "title": "Senior Java Developer",
+  "company": "Base-2 Solutions",
+  "location": "Annapolis Junction, MD, USA",
+  "category": "Java",
+  "is_remote": false,
+  "salary_min": null,
+  "salary_max": null,
+  "salary_interval": null,
+  "salary_currency": null,
+  "salary_annual": null,
+  "dedupe_key": "base 2 solutions|senior java developer|annapolis junction md",
+  "date_posted": "2026-12-27",
+  "first_seen_at": "2026-12-28T04:13:15Z",
+  "last_seen_at": "2026-12-28T04:13:15Z",
+  "sources": [
+   {
+    "platform": "LinkedIn",
+    "url": "https://www.linkedin.com/jobs/view/4505530048",
+    "seen_day": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": 174,
+  "title": "Senior Full Stack Software Engineer - Java, React, AWS",
+  "company": "Empower",
+  "location": "Greenwood Village, CO, USA",
+  "category": "Java",
+  "is_remote": false,
+  "salary_min": null,
+  "salary_max": null,
+  "salary_interval": null,
+  "salary_currency": null,
+  "salary_annual": null,
+  "dedupe_key": "empower|senior full stack software engineer java react aws|greenwood village co",
+  "date_posted": "2026-12-27",
+  "first_seen_at": "2026-12-28T04:13:15Z",
+  "last_seen_at": "2026-12-28T04:13:15Z",
+  "sources": [
+   {
+    "platform": "LinkedIn",
+    "url": "https://www.linkedin.com/jobs/view/4497743135",
+    "seen_day": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": 175,
+  "title": "Senior Java Developer",
+  "company": "Base-2 Solutions",
+  "location": "Washington, DC, USA",
+  "category": "Java",
+  "is_remote": false,
+  "salary_min": null,
+  "salary_max": null,
+  "salary_interval": null,
+  "salary_currency": null,
+  "salary_annual": null,
+  "dedupe_key": "base 2 solutions|senior java developer|washington dc",
+  "date_posted": "2026-12-27",
+  "first_seen_at": "2026-12-28T04:13:15Z",
+  "last_seen_at": "2026-12-28T04:13:15Z",
+  "sources": [
+   {
+    "platform": "LinkedIn",
+    "url": "https://www.linkedin.com/jobs/view/4505529746",
+    "seen_day": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": 176,
+  "title": "Software Engineer (Java and Big Data)",
+  "company": "Equifax",
+  "location": "Alpharetta, GA, USA",
+  "category": "Java",
+  "is_remote": false,
+  "salary_min": null,
+  "salary_max": null,
+  "salary_interval": null,
+  "salary_currency": null,
+  "salary_annual": null,
+  "dedupe_key": "equifax|software engineer java and big data|alpharetta ga",
+  "date_posted": "2026-12-27",
+  "first_seen_at": "2026-12-28T04:13:15Z",
+  "last_seen_at": "2026-12-28T04:13:15Z",
+  "sources": [
+   {
+    "platform": "LinkedIn",
+    "url": "https://www.linkedin.com/jobs/view/4473360963",
+    "seen_day": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": 177,
+  "title": "AI Software Developer (Mid-level) - TS/SCI with Polygraph",
+  "company": "General Dynamics Information Technology",
+  "location": "Chantilly, VA, USA",
+  "category": "AI/ML",
+  "is_remote": false,
+  "salary_min": null,
+  "salary_max": null,
+  "salary_interval": null,
+  "salary_currency": null,
+  "salary_annual": null,
+  "dedupe_key": "general dynamics information technology|ai software developer mid level ts sci with polygraph|chantilly va",
+  "date_posted": "2026-12-27",
+  "first_seen_at": "2026-12-28T04:13:15Z",
+  "last_seen_at": "2026-12-28T04:13:15Z",
+  "sources": [
+   {
+    "platform": "LinkedIn",
+    "url": "https://www.linkedin.com/jobs/view/4454801655",
+    "seen_day": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": 178,
+  "title": "Full Stack Developer - .NET/Python",
+  "company": "Deloitte",
+  "location": "Mechanicsburg, PA, USA",
+  "category": "Python",
+  "is_remote": false,
+  "salary_min": null,
+  "salary_max": null,
+  "salary_interval": null,
+  "salary_currency": null,
+  "salary_annual": null,
+  "dedupe_key": "deloitte|full stack developer net python|mechanicsburg pa",
+  "date_posted": "2026-12-27",
+  "first_seen_at": "2026-12-28T04:13:15Z",
+  "last_seen_at": "2026-12-28T04:13:15Z",
+  "sources": [
+   {
+    "platform": "LinkedIn",
+    "url": "https://www.linkedin.com/jobs/view/4491051625",
+    "seen_day": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": 179,
+  "title": "ML Engineer",
+  "company": "Fonzi AI",
+  "location": "New York, NY, USA",
+  "category": "AI/ML",
+  "is_remote": false,
+  "salary_min": null,
+  "salary_max": null,
+  "salary_interval": null,
+  "salary_currency": null,
+  "salary_annual": null,
+  "dedupe_key": "fonzi ai|ml engineer|new york ny",
+  "date_posted": "2026-12-27",
+  "first_seen_at": "2026-12-28T04:13:15Z",
+  "last_seen_at": "2026-12-28T04:13:15Z",
+  "sources": [
+   {
+    "platform": "LinkedIn",
+    "url": "https://www.linkedin.com/jobs/view/4506639178",
+    "seen_day": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": 180,
+  "title": "Machine Learning Engineer - Payroll",
+  "company": "Workday",
+  "location": "Pleasanton, CA, USA",
+  "category": "AI/ML",
+  "is_remote": false,
+  "salary_min": null,
+  "salary_max": null,
+  "salary_interval": null,
+  "salary_currency": null,
+  "salary_annual": null,
+  "dedupe_key": "workday|machine learning engineer payroll|pleasanton ca",
+  "date_posted": "2026-12-27",
+  "first_seen_at": "2026-12-28T04:13:15Z",
+  "last_seen_at": "2026-12-28T04:13:15Z",
+  "sources": [
+   {
+    "platform": "LinkedIn",
+    "url": "https://www.linkedin.com/jobs/view/4463081766",
+    "seen_day": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": 181,
+  "title": "Principal Machine Learning Engineer (Prisma AIRS)",
+  "company": "Palo Alto Networks",
+  "location": "Santa Clara, CA, USA",
+  "category": "AI/ML",
+  "is_remote": false,
+  "salary_min": null,
+  "salary_max": null,
+  "salary_interval": null,
+  "salary_currency": null,
+  "salary_annual": null,
+  "dedupe_key": "palo alto networks|principal machine learning engineer prisma airs|santa clara ca",
+  "date_posted": "2026-12-27",
+  "first_seen_at": "2026-12-28T04:13:15Z",
+  "last_seen_at": "2026-12-28T04:13:15Z",
+  "sources": [
+   {
+    "platform": "LinkedIn",
+    "url": "https://www.linkedin.com/jobs/view/4473186479",
+    "seen_day": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": 182,
+  "title": "Sr. Machine Learning Engineer, EPD Ads",
+  "company": "Pinterest",
+  "location": "San Francisco, CA, USA",
+  "category": "AI/ML",
+  "is_remote": false,
+  "salary_min": null,
+  "salary_max": null,
+  "salary_interval": null,
+  "salary_currency": null,
+  "salary_annual": null,
+  "dedupe_key": "pinterest|senior machine learning engineer epd ads|san francisco ca",
+  "date_posted": "2026-12-27",
+  "first_seen_at": "2026-12-28T04:13:15Z",
+  "last_seen_at": "2026-12-28T04:13:15Z",
+  "sources": [
+   {
+    "platform": "LinkedIn",
+    "url": "https://www.linkedin.com/jobs/view/3981023528",
+    "seen_day": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": 183,
+  "title": "Machine Learning Engineer II",
+  "company": "Roche",
+  "location": "Amherst, MA, USA",
+  "category": "AI/ML",
+  "is_remote": false,
+  "salary_min": null,
+  "salary_max": null,
+  "salary_interval": null,
+  "salary_currency": null,
+  "salary_annual": null,
+  "dedupe_key": "roche|machine learning engineer ii|amherst ma",
+  "date_posted": "2026-12-27",
+  "first_seen_at": "2026-12-28T04:13:15Z",
+  "last_seen_at": "2026-12-28T04:13:15Z",
+  "sources": [
+   {
+    "platform": "LinkedIn",
+    "url": "https://www.linkedin.com/jobs/view/4498919523",
+    "seen_day": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": 184,
+  "title": "Machine Learning Engineer",
+  "company": "Superworq",
+  "location": "USA",
+  "category": "AI/ML",
+  "is_remote": false,
+  "salary_min": null,
+  "salary_max": null,
+  "salary_interval": null,
+  "salary_currency": null,
+  "salary_annual": null,
+  "dedupe_key": "superworq|machine learning engineer|",
+  "date_posted": "2026-12-27",
+  "first_seen_at": "2026-12-28T04:13:15Z",
+  "last_seen_at": "2026-12-28T04:13:15Z",
+  "sources": [
+   {
+    "platform": "LinkedIn",
+    "url": "https://www.linkedin.com/jobs/view/4505510754",
     "seen_day": "2026-12-27"
    }
   ]
