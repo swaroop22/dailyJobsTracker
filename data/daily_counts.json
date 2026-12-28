@@ -2,7 +2,7 @@
  "2026-12-27": {
   "Dice": {
    "AI/ML": 37,
-   "Data Engineer": 16,
+   "Data Engineer": 17,
    "Java": 10,
    "Python": 1
   },
@@ -26,7 +26,7 @@
   },
   "all": {
    "AI/ML": 90,
-   "Data Engineer": 50,
+   "Data Engineer": 51,
    "Java": 33,
    "Python": 11
   }
