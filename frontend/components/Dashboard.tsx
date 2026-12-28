@@ -1,7 +1,8 @@
 'use client';
 
 import { useEffect, useRef, useState } from 'react';
-import { type Run, type Summary, request, useApi } from '@/lib/api';
+import { type Run, type Summary, request } from '@/lib/api';
+import { useApi } from '@/lib/useApi';
 import BoardStatusBar from './BoardStatusBar';
 import CategoryBreakdownChart from './CategoryBreakdownChart';
 import JobTable from './JobTable';
@@ -54,14 +55,20 @@ export default function Dashboard() {
           <h1 className="text-2xl font-semibold tracking-tight">Daily Jobs Tracker</h1>
           <p className="text-sm text-muted">New Java, Data Engineer, Python and AI/ML postings, updated daily</p>
         </div>
-        <button
-          type="button"
-          onClick={refresh}
-          disabled={starting || running}
-          className="button border-transparent bg-accent text-on-accent hover:bg-accent hover:opacity-90"
-        >
-          {running ? 'Checking boards…' : 'Refresh now'}
-        </button>
+        {summary.data?.refresh_url ? (
+          <a href={summary.data.refresh_url} target="_blank" rel="noopener noreferrer" className="button">
+            Run on GitHub
+          </a>
+        ) : (
+          <button
+            type="button"
+            onClick={refresh}
+            disabled={starting || running}
+            className="button border-transparent bg-accent text-on-accent hover:bg-accent hover:opacity-90"
+          >
+            {running ? 'Checking boards…' : 'Refresh now'}
+          </button>
+        )}
       </header>
 
       {summary.data?.demo_mode && (

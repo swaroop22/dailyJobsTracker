@@ -7,7 +7,8 @@ It scrapes once a day, puts each job in one category, merges duplicates across b
 DailyJobsTracker/
 ├── .env.example              every setting, with its default
 ├── docker-compose.yml
-├── render.yaml               Render blueprint: API and database
+├── .github/workflows/scrape.yml   daily scrape on GitHub Actions
+├── data/                     results as JSON, written by that workflow
 ├── backend/
 │   ├── main.py               API endpoints and the daily scheduler
 │   ├── scraper.py            one adapter per board
@@ -15,6 +16,8 @@ DailyJobsTracker/
 │   ├── pipeline.py           a run: fetch, classify, dedupe, store, count
 │   ├── analytics.py          queries behind the dashboard
 │   ├── database.py           tables (SQLite or PostgreSQL)
+│   ├── json_store.py         loads and saves data/
+│   ├── run_once.py           one scrape, for the workflow
 │   ├── demo_data.py          made-up postings for DEMO_MODE
 │   ├── config.py             reads the environment
 │   ├── requirements.txt, requirements-dev.txt, Dockerfile
@@ -22,12 +25,13 @@ DailyJobsTracker/
 └── frontend/                 Next.js, Tailwind CSS, Recharts
     ├── app/
     │   ├── page.tsx, layout.tsx, globals.css
-    │   └── api/[...path]/route.ts   forwards /api/* to the backend
+    │   └── api/[...path]/route.ts   answers /api/*, from the backend or data/
     ├── components/
     │   ├── Dashboard.tsx, KpiCards.tsx, BoardStatusBar.tsx
     │   ├── CategoryBreakdownChart.tsx, TrendChart.tsx, ChartCard.tsx
     │   └── JobTable.tsx
-    ├── lib/api.ts            types and data fetching
+    ├── lib/api.ts, useApi.ts types and data fetching
+    ├── lib/json-source.ts    answers /api/* from data/ on Vercel
     └── Dockerfile
 ```
 
@@ -73,20 +77,30 @@ docker compose up --build
 Open http://localhost:3000. For PostgreSQL, set `DATABASE_URL` in `.env` as shown there and run
 `docker compose --profile postgres up --build`.
 
-## Deploy: Render (API) and Vercel (dashboard)
+## Deploy for free: GitHub Actions and Vercel
 
-1. **Render:** choose New > Blueprint and pick this repository. `render.yaml` sets up the API and a PostgreSQL
-   database. Both are paid plans, and Render shows the price before you confirm. A free web service sleeps when idle
-   and would miss the daily scrape.
-2. Copy the API's address from Render, and check that `<address>/api/health` answers.
-3. **Vercel:** import this repository, set the root directory to `frontend`, and add the environment variable
-   `BACKEND_URL` with the API's address.
+No server or database is needed. `.github/workflows/scrape.yml` scrapes every morning and commits the results to
+`data/` as JSON. The dashboard on Vercel reads those files from this repository, which must stay public.
 
-Boards block cloud servers sooner than home connections, so expect to need `PROXIES` (add it in Render's environment
-settings).
+```
+data/meta.json              latest run and its status on each board
+data/daily_counts.json      new jobs per day, board and category
+data/jobs/YYYY-MM-DD.json   unique jobs first seen that day
+```
 
-There is no login: anyone with the address can view the dashboard and press Refresh (at most once per
-`REFRESH_COOLDOWN_SECONDS`). Put it behind Vercel's deployment protection or similar if that matters.
+1. In [Vercel](https://vercel.com/new), import this repository and set the root directory to `frontend`. No environment
+   variables are needed.
+2. To scrape right away, open the repository's Actions tab, choose Daily scrape, then Run workflow.
+
+By default the dashboard links to that page instead of showing "Refresh now". To get the button, create a fine-grained
+GitHub token for this repository only, with Actions (read and write) and Contents (read), and add it in Vercel as
+`GH_ACTIONS_TOKEN`. Anyone who can open the dashboard can then start a run, at most every 5 minutes.
+
+New results can take about 5 minutes to show without a token. The job table covers the last 30 tracked days; the JSON
+files keep everything. Settings from `.env.example` can be added under `env:` in the workflow, and `PROXIES` belongs in
+a repository secret. In a fork, set `GITHUB_REPO=owner/name` in Vercel.
+
+To run the full app on a server instead, deploy `backend/Dockerfile`, and set `BACKEND_URL` for the dashboard.
 
 ## How it works
 

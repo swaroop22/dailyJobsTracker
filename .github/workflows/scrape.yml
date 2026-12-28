@@ -1,0 +1,48 @@
+name: Daily scrape
+
+on:
+  schedule:
+    - cron: "17 10 * * *" # UTC: 6:17 AM in New York in summer, 5:17 AM in winter
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: scrape
+
+jobs:
+  scrape:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: backend/requirements.txt
+      - run: pip install -q -r backend/requirements.txt
+
+      - name: Scrape and update the JSON files
+        working-directory: backend
+        env:
+          # Optional: add these under Settings > Secrets and variables > Actions
+          PROXIES: ${{ secrets.PROXIES }}
+          MONSTER_FEED_URL: ${{ secrets.MONSTER_FEED_URL }}
+          MONSTER_FEED_KEY: ${{ secrets.MONSTER_FEED_KEY }}
+          TRIGGER: ${{ github.event_name == 'schedule' && 'scheduled' || 'manual' }}
+        run: python run_once.py ../data "$TRIGGER"
+
+      - name: Commit the results
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data
+          if git diff --cached --quiet; then
+            echo "Nothing changed"
+            exit 0
+          fi
+          git commit -q -m "Update job data"
+          git pull -q --rebase
+          git push -q

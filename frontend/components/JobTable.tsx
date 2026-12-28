@@ -1,7 +1,8 @@
 'use client';
 
 import { useEffect, useState } from 'react';
-import { CATEGORIES, type Job, type JobPage, PLATFORMS, salaryText, shortDay, useApi } from '@/lib/api';
+import { CATEGORIES, type Job, type JobPage, PLATFORMS, salaryText, shortDay } from '@/lib/api';
+import { useApi } from '@/lib/useApi';
 
 const PAGE_SIZE = 25;
 const EMPTY = { q: '', category: '', platform: '', remote: '', location: '', sort: 'newest' };

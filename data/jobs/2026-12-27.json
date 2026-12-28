@@ -1,0 +1,2834 @@
+[
+ {
+  "id": 1,
+  "title": "Senior Software Engineer",
+  "company": "Cheap Sweep",
+  "location": "Remote, USA",
+  "category": "Python",
+  "is_remote": true,
+  "salary_min": 150.0,
+  "salary_max": 200.0,
+  "salary_interval": "hourly",
+  "salary_currency": "USD",
+  "salary_annual": 416000.0,
+  "dedupe_key": "cheap sweep|senior software engineer|remote",
+  "date_posted": "2026-12-27",
+  "first_seen_at": "2026-12-28T03:55:14Z",
+  "last_seen_at": "2026-12-28T03:55:14Z",
+  "sources": [
+   {
+    "platform": "Indeed",
+    "url": "https://www.indeed.com/viewjob?jk=7cbd0ff41cd4913e",
+    "seen_day": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": 2,
+  "title": "Software Developer - AI Transformation",
+  "company": "Medical Mutual of Ohio",
+  "location": "Cleveland, OH, USA",
+  "category": "AI/ML",
+  "is_remote": false,
+  "salary_min": null,
+  "salary_max": null,
+  "salary_interval": null,
+  "salary_currency": null,
+  "salary_annual": null,
+  "dedupe_key": "medical mutual of ohio|software developer ai transformation|cleveland oh",
+  "date_posted": "2026-12-27",
+  "first_seen_at": "2026-12-28T03:55:14Z",
+  "last_seen_at": "2026-12-28T03:55:14Z",
+  "sources": [
+   {
+    "platform": "Indeed",
+    "url": "https://www.indeed.com/viewjob?jk=f4be8c839c49de87",
+    "seen_day": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": 3,
+  "title": "Mid-Level Machine Learning Engineer",
+  "company": "CLERA",
+  "location": "San Francisco, CA, USA",
+  "category": "AI/ML",
+  "is_remote": false,
+  "salary_min": 140000.0,
+  "salary_max": null,
+  "salary_interval": "yearly",
+  "salary_currency": "USD",
+  "salary_annual": 140000.0,
+  "dedupe_key": "clera|mid level machine learning engineer|san francisco ca",
+  "date_posted": "2026-12-27",
+  "first_seen_at": "2026-12-28T03:55:14Z",
+  "last_seen_at": "2026-12-28T03:55:14Z",
+  "sources": [
+   {
+    "platform": "Indeed",
+    "url": "https://www.indeed.com/viewjob?jk=2cede43ebbdf1bf1",
+    "seen_day": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": 4,
+  "title": "Systems Engineer 3 (AI-focused)",
+  "company": "Base-2 Solutions, LLC",
+  "location": "Annapolis Junction, MD, USA",
+  "category": "AI/ML",
+  "is_remote": false,
+  "salary_min": null,
+  "salary_max": null,
+  "salary_interval": null,
+  "salary_currency": null,
+  "salary_annual": null,
+  "dedupe_key": "base 2 solutions|systems engineer 3 ai focused|annapolis junction md",
+  "date_posted": "2026-12-27",
+  "first_seen_at": "2026-12-28T03:55:14Z",
+  "last_seen_at": "2026-12-28T03:55:14Z",
+  "sources": [
+   {
+    "platform": "Indeed",
+    "url": "https://www.indeed.com/viewjob?jk=b712b7db600f61df",
+    "seen_day": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": 5,
+  "title": "Senior Data Engineer",
+  "company": "Smithers Group",
+  "location": "Fairlawn, OH, USA",
+  "category": "Data Engineer",
+  "is_remote": false,
+  "salary_min": null,
+  "salary_max": null,
+  "salary_interval": null,
+  "salary_currency": null,
+  "salary_annual": null,
+  "dedupe_key": "smithers group|senior data engineer|fairlawn oh",
+  "date_posted": "2026-12-27",
+  "first_seen_at": "2026-12-28T03:55:14Z",
+  "last_seen_at": "2026-12-28T03:55:14Z",
+  "sources": [
+   {
+    "platform": "Indeed",
+    "url": "https://www.indeed.com/viewjob?jk=0fea5aed0c192a33",
+    "seen_day": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": 6,
+  "title": "Java Full Stack Engineer",
+  "company": "Guidehouse",
+  "location": "Bethesda, MD, USA",
+  "category": "Java",
+  "is_remote": false,
+  "salary_min": 98000.0,
+  "salary_max": 163000.0,
+  "salary_interval": "yearly",
+  "salary_currency": "USD",
+  "salary_annual": 163000.0,
+  "dedupe_key": "guidehouse|java full stack engineer|bethesda md",
+  "date_posted": "2026-12-27",
+  "first_seen_at": "2026-12-28T03:55:14Z",
+  "last_seen_at": "2026-12-28T03:55:14Z",
+  "sources": [
+   {
+    "platform": "Indeed",
+    "url": "https://www.indeed.com/viewjob?jk=c06e7147188f96f2",
+    "seen_day": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": 7,
+  "title": "Software Developers",
+  "company": "Guidehouse",
+  "location": "McLean, VA, USA",
+  "category": "AI/ML",
+  "is_remote": false,
+  "salary_min": 98000.0,
+  "salary_max": 163000.0,
+  "salary_interval": "yearly",
+  "salary_currency": "USD",
+  "salary_annual": 163000.0,
+  "dedupe_key": "guidehouse|software developers|mclean va",
+  "date_posted": "2026-12-27",
+  "first_seen_at": "2026-12-28T03:55:14Z",
+  "last_seen_at": "2026-12-28T03:55:14Z",
+  "sources": [
+   {
+    "platform": "Indeed",
+    "url": "https://www.indeed.com/viewjob?jk=06d682a440171ee6",
+    "seen_day": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": 8,
+  "title": "Full Stack Developer with Cloud and DevOps Experience",
+  "company": "Guidehouse",
+  "location": "Bethesda, MD, USA",
+  "category": "Java",
+  "is_remote": false,
+  "salary_min": 98000.0,
+  "salary_max": 163000.0,
+  "salary_interval": "yearly",
+  "salary_currency": "USD",
+  "salary_annual": 163000.0,
+  "dedupe_key": "guidehouse|full stack developer with cloud and devops experience|bethesda md",
+  "date_posted": "2026-12-27",
+  "first_seen_at": "2026-12-28T03:55:14Z",
+  "last_seen_at": "2026-12-28T03:55:14Z",
+  "sources": [
+   {
+    "platform": "Indeed",
+    "url": "https://www.indeed.com/viewjob?jk=0db1815a6f86f805",
+    "seen_day": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": 9,
+  "title": "Journeyman Appian Developer",
+  "company": "Guidehouse",
+  "location": "San Antonio, TX, USA",
+  "category": "Java",
+  "is_remote": false,
+  "salary_min": 92000.0,
+  "salary_max": 153000.0,
+  "salary_interval": "yearly",
+  "salary_currency": "USD",
+  "salary_annual": 153000.0,
+  "dedupe_key": "guidehouse|journeyman appian developer|san antonio tx",
+  "date_posted": "2026-12-27",
+  "first_seen_at": "2026-12-28T03:55:14Z",
+  "last_seen_at": "2026-12-28T03:55:14Z",
+  "sources": [
+   {
+    "platform": "Indeed",
+    "url": "https://www.indeed.com/viewjob?jk=f44caaebef123b42",
+    "seen_day": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": 10,
+  "title": "Senior Appian Developer",
+  "company": "Guidehouse",
+  "location": "Washington, DC, USA",
+  "category": "Java",
+  "is_remote": true,
+  "salary_min": 106000.0,
+  "salary_max": 176000.0,
+  "salary_interval": "yearly",
+  "salary_currency": "USD",
+  "salary_annual": 176000.0,
+  "dedupe_key": "guidehouse|senior appian developer|washington dc",
+  "date_posted": "2026-12-27",
+  "first_seen_at": "2026-12-28T03:55:14Z",
+  "last_seen_at": "2026-12-28T03:55:14Z",
+  "sources": [
+   {
+    "platform": "Indeed",
+    "url": "https://www.indeed.com/viewjob?jk=b8ef6a85a338a642",
+    "seen_day": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": 11,
+  "title": "Junior Software Developer",
+  "company": "Prescient Edge",
+  "location": "McLean, VA, USA",
+  "category": "Java",
+  "is_remote": false,
+  "salary_min": 95000.0,
+  "salary_max": 115000.0,
+  "salary_interval": "yearly",
+  "salary_currency": "USD",
+  "salary_annual": 115000.0,
+  "dedupe_key": "prescient edge|junior software developer|mclean va",
+  "date_posted": "2026-12-27",
+  "first_seen_at": "2026-12-28T03:55:14Z",
+  "last_seen_at": "2026-12-28T03:55:14Z",
+  "sources": [
+   {
+    "platform": "Indeed",
+    "url": "https://www.indeed.com/viewjob?jk=80a2b2a5f84ca029",
+    "seen_day": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": 12,
+  "title": "Sr. Software Engineer",
+  "company": "Xylo Consulting LLC",
+  "location": "Neptune City, NJ, USA",
+  "category": "Java",
+  "is_remote": false,
+  "salary_min": 99800.0,
+  "salary_max": 121000.0,
+  "salary_interval": "yearly",
+  "salary_currency": "USD",
+  "salary_annual": 121000.0,
+  "dedupe_key": "xylo consulting|senior software engineer|neptune city nj",
+  "date_posted": "2026-12-27",
+  "first_seen_at": "2026-12-28T03:55:14Z",
+  "last_seen_at": "2026-12-28T03:55:14Z",
+  "sources": [
+   {
+    "platform": "Indeed",
+    "url": "https://www.indeed.com/viewjob?jk=879dfd91dd8f380d",
+    "seen_day": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": 13,
+  "title": "Full-Stack React Software Engineer III",
+  "company": "JPMorganChase",
+  "location": "Jersey City, NJ, USA",
+  "category": "AI/ML",
+  "is_remote": false,
+  "salary_min": 137750.0,
+  "salary_max": 185000.0,
+  "salary_interval": "yearly",
+  "salary_currency": "USD",
+  "salary_annual": 185000.0,
+  "dedupe_key": "jpmorganchase|full stack react software engineer iii|jersey city nj",
+  "date_posted": "2026-12-27",
+  "first_seen_at": "2026-12-28T03:55:14Z",
+  "last_seen_at": "2026-12-28T03:55:14Z",
+  "sources": [
+   {
+    "platform": "Indeed",
+    "url": "https://www.indeed.com/viewjob?jk=22dc8f7999943f47",
+    "seen_day": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": 14,
+  "title": "Web Developer and Site Administrator",
+  "company": "Planetary Science Institute",
+  "location": "Tucson, AZ, USA",
+  "category": "Java",
+  "is_remote": false,
+  "salary_min": 53200.0,
+  "salary_max": 64100.0,
+  "salary_interval": "yearly",
+  "salary_currency": "USD",
+  "salary_annual": 64100.0,
+  "dedupe_key": "planetary science institute|web developer and site administrator|tucson az",
+  "date_posted": "2026-12-27",
+  "first_seen_at": "2026-12-28T03:55:14Z",
+  "last_seen_at": "2026-12-28T03:55:14Z",
+  "sources": [
+   {
+    "platform": "Indeed",
+    "url": "https://www.indeed.com/viewjob?jk=4cd7ff0dd0a3cb30",
+    "seen_day": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": 15,
+  "title": "Senior Software Developer - Top SECRET - Fully ONSITE",
+  "company": "Visual Soft, Inc",
+  "location": "Huntsville, AL, USA",
+  "category": "Java",
+  "is_remote": false,
+  "salary_min": null,
+  "salary_max": null,
+  "salary_interval": null,
+  "salary_currency": null,
+  "salary_annual": null,
+  "dedupe_key": "visual soft|senior software developer top secret fully onsite|huntsville al",
+  "date_posted": "2026-12-27",
+  "first_seen_at": "2026-12-28T03:55:14Z",
+  "last_seen_at": "2026-12-28T03:55:14Z",
+  "sources": [
+   {
+    "platform": "Indeed",
+    "url": "https://www.indeed.com/viewjob?jk=508e4bcfc86315f6",
+    "seen_day": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": 16,
+  "title": "Software/Web Developer",
+  "company": "Base-2 Solutions, LLC",
+  "location": "Dayton, OH, USA",
+  "category": "Java",
+  "is_remote": false,
+  "salary_min": null,
+  "salary_max": null,
+  "salary_interval": null,
+  "salary_currency": null,
+  "salary_annual": null,
+  "dedupe_key": "base 2 solutions|software web developer|dayton oh",
+  "date_posted": "2026-12-27",
+  "first_seen_at": "2026-12-28T03:55:14Z",
+  "last_seen_at": "2026-12-28T03:55:14Z",
+  "sources": [
+   {
+    "platform": "Indeed",
+    "url": "https://www.indeed.com/viewjob?jk=4e2dbe62e79b1aca",
+    "seen_day": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": 17,
+  "title": "QA Engineer - Software",
+  "company": "Avero",
+  "location": "Elkhart, IN, USA",
+  "category": "Java",
+  "is_remote": false,
+  "salary_min": null,
+  "salary_max": null,
+  "salary_interval": null,
+  "salary_currency": null,
+  "salary_annual": null,
+  "dedupe_key": "avero|qa engineer software|elkhart in",
+  "date_posted": "2026-12-27",
+  "first_seen_at": "2026-12-28T03:55:14Z",
+  "last_seen_at": "2026-12-28T03:55:14Z",
+  "sources": [
+   {
+    "platform": "Indeed",
+    "url": "https://www.indeed.com/viewjob?jk=2366c299b7915172",
+    "seen_day": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": 18,
+  "title": "Full-Stack Software Engineer, Reinforcement Learning",
+  "company": "CLERA",
+  "location": "San Francisco, CA, USA",
+  "category": "Python",
+  "is_remote": false,
+  "salary_min": 130000.0,
+  "salary_max": 225000.0,
+  "salary_interval": "yearly",
+  "salary_currency": "USD",
+  "salary_annual": 225000.0,
+  "dedupe_key": "clera|full stack software engineer reinforcement learning|san francisco ca",
+  "date_posted": "2026-12-27",
+  "first_seen_at": "2026-12-28T03:55:14Z",
+  "last_seen_at": "2026-12-28T03:55:14Z",
+  "sources": [
+   {
+    "platform": "Indeed",
+    "url": "https://www.indeed.com/viewjob?jk=1d7df6cb21eb929f",
+    "seen_day": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": 19,
+  "title": "Senior Software Engineer",
+  "company": "Caddis Solutions",
+  "location": "Annapolis Junction, MD, USA",
+  "category": "Python",
+  "is_remote": false,
+  "salary_min": 225000.0,
+  "salary_max": 250000.0,
+  "salary_interval": "yearly",
+  "salary_currency": "USD",
+  "salary_annual": 250000.0,
+  "dedupe_key": "caddis solutions|senior software engineer|annapolis junction md",
+  "date_posted": "2026-12-27",
+  "first_seen_at": "2026-12-28T03:55:14Z",
+  "last_seen_at": "2026-12-28T03:55:14Z",
+  "sources": [
+   {
+    "platform": "Indeed",
+    "url": "https://www.indeed.com/viewjob?jk=dc2983ac5262e06b",
+    "seen_day": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": 20,
+  "title": "Senior Software Integration Engineer",
+  "company": "Caddis Solutions",
+  "location": "Annapolis Junction, MD, USA",
+  "category": "Data Engineer",
+  "is_remote": false,
+  "salary_min": 220000.0,
+  "salary_max": 240000.0,
+  "salary_interval": "yearly",
+  "salary_currency": "USD",
+  "salary_annual": 240000.0,
+  "dedupe_key": "caddis solutions|senior software integration engineer|annapolis junction md",
+  "date_posted": "2026-12-27",
+  "first_seen_at": "2026-12-28T03:55:14Z",
+  "last_seen_at": "2026-12-28T03:55:14Z",
+  "sources": [
+   {
+    "platform": "Indeed",
+    "url": "https://www.indeed.com/viewjob?jk=553c6aa3e4ccc54c",
+    "seen_day": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": 21,
+  "title": "Senior Software Engineer in Test",
+  "company": "Q2ebanking",
+  "location": "Austin, TX, USA",
+  "category": "Data Engineer",
+  "is_remote": false,
+  "salary_min": null,
+  "salary_max": null,
+  "salary_interval": null,
+  "salary_currency": null,
+  "salary_annual": null,
+  "dedupe_key": "q2ebanking|senior software engineer in test|austin tx",
+  "date_posted": "2026-12-27",
+  "first_seen_at": "2026-12-28T03:55:14Z",
+  "last_seen_at": "2026-12-28T03:55:14Z",
+  "sources": [
+   {
+    "platform": "Indeed",
+    "url": "https://www.indeed.com/viewjob?jk=bad7d56ac70c7015",
+    "seen_day": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": 22,
+  "title": "Salesforce Administrator",
+  "company": "The RealReal",
+  "location": "Bellflower, CA, USA",
+  "category": "AI/ML",
+  "is_remote": true,
+  "salary_min": 87210.0,
+  "salary_max": 122400.0,
+  "salary_interval": "yearly",
+  "salary_currency": "USD",
+  "salary_annual": 122400.0,
+  "dedupe_key": "the realreal|salesforce administrator|bellflower ca",
+  "date_posted": "2026-12-27",
+  "first_seen_at": "2026-12-28T03:55:14Z",
+  "last_seen_at": "2026-12-28T03:55:14Z",
+  "sources": [
+   {
+    "platform": "Indeed",
+    "url": "https://www.indeed.com/viewjob?jk=949aceef3aa4e252",
+    "seen_day": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": 23,
+  "title": "CTO / Technical Lead",
+  "company": "CLERA",
+  "location": "Austin, TX, USA",
+  "category": "AI/ML",
+  "is_remote": false,
+  "salary_min": 80000.0,
+  "salary_max": 130000.0,
+  "salary_interval": "yearly",
+  "salary_currency": "USD",
+  "salary_annual": 130000.0,
+  "dedupe_key": "clera|cto technical lead|austin tx",
+  "date_posted": "2026-12-27",
+  "first_seen_at": "2026-12-28T03:55:14Z",
+  "last_seen_at": "2026-12-28T03:55:14Z",
+  "sources": [
+   {
+    "platform": "Indeed",
+    "url": "https://www.indeed.com/viewjob?jk=9f38e1638047c47f",
+    "seen_day": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": 24,
+  "title": "Network Engineer II",
+  "company": "Torus Inc",
+  "location": "Salt Lake City, UT, USA",
+  "category": "Python",
+  "is_remote": false,
+  "salary_min": 90000.0,
+  "salary_max": 110000.0,
+  "salary_interval": "yearly",
+  "salary_currency": "USD",
+  "salary_annual": 110000.0,
+  "dedupe_key": "torus|network engineer ii|salt lake city ut",
+  "date_posted": "2026-12-27",
+  "first_seen_at": "2026-12-28T03:55:14Z",
+  "last_seen_at": "2026-12-28T03:55:14Z",
+  "sources": [
+   {
+    "platform": "Indeed",
+    "url": "https://www.indeed.com/viewjob?jk=2a65f42f62b5d4ea",
+    "seen_day": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": 25,
+  "title": "Senior Pavement Engineer",
+  "company": "High Performance Technologies, Inc. (HPTech)",
+  "location": "McLean, VA, USA",
+  "category": "AI/ML",
+  "is_remote": false,
+  "salary_min": null,
+  "salary_max": null,
+  "salary_interval": null,
+  "salary_currency": null,
+  "salary_annual": null,
+  "dedupe_key": "high performance technologies inc hptech|senior pavement engineer|mclean va",
+  "date_posted": "2026-12-27",
+  "first_seen_at": "2026-12-28T03:55:14Z",
+  "last_seen_at": "2026-12-28T03:55:14Z",
+  "sources": [
+   {
+    "platform": "Indeed",
+    "url": "https://www.indeed.com/viewjob?jk=77468d0b614c3bea",
+    "seen_day": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": 26,
+  "title": "Senior Database Engineer",
+  "company": "High Performance Technologies, Inc. (HPTech)",
+  "location": "McLean, VA, USA",
+  "category": "AI/ML",
+  "is_remote": false,
+  "salary_min": null,
+  "salary_max": null,
+  "salary_interval": null,
+  "salary_currency": null,
+  "salary_annual": null,
+  "dedupe_key": "high performance technologies inc hptech|senior database engineer|mclean va",
+  "date_posted": "2026-12-27",
+  "first_seen_at": "2026-12-28T03:55:14Z",
+  "last_seen_at": "2026-12-28T03:55:14Z",
+  "sources": [
+   {
+    "platform": "Indeed",
+    "url": "https://www.indeed.com/viewjob?jk=cfc9f546ecd68cc1",
+    "seen_day": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": 27,
+  "title": "Cyber Architect",
+  "company": "BAE Systems USA",
+  "location": "Hudson, NH, USA",
+  "category": "AI/ML",
+  "is_remote": false,
+  "salary_min": 97008.0,
+  "salary_max": 164914.0,
+  "salary_interval": "yearly",
+  "salary_currency": "USD",
+  "salary_annual": 164914.0,
+  "dedupe_key": "bae systems usa|cyber architect|hudson nh",
+  "date_posted": "2026-12-27",
+  "first_seen_at": "2026-12-28T03:55:14Z",
+  "last_seen_at": "2026-12-28T03:55:14Z",
+  "sources": [
+   {
+    "platform": "Indeed",
+    "url": "https://www.indeed.com/viewjob?jk=2f68b6b71ea7c679",
+    "seen_day": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": 28,
+  "title": "Jr AI Engineer",
+  "company": "Ancile Inc",
+  "location": "Dallas, TX, USA",
+  "category": "AI/ML",
+  "is_remote": false,
+  "salary_min": null,
+  "salary_max": null,
+  "salary_interval": null,
+  "salary_currency": null,
+  "salary_annual": null,
+  "dedupe_key": "ancile|junior ai engineer|dallas tx",
+  "date_posted": "2026-12-27",
+  "first_seen_at": "2026-12-28T03:55:14Z",
+  "last_seen_at": "2026-12-28T03:55:14Z",
+  "sources": [
+   {
+    "platform": "LinkedIn",
+    "url": "https://www.linkedin.com/jobs/view/4505517337",
+    "seen_day": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": 29,
+  "title": "Senior Machine Learning Engineer – NLP/LLM",
+  "company": "Thomson Reuters",
+  "location": "Brooklyn, NY, USA",
+  "category": "AI/ML",
+  "is_remote": false,
+  "salary_min": null,
+  "salary_max": null,
+  "salary_interval": null,
+  "salary_currency": null,
+  "salary_annual": null,
+  "dedupe_key": "thomson reuters|senior machine learning engineer nlp llm|brooklyn ny",
+  "date_posted": "2026-12-27",
+  "first_seen_at": "2026-12-28T03:55:14Z",
+  "last_seen_at": "2026-12-28T03:55:14Z",
+  "sources": [
+   {
+    "platform": "LinkedIn",
+    "url": "https://www.linkedin.com/jobs/view/4473817939",
+    "seen_day": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": 30,
+  "title": "Senior Agentic AI Engineer — Healthcare AI",
+  "company": "Deloitte",
+  "location": "Miami, FL, USA",
+  "category": "AI/ML",
+  "is_remote": false,
+  "salary_min": null,
+  "salary_max": null,
+  "salary_interval": null,
+  "salary_currency": null,
+  "salary_annual": null,
+  "dedupe_key": "deloitte|senior agentic ai engineer healthcare ai|miami fl",
+  "date_posted": "2026-12-27",
+  "first_seen_at": "2026-12-28T03:55:14Z",
+  "last_seen_at": "2026-12-28T03:55:14Z",
+  "sources": [
+   {
+    "platform": "LinkedIn",
+    "url": "https://www.linkedin.com/jobs/view/4475060384",
+    "seen_day": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": 31,
+  "title": "Senior Agentic AI Engineer — Healthcare AI",
+  "company": "Deloitte",
+  "location": "Greater Sacramento",
+  "category": "AI/ML",
+  "is_remote": false,
+  "salary_min": null,
+  "salary_max": null,
+  "salary_interval": null,
+  "salary_currency": null,
+  "salary_annual": null,
+  "dedupe_key": "deloitte|senior agentic ai engineer healthcare ai|greater sacramento",
+  "date_posted": "2026-12-27",
+  "first_seen_at": "2026-12-28T03:55:14Z",
+  "last_seen_at": "2026-12-28T03:55:14Z",
+  "sources": [
+   {
+    "platform": "LinkedIn",
+    "url": "https://www.linkedin.com/jobs/view/4475055659",
+    "seen_day": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": 32,
+  "title": "Senior Machine Learning Engineer – NLP/LLM",
+  "company": "Thomson Reuters",
+  "location": "Frisco, TX, USA",
+  "category": "AI/ML",
+  "is_remote": false,
+  "salary_min": null,
+  "salary_max": null,
+  "salary_interval": null,
+  "salary_currency": null,
+  "salary_annual": null,
+  "dedupe_key": "thomson reuters|senior machine learning engineer nlp llm|frisco tx",
+  "date_posted": "2026-12-27",
+  "first_seen_at": "2026-12-28T03:55:14Z",
+  "last_seen_at": "2026-12-28T03:55:14Z",
+  "sources": [
+   {
+    "platform": "LinkedIn",
+    "url": "https://www.linkedin.com/jobs/view/4473826633",
+    "seen_day": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": 33,
+  "title": "Senior Machine Learning Engineer",
+  "company": "Plenful",
+  "location": "San Francisco Bay Area",
+  "category": "AI/ML",
+  "is_remote": false,
+  "salary_min": null,
+  "salary_max": null,
+  "salary_interval": null,
+  "salary_currency": null,
+  "salary_annual": null,
+  "dedupe_key": "plenful|senior machine learning engineer|san francisco bay area",
+  "date_posted": "2026-12-27",
+  "first_seen_at": "2026-12-28T03:55:14Z",
+  "last_seen_at": "2026-12-28T03:55:14Z",
+  "sources": [
+   {
+    "platform": "LinkedIn",
+    "url": "https://www.linkedin.com/jobs/view/4444171613",
+    "seen_day": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": 34,
+  "title": "AI/ML Engineer III, Enterprise AI",
+  "company": "Ahold Delhaize USA",
+  "location": "Quincy, MA, USA",
+  "category": "AI/ML",
+  "is_remote": false,
+  "salary_min": null,
+  "salary_max": null,
+  "salary_interval": null,
+  "salary_currency": null,
+  "salary_annual": null,
+  "dedupe_key": "ahold delhaize usa|ai ml engineer iii enterprise ai|quincy ma",
+  "date_posted": "2026-12-27",
+  "first_seen_at": "2026-12-28T03:55:14Z",
+  "last_seen_at": "2026-12-28T03:55:14Z",
+  "sources": [
+   {
+    "platform": "LinkedIn",
+    "url": "https://www.linkedin.com/jobs/view/4482470014",
+    "seen_day": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": 35,
+  "title": "LLM / GenAI Engineer",
+  "company": "Evlo AI",
+  "location": "Austin, TX, USA",
+  "category": "AI/ML",
+  "is_remote": false,
+  "salary_min": null,
+  "salary_max": null,
+  "salary_interval": null,
+  "salary_currency": null,
+  "salary_annual": null,
+  "dedupe_key": "evlo ai|llm genai engineer|austin tx",
+  "date_posted": "2026-12-27",
+  "first_seen_at": "2026-12-28T03:55:14Z",
+  "last_seen_at": "2026-12-28T03:55:14Z",
+  "sources": [
+   {
+    "platform": "LinkedIn",
+    "url": "https://www.linkedin.com/jobs/view/4505525668",
+    "seen_day": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": 36,
+  "title": "Machine Learning Engineer, Public Sector",
+  "company": "Scale",
+  "location": "Honolulu, HI, USA",
+  "category": "AI/ML",
+  "is_remote": false,
+  "salary_min": null,
+  "salary_max": null,
+  "salary_interval": null,
+  "salary_currency": null,
+  "salary_annual": null,
+  "dedupe_key": "scale|machine learning engineer public sector|honolulu hi",
+  "date_posted": "2026-12-27",
+  "first_seen_at": "2026-12-28T03:55:14Z",
+  "last_seen_at": "2026-12-28T03:55:14Z",
+  "sources": [
+   {
+    "platform": "LinkedIn",
+    "url": "https://www.linkedin.com/jobs/view/4465822575",
+    "seen_day": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": 37,
+  "title": "Software Data Engineer",
+  "company": "Booz Allen Hamilton",
+  "location": "Honolulu, HI, USA",
+  "category": "Data Engineer",
+  "is_remote": false,
+  "salary_min": null,
+  "salary_max": null,
+  "salary_interval": null,
+  "salary_currency": null,
+  "salary_annual": null,
+  "dedupe_key": "booz allen hamilton|software data engineer|honolulu hi",
+  "date_posted": "2026-12-27",
+  "first_seen_at": "2026-12-28T03:55:14Z",
+  "last_seen_at": "2026-12-28T03:55:14Z",
+  "sources": [
+   {
+    "platform": "LinkedIn",
+    "url": "https://www.linkedin.com/jobs/view/4490793681",
+    "seen_day": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": 38,
+  "title": "Data Engineer II",
+  "company": "Deloitte",
+  "location": "McLean, VA, USA",
+  "category": "Data Engineer",
+  "is_remote": false,
+  "salary_min": null,
+  "salary_max": null,
+  "salary_interval": null,
+  "salary_currency": null,
+  "salary_annual": null,
+  "dedupe_key": "deloitte|data engineer ii|mclean va",
+  "date_posted": "2026-12-27",
+  "first_seen_at": "2026-12-28T03:55:14Z",
+  "last_seen_at": "2026-12-28T03:55:14Z",
+  "sources": [
+   {
+    "platform": "LinkedIn",
+    "url": "https://www.linkedin.com/jobs/view/4473989333",
+    "seen_day": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": 39,
+  "title": "Senior Data Engineer",
+  "company": "Plaid",
+  "location": "Greater Seattle Area",
+  "category": "Data Engineer",
+  "is_remote": false,
+  "salary_min": null,
+  "salary_max": null,
+  "salary_interval": null,
+  "salary_currency": null,
+  "salary_annual": null,
+  "dedupe_key": "plaid|senior data engineer|greater seattle area",
+  "date_posted": "2026-12-27",
+  "first_seen_at": "2026-12-28T03:55:14Z",
+  "last_seen_at": "2026-12-28T03:55:14Z",
+  "sources": [
+   {
+    "platform": "LinkedIn",
+    "url": "https://www.linkedin.com/jobs/view/4491029072",
+    "seen_day": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": 40,
+  "title": "Data Engineer, Foundations",
+  "company": "Superhuman",
+  "location": "Seattle, WA, USA",
+  "category": "Data Engineer",
+  "is_remote": false,
+  "salary_min": null,
+  "salary_max": null,
+  "salary_interval": null,
+  "salary_currency": null,
+  "salary_annual": null,
+  "dedupe_key": "superhuman|data engineer foundations|seattle wa",
+  "date_posted": "2026-12-27",
+  "first_seen_at": "2026-12-28T03:55:14Z",
+  "last_seen_at": "2026-12-28T03:55:14Z",
+  "sources": [
+   {
+    "platform": "LinkedIn",
+    "url": "https://www.linkedin.com/jobs/view/4488996047",
+    "seen_day": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": 41,
+  "title": "Data Engineer - Cloud/AI",
+  "company": "Vertiv",
+  "location": "Westerville, OH, USA",
+  "category": "Data Engineer",
+  "is_remote": false,
+  "salary_min": null,
+  "salary_max": null,
+  "salary_interval": null,
+  "salary_currency": null,
+  "salary_annual": null,
+  "dedupe_key": "vertiv|data engineer cloud ai|westerville oh",
+  "date_posted": "2026-12-27",
+  "first_seen_at": "2026-12-28T03:55:14Z",
+  "last_seen_at": "2026-12-28T03:55:14Z",
+  "sources": [
+   {
+    "platform": "LinkedIn",
+    "url": "https://www.linkedin.com/jobs/view/4369954288",
+    "seen_day": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": 42,
+  "title": "Data Engineer",
+  "company": "Church & Dwight Co., Inc.",
+  "location": "Ewing, NJ, USA",
+  "category": "Data Engineer",
+  "is_remote": false,
+  "salary_min": null,
+  "salary_max": null,
+  "salary_interval": null,
+  "salary_currency": null,
+  "salary_annual": null,
+  "dedupe_key": "church and dwight|data engineer|ewing nj",
+  "date_posted": "2026-12-27",
+  "first_seen_at": "2026-12-28T03:55:14Z",
+  "last_seen_at": "2026-12-28T03:55:14Z",
+  "sources": [
+   {
+    "platform": "LinkedIn",
+    "url": "https://www.linkedin.com/jobs/view/4483118770",
+    "seen_day": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": 43,
+  "title": "Data Engineer, Foundations",
+  "company": "Superhuman",
+  "location": "San Francisco, CA, USA",
+  "category": "Data Engineer",
+  "is_remote": false,
+  "salary_min": null,
+  "salary_max": null,
+  "salary_interval": null,
+  "salary_currency": null,
+  "salary_annual": null,
+  "dedupe_key": "superhuman|data engineer foundations|san francisco ca",
+  "date_posted": "2026-12-27",
+  "first_seen_at": "2026-12-28T03:55:14Z",
+  "last_seen_at": "2026-12-28T03:55:14Z",
+  "sources": [
+   {
+    "platform": "LinkedIn",
+    "url": "https://www.linkedin.com/jobs/view/4488995165",
+    "seen_day": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": 44,
+  "title": "Data Engineer",
+  "company": "HAVI",
+  "location": "Chicago, IL, USA",
+  "category": "Data Engineer",
+  "is_remote": false,
+  "salary_min": null,
+  "salary_max": null,
+  "salary_interval": null,
+  "salary_currency": null,
+  "salary_annual": null,
+  "dedupe_key": "havi|data engineer|chicago il",
+  "date_posted": "2026-12-27",
+  "first_seen_at": "2026-12-28T03:55:14Z",
+  "last_seen_at": "2026-12-28T03:55:14Z",
+  "sources": [
+   {
+    "platform": "LinkedIn",
+    "url": "https://www.linkedin.com/jobs/view/4437824943",
+    "seen_day": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": 45,
+  "title": "Data Engineer",
+  "company": "Evlo AI",
+  "location": "Minneapolis, MN, USA",
+  "category": "Data Engineer",
+  "is_remote": false,
+  "salary_min": null,
+  "salary_max": null,
+  "salary_interval": null,
+  "salary_currency": null,
+  "salary_annual": null,
+  "dedupe_key": "evlo ai|data engineer|minneapolis mn",
+  "date_posted": "2026-12-27",
+  "first_seen_at": "2026-12-28T03:55:14Z",
+  "last_seen_at": "2026-12-28T03:55:14Z",
+  "sources": [
+   {
+    "platform": "LinkedIn",
+    "url": "https://www.linkedin.com/jobs/view/4505540081",
+    "seen_day": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": 46,
+  "title": "Data Engineer",
+  "company": "SAIC",
+  "location": "Washington, DC, USA",
+  "category": "Data Engineer",
+  "is_remote": false,
+  "salary_min": null,
+  "salary_max": null,
+  "salary_interval": null,
+  "salary_currency": null,
+  "salary_annual": null,
+  "dedupe_key": "saic|data engineer|washington dc",
+  "date_posted": "2026-12-27",
+  "first_seen_at": "2026-12-28T03:55:14Z",
+  "last_seen_at": "2026-12-28T03:55:14Z",
+  "sources": [
+   {
+    "platform": "LinkedIn",
+    "url": "https://www.linkedin.com/jobs/view/4498895502",
+    "seen_day": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": 47,
+  "title": "Core Java Developer with project Experience in Fixed Income",
+  "company": "Synechron",
+  "location": "New York, NY, USA",
+  "category": "Java",
+  "is_remote": false,
+  "salary_min": null,
+  "salary_max": null,
+  "salary_interval": null,
+  "salary_currency": null,
+  "salary_annual": null,
+  "dedupe_key": "synechron|core java developer with project experience in fixed income|new york ny",
+  "date_posted": "2026-12-27",
+  "first_seen_at": "2026-12-28T03:55:14Z",
+  "last_seen_at": "2026-12-28T03:55:14Z",
+  "sources": [
+   {
+    "platform": "LinkedIn",
+    "url": "https://www.linkedin.com/jobs/view/4500719935",
+    "seen_day": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": 48,
+  "title": "Java Microservices Engineer – FLEXCUBE, OBPM & Corporate Banking",
+  "company": "Synechron",
+  "location": "New York, NY, USA",
+  "category": "Java",
+  "is_remote": false,
+  "salary_min": null,
+  "salary_max": null,
+  "salary_interval": null,
+  "salary_currency": null,
+  "salary_annual": null,
+  "dedupe_key": "synechron|java microservices engineer flexcube obpm and corporate banking|new york ny",
+  "date_posted": "2026-12-27",
+  "first_seen_at": "2026-12-28T03:55:14Z",
+  "last_seen_at": "2026-12-28T03:55:14Z",
+  "sources": [
+   {
+    "platform": "LinkedIn",
+    "url": "https://www.linkedin.com/jobs/view/4503832871",
+    "seen_day": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": 49,
+  "title": "Software Engineer III - Java/AWS/Kafka",
+  "company": "JPMorganChase",
+  "location": "Tampa, FL, USA",
+  "category": "Java",
+  "is_remote": false,
+  "salary_min": null,
+  "salary_max": null,
+  "salary_interval": null,
+  "salary_currency": null,
+  "salary_annual": null,
+  "dedupe_key": "jpmorganchase|software engineer iii java aws kafka|tampa fl",
+  "date_posted": "2026-12-27",
+  "first_seen_at": "2026-12-28T03:55:14Z",
+  "last_seen_at": "2026-12-28T03:55:14Z",
+  "sources": [
+   {
+    "platform": "LinkedIn",
+    "url": "https://www.linkedin.com/jobs/view/4491031878",
+    "seen_day": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": 50,
+  "title": "Senior Software Engineer - Java",
+  "company": "Enterprise Mobility",
+  "location": "St Louis, MO, USA",
+  "category": "Java",
+  "is_remote": false,
+  "salary_min": null,
+  "salary_max": null,
+  "salary_interval": null,
+  "salary_currency": null,
+  "salary_annual": null,
+  "dedupe_key": "enterprise mobility|senior software engineer java|st louis mo",
+  "date_posted": "2026-12-27",
+  "first_seen_at": "2026-12-28T03:55:14Z",
+  "last_seen_at": "2026-12-28T03:55:14Z",
+  "sources": [
+   {
+    "platform": "LinkedIn",
+    "url": "https://www.linkedin.com/jobs/view/4489843273",
+    "seen_day": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": 51,
+  "title": "Java Developer",
+  "company": "Conduent",
+  "location": "Atlanta, GA, USA",
+  "category": "Java",
+  "is_remote": false,
+  "salary_min": null,
+  "salary_max": null,
+  "salary_interval": null,
+  "salary_currency": null,
+  "salary_annual": null,
+  "dedupe_key": "conduent|java developer|atlanta ga",
+  "date_posted": "2026-12-27",
+  "first_seen_at": "2026-12-28T03:55:14Z",
+  "last_seen_at": "2026-12-28T03:55:14Z",
+  "sources": [
+   {
+    "platform": "LinkedIn",
+    "url": "https://www.linkedin.com/jobs/view/4446895474",
+    "seen_day": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": 52,
+  "title": "Python Developer",
+  "company": "Synechron",
+  "location": "Charlotte, NC, USA",
+  "category": "Python",
+  "is_remote": false,
+  "salary_min": null,
+  "salary_max": null,
+  "salary_interval": null,
+  "salary_currency": null,
+  "salary_annual": null,
+  "dedupe_key": "synechron|python developer|charlotte nc",
+  "date_posted": "2026-12-27",
+  "first_seen_at": "2026-12-28T03:55:14Z",
+  "last_seen_at": "2026-12-28T03:55:14Z",
+  "sources": [
+   {
+    "platform": "LinkedIn",
+    "url": "https://www.linkedin.com/jobs/view/4468932844",
+    "seen_day": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": 53,
+  "title": "Senior Software Engineer (Python / AI Insurance SaaS)",
+  "company": "CCC Intelligent Solutions",
+  "location": "New York, NY, USA",
+  "category": "Python",
+  "is_remote": false,
+  "salary_min": null,
+  "salary_max": null,
+  "salary_interval": null,
+  "salary_currency": null,
+  "salary_annual": null,
+  "dedupe_key": "ccc intelligent solutions|senior software engineer python ai insurance saas|new york ny",
+  "date_posted": "2026-12-27",
+  "first_seen_at": "2026-12-28T03:55:14Z",
+  "last_seen_at": "2026-12-28T03:55:14Z",
+  "sources": [
+   {
+    "platform": "LinkedIn",
+    "url": "https://www.linkedin.com/jobs/view/4491004163",
+    "seen_day": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": 54,
+  "title": "Senior Lead Software Engineer - Python - AI/LLM",
+  "company": "JPMorganChase",
+  "location": "Plano, TX, USA",
+  "category": "AI/ML",
+  "is_remote": false,
+  "salary_min": null,
+  "salary_max": null,
+  "salary_interval": null,
+  "salary_currency": null,
+  "salary_annual": null,
+  "dedupe_key": "jpmorganchase|senior lead software engineer python ai llm|plano tx",
+  "date_posted": "2026-12-27",
+  "first_seen_at": "2026-12-28T03:55:14Z",
+  "last_seen_at": "2026-12-28T03:55:14Z",
+  "sources": [
+   {
+    "platform": "LinkedIn",
+    "url": "https://www.linkedin.com/jobs/view/4456440763",
+    "seen_day": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": 55,
+  "title": "Lead Software Engineer (Java/AI)",
+  "company": "Disney Experiences",
+  "location": "Orlando, Florida, USA",
+  "category": "Java",
+  "is_remote": false,
+  "salary_min": null,
+  "salary_max": null,
+  "salary_interval": null,
+  "salary_currency": null,
+  "salary_annual": null,
+  "dedupe_key": "disney experiences|lead software engineer java ai|orlando fl",
+  "date_posted": "2026-12-27",
+  "first_seen_at": "2026-12-28T03:55:16Z",
+  "last_seen_at": "2026-12-28T03:55:16Z",
+  "sources": [
+   {
+    "platform": "Dice",
+    "url": "https://www.dice.com/direct-apply/ed82d4a4-d7f0-4ef5-9d2f-b787f817914b",
+    "seen_day": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": 56,
+  "title": "Senior Machine Learning Engineering Manager, Ad Platforms",
+  "company": "Disney Entertainment and ESPN Product & Technology",
+  "location": "Seattle, Washington, USA",
+  "category": "AI/ML",
+  "is_remote": false,
+  "salary_min": null,
+  "salary_max": null,
+  "salary_interval": null,
+  "salary_currency": null,
+  "salary_annual": null,
+  "dedupe_key": "disney entertainment and espn product and technology|senior machine learning engineering manager ad platforms|seattle wa",
+  "date_posted": "2026-12-27",
+  "first_seen_at": "2026-12-28T03:55:16Z",
+  "last_seen_at": "2026-12-28T03:55:16Z",
+  "sources": [
+   {
+    "platform": "Dice",
+    "url": "https://www.dice.com/direct-apply/139a9415-c53a-4e1d-9020-7b38d0891a9c",
+    "seen_day": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": 57,
+  "title": "Manager, Machine Learning Engineering - Ad Platforms",
+  "company": "Disney Entertainment and ESPN Product & Technology",
+  "location": "Seattle, Washington, USA",
+  "category": "AI/ML",
+  "is_remote": false,
+  "salary_min": null,
+  "salary_max": null,
+  "salary_interval": null,
+  "salary_currency": null,
+  "salary_annual": null,
+  "dedupe_key": "disney entertainment and espn product and technology|manager machine learning engineering ad platforms|seattle wa",
+  "date_posted": "2026-12-27",
+  "first_seen_at": "2026-12-28T03:55:16Z",
+  "last_seen_at": "2026-12-28T03:55:16Z",
+  "sources": [
+   {
+    "platform": "Dice",
+    "url": "https://www.dice.com/direct-apply/1d06af6f-70ba-4fdb-86d8-e2f4c8aca9b0",
+    "seen_day": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": 58,
+  "title": "Senior Principal Software Engineer ? Agentic AI Development-IT",
+  "company": "Dell",
+  "location": "Round Rock, Texas, USA",
+  "category": "AI/ML",
+  "is_remote": false,
+  "salary_min": null,
+  "salary_max": null,
+  "salary_interval": null,
+  "salary_currency": null,
+  "salary_annual": null,
+  "dedupe_key": "dell|senior principal software engineer agentic ai development it|round rock tx",
+  "date_posted": "2026-12-27",
+  "first_seen_at": "2026-12-28T03:55:16Z",
+  "last_seen_at": "2026-12-28T03:55:16Z",
+  "sources": [
+   {
+    "platform": "Dice",
+    "url": "https://www.dice.com/direct-apply/2ffe87c6-be4e-4d1b-a643-2efc7b7ed1c2",
+    "seen_day": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": 59,
+  "title": "Principal AI PC Performance Architect",
+  "company": "Dell",
+  "location": "Austin, Texas, USA",
+  "category": "AI/ML",
+  "is_remote": false,
+  "salary_min": null,
+  "salary_max": null,
+  "salary_interval": null,
+  "salary_currency": null,
+  "salary_annual": null,
+  "dedupe_key": "dell|principal ai pc performance architect|austin tx",
+  "date_posted": "2026-12-27",
+  "first_seen_at": "2026-12-28T03:55:16Z",
+  "last_seen_at": "2026-12-28T03:55:16Z",
+  "sources": [
+   {
+    "platform": "Dice",
+    "url": "https://www.dice.com/direct-apply/d2356358-eba6-4a74-8493-12f530305937",
+    "seen_day": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": 60,
+  "title": "Sr Lead Software Engineer - Java/ AI",
+  "company": "JPMorgan Chase & Co.",
+  "location": "Jersey City, New Jersey, USA",
+  "category": "Java",
+  "is_remote": false,
+  "salary_min": 175750.0,
+  "salary_max": 260000.0,
+  "salary_interval": "yearly",
+  "salary_currency": "USD",
+  "salary_annual": 260000.0,
+  "dedupe_key": "jpmorgan chase and|senior lead software engineer java ai|jersey city nj",
+  "date_posted": "2026-12-27",
+  "first_seen_at": "2026-12-28T03:55:16Z",
+  "last_seen_at": "2026-12-28T03:55:16Z",
+  "sources": [
+   {
+    "platform": "Dice",
+    "url": "https://www.dice.com/job-detail/66c09191-4edc-4203-96c5-75e8f5040332",
+    "seen_day": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": 61,
+  "title": "Software Engineer III - Java, Springboot and AI",
+  "company": "JPMorgan Chase & Co.",
+  "location": "Tampa, Florida, USA",
+  "category": "Java",
+  "is_remote": false,
+  "salary_min": null,
+  "salary_max": null,
+  "salary_interval": null,
+  "salary_currency": null,
+  "salary_annual": null,
+  "dedupe_key": "jpmorgan chase and|software engineer iii java springboot and ai|tampa fl",
+  "date_posted": "2026-12-27",
+  "first_seen_at": "2026-12-28T03:55:16Z",
+  "last_seen_at": "2026-12-28T03:55:16Z",
+  "sources": [
+   {
+    "platform": "Dice",
+    "url": "https://www.dice.com/job-detail/f7dcd6c8-4ffe-4a1e-b408-fb795d3c938d",
+    "seen_day": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": 62,
+  "title": "AI Product Engineer",
+  "company": "Colgate-Palmolive",
+  "location": "Piscataway, New Jersey, USA",
+  "category": "AI/ML",
+  "is_remote": false,
+  "salary_min": 96800.0,
+  "salary_max": 135000.0,
+  "salary_interval": "yearly",
+  "salary_currency": "USD",
+  "salary_annual": 135000.0,
+  "dedupe_key": "colgate palmolive|ai product engineer|piscataway nj",
+  "date_posted": "2026-12-27",
+  "first_seen_at": "2026-12-28T03:55:16Z",
+  "last_seen_at": "2026-12-28T03:55:16Z",
+  "sources": [
+   {
+    "platform": "Dice",
+    "url": "https://www.dice.com/job-detail/39cf4523-abd3-486b-8c22-6c65164afba3",
+    "seen_day": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": 63,
+  "title": "Lead AI Engineer",
+  "company": "Vanguard",
+  "location": "Charlotte, North Carolina, USA",
+  "category": "AI/ML",
+  "is_remote": false,
+  "salary_min": null,
+  "salary_max": null,
+  "salary_interval": null,
+  "salary_currency": null,
+  "salary_annual": null,
+  "dedupe_key": "vanguard|lead ai engineer|charlotte nc",
+  "date_posted": "2026-12-27",
+  "first_seen_at": "2026-12-28T03:55:16Z",
+  "last_seen_at": "2026-12-28T03:55:16Z",
+  "sources": [
+   {
+    "platform": "Dice",
+    "url": "https://www.dice.com/direct-apply/8aab29ee-8112-4500-9082-056acff74d3e",
+    "seen_day": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": 64,
+  "title": "AI Engineer",
+  "company": "Vanguard",
+  "location": "Charlotte, North Carolina, USA",
+  "category": "AI/ML",
+  "is_remote": false,
+  "salary_min": null,
+  "salary_max": null,
+  "salary_interval": null,
+  "salary_currency": null,
+  "salary_annual": null,
+  "dedupe_key": "vanguard|ai engineer|charlotte nc",
+  "date_posted": "2026-12-27",
+  "first_seen_at": "2026-12-28T03:55:16Z",
+  "last_seen_at": "2026-12-28T03:55:16Z",
+  "sources": [
+   {
+    "platform": "Dice",
+    "url": "https://www.dice.com/direct-apply/a50689d6-63e5-4177-b585-aced0776ab31",
+    "seen_day": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": 65,
+  "title": "UX Engineer (part-time work from home) - AI Trainer",
+  "company": "DataAnnotation",
+  "location": "Stow, Massachusetts, USA",
+  "category": "AI/ML",
+  "is_remote": false,
+  "salary_min": null,
+  "salary_max": null,
+  "salary_interval": null,
+  "salary_currency": null,
+  "salary_annual": null,
+  "dedupe_key": "dataannotation|ux engineer part time work from home ai trainer|stow ma",
+  "date_posted": "2026-12-27",
+  "first_seen_at": "2026-12-28T03:55:16Z",
+  "last_seen_at": "2026-12-28T03:55:16Z",
+  "sources": [
+   {
+    "platform": "Dice",
+    "url": "https://www.dice.com/direct-apply/614b63cd-64af-4702-baea-a1eb6ce69891",
+    "seen_day": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": 66,
+  "title": "UX Engineer (part-time work from home) - AI Trainer",
+  "company": "DataAnnotation",
+  "location": "Wasilla, Alaska, USA",
+  "category": "AI/ML",
+  "is_remote": false,
+  "salary_min": null,
+  "salary_max": null,
+  "salary_interval": null,
+  "salary_currency": null,
+  "salary_annual": null,
+  "dedupe_key": "dataannotation|ux engineer part time work from home ai trainer|wasilla ak",
+  "date_posted": "2026-12-27",
+  "first_seen_at": "2026-12-28T03:55:16Z",
+  "last_seen_at": "2026-12-28T03:55:16Z",
+  "sources": [
+   {
+    "platform": "Dice",
+    "url": "https://www.dice.com/direct-apply/723e1302-fa5c-4cd4-9677-691848bb9cdc",
+    "seen_day": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": 67,
+  "title": "UX Engineer (part-time work from home) - AI Trainer",
+  "company": "DataAnnotation",
+  "location": "Kodiak, Alaska, USA",
+  "category": "AI/ML",
+  "is_remote": false,
+  "salary_min": null,
+  "salary_max": null,
+  "salary_interval": null,
+  "salary_currency": null,
+  "salary_annual": null,
+  "dedupe_key": "dataannotation|ux engineer part time work from home ai trainer|kodiak ak",
+  "date_posted": "2026-12-27",
+  "first_seen_at": "2026-12-28T03:55:16Z",
+  "last_seen_at": "2026-12-28T03:55:16Z",
+  "sources": [
+   {
+    "platform": "Dice",
+    "url": "https://www.dice.com/direct-apply/272b27e7-50a9-4131-a0fe-4c87f9c1574c",
+    "seen_day": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": 68,
+  "title": "UX Engineer (part-time work from home) - AI Trainer",
+  "company": "DataAnnotation",
+  "location": "Roanoke, Texas, USA",
+  "category": "AI/ML",
+  "is_remote": false,
+  "salary_min": null,
+  "salary_max": null,
+  "salary_interval": null,
+  "salary_currency": null,
+  "salary_annual": null,
+  "dedupe_key": "dataannotation|ux engineer part time work from home ai trainer|roanoke tx",
+  "date_posted": "2026-12-27",
+  "first_seen_at": "2026-12-28T03:55:16Z",
+  "last_seen_at": "2026-12-28T03:55:16Z",
+  "sources": [
+   {
+    "platform": "Dice",
+    "url": "https://www.dice.com/direct-apply/4139dea0-da31-49de-85c7-95876acbef21",
+    "seen_day": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": 69,
+  "title": "UX Engineer (part-time work from home) - AI Trainer",
+  "company": "DataAnnotation",
+  "location": "South San Francisco, California, USA",
+  "category": "AI/ML",
+  "is_remote": false,
+  "salary_min": null,
+  "salary_max": null,
+  "salary_interval": null,
+  "salary_currency": null,
+  "salary_annual": null,
+  "dedupe_key": "dataannotation|ux engineer part time work from home ai trainer|south san francisco ca",
+  "date_posted": "2026-12-27",
+  "first_seen_at": "2026-12-28T03:55:16Z",
+  "last_seen_at": "2026-12-28T03:55:16Z",
+  "sources": [
+   {
+    "platform": "Dice",
+    "url": "https://www.dice.com/direct-apply/f1ce3000-0358-4057-9fc0-34447be7a699",
+    "seen_day": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": 70,
+  "title": "UX Engineer (part-time work from home) - AI Trainer",
+  "company": "DataAnnotation",
+  "location": "Juneau, Alaska, USA",
+  "category": "AI/ML",
+  "is_remote": false,
+  "salary_min": null,
+  "salary_max": null,
+  "salary_interval": null,
+  "salary_currency": null,
+  "salary_annual": null,
+  "dedupe_key": "dataannotation|ux engineer part time work from home ai trainer|juneau ak",
+  "date_posted": "2026-12-27",
+  "first_seen_at": "2026-12-28T03:55:16Z",
+  "last_seen_at": "2026-12-28T03:55:16Z",
+  "sources": [
+   {
+    "platform": "Dice",
+    "url": "https://www.dice.com/direct-apply/df75d023-7db4-494e-ac91-7a64e01e726e",
+    "seen_day": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": 71,
+  "title": "UX Engineer (part-time work from home) - AI Trainer",
+  "company": "DataAnnotation",
+  "location": "Kingman, Arizona, USA",
+  "category": "AI/ML",
+  "is_remote": false,
+  "salary_min": null,
+  "salary_max": null,
+  "salary_interval": null,
+  "salary_currency": null,
+  "salary_annual": null,
+  "dedupe_key": "dataannotation|ux engineer part time work from home ai trainer|kingman az",
+  "date_posted": "2026-12-27",
+  "first_seen_at": "2026-12-28T03:55:16Z",
+  "last_seen_at": "2026-12-28T03:55:16Z",
+  "sources": [
+   {
+    "platform": "Dice",
+    "url": "https://www.dice.com/direct-apply/5e11b046-140a-4413-bef5-9f504c8ebdba",
+    "seen_day": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": 72,
+  "title": "UX Engineer (part-time work from home) - AI Trainer",
+  "company": "DataAnnotation",
+  "location": "Chattanooga, Tennessee, USA",
+  "category": "AI/ML",
+  "is_remote": false,
+  "salary_min": null,
+  "salary_max": null,
+  "salary_interval": null,
+  "salary_currency": null,
+  "salary_annual": null,
+  "dedupe_key": "dataannotation|ux engineer part time work from home ai trainer|chattanooga tn",
+  "date_posted": "2026-12-27",
+  "first_seen_at": "2026-12-28T03:55:16Z",
+  "last_seen_at": "2026-12-28T03:55:16Z",
+  "sources": [
+   {
+    "platform": "Dice",
+    "url": "https://www.dice.com/direct-apply/243a3420-f6ce-4bde-acbe-069b6e11854b",
+    "seen_day": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": 73,
+  "title": "UX Engineer (part-time work from home) - AI Trainer",
+  "company": "DataAnnotation",
+  "location": "Brookline, Massachusetts, USA",
+  "category": "AI/ML",
+  "is_remote": false,
+  "salary_min": null,
+  "salary_max": null,
+  "salary_interval": null,
+  "salary_currency": null,
+  "salary_annual": null,
+  "dedupe_key": "dataannotation|ux engineer part time work from home ai trainer|brookline ma",
+  "date_posted": "2026-12-27",
+  "first_seen_at": "2026-12-28T03:55:16Z",
+  "last_seen_at": "2026-12-28T03:55:16Z",
+  "sources": [
+   {
+    "platform": "Dice",
+    "url": "https://www.dice.com/direct-apply/e8acb52a-bad6-4d7f-8c6b-39c754f7113b",
+    "seen_day": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": 74,
+  "title": "UX Engineer (part-time work from home) - AI Trainer",
+  "company": "DataAnnotation",
+  "location": "Bethesda, Maryland, USA",
+  "category": "AI/ML",
+  "is_remote": false,
+  "salary_min": null,
+  "salary_max": null,
+  "salary_interval": null,
+  "salary_currency": null,
+  "salary_annual": null,
+  "dedupe_key": "dataannotation|ux engineer part time work from home ai trainer|bethesda md",
+  "date_posted": "2026-12-27",
+  "first_seen_at": "2026-12-28T03:55:16Z",
+  "last_seen_at": "2026-12-28T03:55:16Z",
+  "sources": [
+   {
+    "platform": "Dice",
+    "url": "https://www.dice.com/direct-apply/5273e62b-fa6c-4996-8776-081f9667e2dc",
+    "seen_day": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": 75,
+  "title": "UX Engineer (part-time work from home) - AI Trainer",
+  "company": "DataAnnotation",
+  "location": "Charlotte, North Carolina, USA",
+  "category": "AI/ML",
+  "is_remote": false,
+  "salary_min": null,
+  "salary_max": null,
+  "salary_interval": null,
+  "salary_currency": null,
+  "salary_annual": null,
+  "dedupe_key": "dataannotation|ux engineer part time work from home ai trainer|charlotte nc",
+  "date_posted": "2026-12-27",
+  "first_seen_at": "2026-12-28T03:55:16Z",
+  "last_seen_at": "2026-12-28T03:55:16Z",
+  "sources": [
+   {
+    "platform": "Dice",
+    "url": "https://www.dice.com/direct-apply/311a2e47-a5aa-44f6-a50e-a95ef913c607",
+    "seen_day": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": 76,
+  "title": "UI Engineer (part-time work from home) - AI Trainer",
+  "company": "DataAnnotation",
+  "location": "Phoenix, Arizona, USA",
+  "category": "AI/ML",
+  "is_remote": false,
+  "salary_min": null,
+  "salary_max": null,
+  "salary_interval": null,
+  "salary_currency": null,
+  "salary_annual": null,
+  "dedupe_key": "dataannotation|ui engineer part time work from home ai trainer|phoenix az",
+  "date_posted": "2026-12-27",
+  "first_seen_at": "2026-12-28T03:55:16Z",
+  "last_seen_at": "2026-12-28T03:55:16Z",
+  "sources": [
+   {
+    "platform": "Dice",
+    "url": "https://www.dice.com/direct-apply/b924a739-187c-4cf3-8e99-7498fc072f39",
+    "seen_day": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": 77,
+  "title": "UI Engineer (part-time work from home) - AI Trainer",
+  "company": "DataAnnotation",
+  "location": "Paterson, New Jersey, USA",
+  "category": "AI/ML",
+  "is_remote": false,
+  "salary_min": null,
+  "salary_max": null,
+  "salary_interval": null,
+  "salary_currency": null,
+  "salary_annual": null,
+  "dedupe_key": "dataannotation|ui engineer part time work from home ai trainer|paterson nj",
+  "date_posted": "2026-12-27",
+  "first_seen_at": "2026-12-28T03:55:16Z",
+  "last_seen_at": "2026-12-28T03:55:16Z",
+  "sources": [
+   {
+    "platform": "Dice",
+    "url": "https://www.dice.com/direct-apply/a6bc697b-f6e1-4d21-8267-81511b5248e5",
+    "seen_day": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": 78,
+  "title": "UI Engineer (part-time work from home) - AI Trainer",
+  "company": "DataAnnotation",
+  "location": "Somerville, New Jersey, USA",
+  "category": "AI/ML",
+  "is_remote": false,
+  "salary_min": null,
+  "salary_max": null,
+  "salary_interval": null,
+  "salary_currency": null,
+  "salary_annual": null,
+  "dedupe_key": "dataannotation|ui engineer part time work from home ai trainer|somerville nj",
+  "date_posted": "2026-12-27",
+  "first_seen_at": "2026-12-28T03:55:16Z",
+  "last_seen_at": "2026-12-28T03:55:16Z",
+  "sources": [
+   {
+    "platform": "Dice",
+    "url": "https://www.dice.com/direct-apply/b13ae0dd-471c-434f-b3bf-a18bd1aaa476",
+    "seen_day": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": 79,
+  "title": "UI Engineer (part-time work from home) - AI Trainer",
+  "company": "DataAnnotation",
+  "location": "Provo, Utah, USA",
+  "category": "AI/ML",
+  "is_remote": false,
+  "salary_min": null,
+  "salary_max": null,
+  "salary_interval": null,
+  "salary_currency": null,
+  "salary_annual": null,
+  "dedupe_key": "dataannotation|ui engineer part time work from home ai trainer|provo ut",
+  "date_posted": "2026-12-27",
+  "first_seen_at": "2026-12-28T03:55:16Z",
+  "last_seen_at": "2026-12-28T03:55:16Z",
+  "sources": [
+   {
+    "platform": "Dice",
+    "url": "https://www.dice.com/direct-apply/7319665f-339c-4f18-b3c3-17d6ca3b094e",
+    "seen_day": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": 80,
+  "title": "UI Engineer (part-time work from home) - AI Trainer",
+  "company": "DataAnnotation",
+  "location": "Princeton, New Jersey, USA",
+  "category": "AI/ML",
+  "is_remote": false,
+  "salary_min": null,
+  "salary_max": null,
+  "salary_interval": null,
+  "salary_currency": null,
+  "salary_annual": null,
+  "dedupe_key": "dataannotation|ui engineer part time work from home ai trainer|princeton nj",
+  "date_posted": "2026-12-27",
+  "first_seen_at": "2026-12-28T03:55:16Z",
+  "last_seen_at": "2026-12-28T03:55:16Z",
+  "sources": [
+   {
+    "platform": "Dice",
+    "url": "https://www.dice.com/direct-apply/35004913-d7f0-48ca-9546-2c4d7dcedc09",
+    "seen_day": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": 81,
+  "title": "UI Engineer (part-time work from home) - AI Trainer",
+  "company": "DataAnnotation",
+  "location": "Northport, Alabama, USA",
+  "category": "AI/ML",
+  "is_remote": false,
+  "salary_min": null,
+  "salary_max": null,
+  "salary_interval": null,
+  "salary_currency": null,
+  "salary_annual": null,
+  "dedupe_key": "dataannotation|ui engineer part time work from home ai trainer|northport al",
+  "date_posted": "2026-12-27",
+  "first_seen_at": "2026-12-28T03:55:16Z",
+  "last_seen_at": "2026-12-28T03:55:16Z",
+  "sources": [
+   {
+    "platform": "Dice",
+    "url": "https://www.dice.com/direct-apply/81d97e0a-1065-40a2-8a3f-1997b359b0c6",
+    "seen_day": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": 82,
+  "title": "UI Engineer (part-time work from home) - AI Trainer",
+  "company": "DataAnnotation",
+  "location": "Grand Forks, North Dakota, USA",
+  "category": "AI/ML",
+  "is_remote": false,
+  "salary_min": null,
+  "salary_max": null,
+  "salary_interval": null,
+  "salary_currency": null,
+  "salary_annual": null,
+  "dedupe_key": "dataannotation|ui engineer part time work from home ai trainer|grand forks nd",
+  "date_posted": "2026-12-27",
+  "first_seen_at": "2026-12-28T03:55:16Z",
+  "last_seen_at": "2026-12-28T03:55:16Z",
+  "sources": [
+   {
+    "platform": "Dice",
+    "url": "https://www.dice.com/direct-apply/3021ad62-5ada-4f1c-8363-42793ff2314a",
+    "seen_day": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": 83,
+  "title": "UI Engineer (part-time work from home) - AI Trainer",
+  "company": "DataAnnotation",
+  "location": "Notre Dame, Indiana, USA",
+  "category": "AI/ML",
+  "is_remote": false,
+  "salary_min": null,
+  "salary_max": null,
+  "salary_interval": null,
+  "salary_currency": null,
+  "salary_annual": null,
+  "dedupe_key": "dataannotation|ui engineer part time work from home ai trainer|notre dame in",
+  "date_posted": "2026-12-27",
+  "first_seen_at": "2026-12-28T03:55:16Z",
+  "last_seen_at": "2026-12-28T03:55:16Z",
+  "sources": [
+   {
+    "platform": "Dice",
+    "url": "https://www.dice.com/direct-apply/89c20c1e-a814-4a3b-9f23-01403c00ab73",
+    "seen_day": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": 84,
+  "title": "UI Engineer (part-time work from home) - AI Trainer",
+  "company": "DataAnnotation",
+  "location": "Council Bluffs, Iowa, USA",
+  "category": "AI/ML",
+  "is_remote": false,
+  "salary_min": null,
+  "salary_max": null,
+  "salary_interval": null,
+  "salary_currency": null,
+  "salary_annual": null,
+  "dedupe_key": "dataannotation|ui engineer part time work from home ai trainer|council bluffs ia",
+  "date_posted": "2026-12-27",
+  "first_seen_at": "2026-12-28T03:55:16Z",
+  "last_seen_at": "2026-12-28T03:55:16Z",
+  "sources": [
+   {
+    "platform": "Dice",
+    "url": "https://www.dice.com/direct-apply/2e8aaaa2-7e75-4df4-be2a-9c5f60348490",
+    "seen_day": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": 85,
+  "title": "UI Engineer (part-time work from home) - AI Trainer",
+  "company": "DataAnnotation",
+  "location": "Costa Mesa, California, USA",
+  "category": "AI/ML",
+  "is_remote": false,
+  "salary_min": null,
+  "salary_max": null,
+  "salary_interval": null,
+  "salary_currency": null,
+  "salary_annual": null,
+  "dedupe_key": "dataannotation|ui engineer part time work from home ai trainer|costa mesa ca",
+  "date_posted": "2026-12-27",
+  "first_seen_at": "2026-12-28T03:55:16Z",
+  "last_seen_at": "2026-12-28T03:55:16Z",
+  "sources": [
+   {
+    "platform": "Dice",
+    "url": "https://www.dice.com/direct-apply/4d98c965-2f69-4203-b082-b6aef8b969e0",
+    "seen_day": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": 86,
+  "title": "Lead Data Engineer",
+  "company": "Disney Experiences",
+  "location": "Celebration, Florida, USA",
+  "category": "Data Engineer",
+  "is_remote": false,
+  "salary_min": null,
+  "salary_max": null,
+  "salary_interval": null,
+  "salary_currency": null,
+  "salary_annual": null,
+  "dedupe_key": "disney experiences|lead data engineer|celebration fl",
+  "date_posted": "2026-12-27",
+  "first_seen_at": "2026-12-28T03:55:16Z",
+  "last_seen_at": "2026-12-28T03:55:16Z",
+  "sources": [
+   {
+    "platform": "Dice",
+    "url": "https://www.dice.com/direct-apply/5b108b7d-6b76-4d4e-81f0-41cb30343e57",
+    "seen_day": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": 87,
+  "title": "NCIS Data Engineer | Active Secret clearance",
+  "company": "General Dynamics",
+  "location": "Quantico, Virginia, USA",
+  "category": "Data Engineer",
+  "is_remote": false,
+  "salary_min": 145642.0,
+  "salary_max": 166750.0,
+  "salary_interval": "yearly",
+  "salary_currency": "USD",
+  "salary_annual": 166750.0,
+  "dedupe_key": "general dynamics|ncis data engineer active secret clearance|quantico va",
+  "date_posted": "2026-12-27",
+  "first_seen_at": "2026-12-28T03:55:16Z",
+  "last_seen_at": "2026-12-28T03:55:16Z",
+  "sources": [
+   {
+    "platform": "Dice",
+    "url": "https://www.dice.com/job-detail/a02c132b-5d38-46bc-af13-82905ad87f04",
+    "seen_day": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": 88,
+  "title": "Data Software Engineer (part-time work from home) - AI Trainer",
+  "company": "DataAnnotation",
+  "location": "West Lafayette, Indiana, USA",
+  "category": "Data Engineer",
+  "is_remote": false,
+  "salary_min": null,
+  "salary_max": null,
+  "salary_interval": null,
+  "salary_currency": null,
+  "salary_annual": null,
+  "dedupe_key": "dataannotation|data software engineer part time work from home ai trainer|west lafayette in",
+  "date_posted": "2026-12-27",
+  "first_seen_at": "2026-12-28T03:55:16Z",
+  "last_seen_at": "2026-12-28T03:55:16Z",
+  "sources": [
+   {
+    "platform": "Dice",
+    "url": "https://www.dice.com/direct-apply/27c5058a-91b5-4532-9acf-564a3edb7a5e",
+    "seen_day": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": 89,
+  "title": "Data Software Engineer (part-time work from home) - AI Trainer",
+  "company": "DataAnnotation",
+  "location": "Somerville, New Jersey, USA",
+  "category": "Data Engineer",
+  "is_remote": false,
+  "salary_min": null,
+  "salary_max": null,
+  "salary_interval": null,
+  "salary_currency": null,
+  "salary_annual": null,
+  "dedupe_key": "dataannotation|data software engineer part time work from home ai trainer|somerville nj",
+  "date_posted": "2026-12-27",
+  "first_seen_at": "2026-12-28T03:55:16Z",
+  "last_seen_at": "2026-12-28T03:55:16Z",
+  "sources": [
+   {
+    "platform": "Dice",
+    "url": "https://www.dice.com/direct-apply/0fbeb09f-0687-4673-8556-66a9eb6d64b4",
+    "seen_day": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": 90,
+  "title": "Data Software Engineer (part-time work from home) - AI Trainer",
+  "company": "DataAnnotation",
+  "location": "Rochester, New York, USA",
+  "category": "Data Engineer",
+  "is_remote": false,
+  "salary_min": null,
+  "salary_max": null,
+  "salary_interval": null,
+  "salary_currency": null,
+  "salary_annual": null,
+  "dedupe_key": "dataannotation|data software engineer part time work from home ai trainer|rochester ny",
+  "date_posted": "2026-12-27",
+  "first_seen_at": "2026-12-28T03:55:16Z",
+  "last_seen_at": "2026-12-28T03:55:16Z",
+  "sources": [
+   {
+    "platform": "Dice",
+    "url": "https://www.dice.com/direct-apply/11393c14-7162-4682-9899-28f179e3b9e6",
+    "seen_day": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": 91,
+  "title": "Data Software Engineer (part-time work from home) - AI Trainer",
+  "company": "DataAnnotation",
+  "location": "Lubbock, Texas, USA",
+  "category": "Data Engineer",
+  "is_remote": false,
+  "salary_min": null,
+  "salary_max": null,
+  "salary_interval": null,
+  "salary_currency": null,
+  "salary_annual": null,
+  "dedupe_key": "dataannotation|data software engineer part time work from home ai trainer|lubbock tx",
+  "date_posted": "2026-12-27",
+  "first_seen_at": "2026-12-28T03:55:16Z",
+  "last_seen_at": "2026-12-28T03:55:16Z",
+  "sources": [
+   {
+    "platform": "Dice",
+    "url": "https://www.dice.com/direct-apply/cb138f6d-0034-4003-b421-0302e17d2d99",
+    "seen_day": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": 92,
+  "title": "Data Software Engineer (part-time work from home) - AI Trainer",
+  "company": "DataAnnotation",
+  "location": "Orange, California, USA",
+  "category": "Data Engineer",
+  "is_remote": false,
+  "salary_min": null,
+  "salary_max": null,
+  "salary_interval": null,
+  "salary_currency": null,
+  "salary_annual": null,
+  "dedupe_key": "dataannotation|data software engineer part time work from home ai trainer|orange ca",
+  "date_posted": "2026-12-27",
+  "first_seen_at": "2026-12-28T03:55:16Z",
+  "last_seen_at": "2026-12-28T03:55:16Z",
+  "sources": [
+   {
+    "platform": "Dice",
+    "url": "https://www.dice.com/direct-apply/17bfeac5-5cba-48d7-9c66-204ea88c3666",
+    "seen_day": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": 93,
+  "title": "Data Software Engineer (part-time work from home) - AI Trainer",
+  "company": "DataAnnotation",
+  "location": "Plano, Texas, USA",
+  "category": "Data Engineer",
+  "is_remote": false,
+  "salary_min": null,
+  "salary_max": null,
+  "salary_interval": null,
+  "salary_currency": null,
+  "salary_annual": null,
+  "dedupe_key": "dataannotation|data software engineer part time work from home ai trainer|plano tx",
+  "date_posted": "2026-12-27",
+  "first_seen_at": "2026-12-28T03:55:16Z",
+  "last_seen_at": "2026-12-28T03:55:16Z",
+  "sources": [
+   {
+    "platform": "Dice",
+    "url": "https://www.dice.com/direct-apply/d6927f4b-d2f3-4706-8a13-eb47f42c3254",
+    "seen_day": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": 94,
+  "title": "Data Software Engineer (part-time work from home) - AI Trainer",
+  "company": "DataAnnotation",
+  "location": "Menlo Park, California, USA",
+  "category": "Data Engineer",
+  "is_remote": false,
+  "salary_min": null,
+  "salary_max": null,
+  "salary_interval": null,
+  "salary_currency": null,
+  "salary_annual": null,
+  "dedupe_key": "dataannotation|data software engineer part time work from home ai trainer|menlo park ca",
+  "date_posted": "2026-12-27",
+  "first_seen_at": "2026-12-28T03:55:16Z",
+  "last_seen_at": "2026-12-28T03:55:16Z",
+  "sources": [
+   {
+    "platform": "Dice",
+    "url": "https://www.dice.com/direct-apply/511fc927-9ee8-49a6-bf10-8cf97a3f77aa",
+    "seen_day": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": 95,
+  "title": "Data Software Engineer (part-time work from home) - AI Trainer",
+  "company": "DataAnnotation",
+  "location": "Fairhope, Alabama, USA",
+  "category": "Data Engineer",
+  "is_remote": false,
+  "salary_min": null,
+  "salary_max": null,
+  "salary_interval": null,
+  "salary_currency": null,
+  "salary_annual": null,
+  "dedupe_key": "dataannotation|data software engineer part time work from home ai trainer|fairhope al",
+  "date_posted": "2026-12-27",
+  "first_seen_at": "2026-12-28T03:55:16Z",
+  "last_seen_at": "2026-12-28T03:55:16Z",
+  "sources": [
+   {
+    "platform": "Dice",
+    "url": "https://www.dice.com/direct-apply/2d0ce9f6-1ef9-40bb-978c-34b09bb3e656",
+    "seen_day": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": 96,
+  "title": "Data Software Engineer (part-time work from home) - AI Trainer",
+  "company": "DataAnnotation",
+  "location": "College Park, Maryland, USA",
+  "category": "Data Engineer",
+  "is_remote": false,
+  "salary_min": null,
+  "salary_max": null,
+  "salary_interval": null,
+  "salary_currency": null,
+  "salary_annual": null,
+  "dedupe_key": "dataannotation|data software engineer part time work from home ai trainer|college park md",
+  "date_posted": "2026-12-27",
+  "first_seen_at": "2026-12-28T03:55:16Z",
+  "last_seen_at": "2026-12-28T03:55:16Z",
+  "sources": [
+   {
+    "platform": "Dice",
+    "url": "https://www.dice.com/direct-apply/d2cb4a83-5b6b-4fb1-98e8-2dd4c0effc51",
+    "seen_day": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": 97,
+  "title": "Data Software Engineer (part-time work from home) - AI Trainer",
+  "company": "DataAnnotation",
+  "location": "Dearborn, Michigan, USA",
+  "category": "Data Engineer",
+  "is_remote": false,
+  "salary_min": null,
+  "salary_max": null,
+  "salary_interval": null,
+  "salary_currency": null,
+  "salary_annual": null,
+  "dedupe_key": "dataannotation|data software engineer part time work from home ai trainer|dearborn mi",
+  "date_posted": "2026-12-27",
+  "first_seen_at": "2026-12-28T03:55:16Z",
+  "last_seen_at": "2026-12-28T03:55:16Z",
+  "sources": [
+   {
+    "platform": "Dice",
+    "url": "https://www.dice.com/direct-apply/97b4f94f-3f4a-4dd5-8a68-b56643761cb2",
+    "seen_day": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": 98,
+  "title": "Data Software Engineer (part-time work from home) - AI Trainer",
+  "company": "DataAnnotation",
+  "location": "Woodbridge Township, New Jersey, USA",
+  "category": "Data Engineer",
+  "is_remote": false,
+  "salary_min": null,
+  "salary_max": null,
+  "salary_interval": null,
+  "salary_currency": null,
+  "salary_annual": null,
+  "dedupe_key": "dataannotation|data software engineer part time work from home ai trainer|woodbridge township nj",
+  "date_posted": "2026-12-27",
+  "first_seen_at": "2026-12-28T03:55:16Z",
+  "last_seen_at": "2026-12-28T03:55:16Z",
+  "sources": [
+   {
+    "platform": "Dice",
+    "url": "https://www.dice.com/direct-apply/b6e6120b-0552-461e-a831-c19e54afc8d1",
+    "seen_day": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": 99,
+  "title": "Data Software Engineer (part-time work from home) - AI Trainer",
+  "company": "DataAnnotation",
+  "location": "Bloomfield Hills, Michigan, USA",
+  "category": "Data Engineer",
+  "is_remote": false,
+  "salary_min": null,
+  "salary_max": null,
+  "salary_interval": null,
+  "salary_currency": null,
+  "salary_annual": null,
+  "dedupe_key": "dataannotation|data software engineer part time work from home ai trainer|bloomfield hills mi",
+  "date_posted": "2026-12-27",
+  "first_seen_at": "2026-12-28T03:55:16Z",
+  "last_seen_at": "2026-12-28T03:55:16Z",
+  "sources": [
+   {
+    "platform": "Dice",
+    "url": "https://www.dice.com/direct-apply/41ecf74e-1921-45b8-a20e-250b6b13c96e",
+    "seen_day": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": 100,
+  "title": "Need Capital One Candidates - Data Engineer || Remote",
+  "company": "Bright Sol",
+  "location": null,
+  "category": "Data Engineer",
+  "is_remote": true,
+  "salary_min": null,
+  "salary_max": null,
+  "salary_interval": null,
+  "salary_currency": null,
+  "salary_annual": null,
+  "dedupe_key": "bright sol|need capital one candidates data engineer remote|",
+  "date_posted": "2026-12-27",
+  "first_seen_at": "2026-12-28T03:55:16Z",
+  "last_seen_at": "2026-12-28T03:55:16Z",
+  "sources": [
+   {
+    "platform": "Dice",
+    "url": "https://www.dice.com/job-detail/d616bb7f-d1c6-44cc-9024-aea3ddaed289",
+    "seen_day": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": 101,
+  "title": "Data Software Engineer (part-time work from home) - AI Trainer",
+  "company": "DataAnnotation",
+  "location": "Fort Myers, Florida, USA",
+  "category": "Data Engineer",
+  "is_remote": false,
+  "salary_min": null,
+  "salary_max": null,
+  "salary_interval": null,
+  "salary_currency": null,
+  "salary_annual": null,
+  "dedupe_key": "dataannotation|data software engineer part time work from home ai trainer|fort myers fl",
+  "date_posted": "2026-12-27",
+  "first_seen_at": "2026-12-28T03:55:16Z",
+  "last_seen_at": "2026-12-28T03:55:16Z",
+  "sources": [
+   {
+    "platform": "Dice",
+    "url": "https://www.dice.com/direct-apply/913e98db-ce31-48dd-ad70-6cd98ac64e6c",
+    "seen_day": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": 102,
+  "title": "Lead Software Engineer (Java/Backend)",
+  "company": "Disney Experiences",
+  "location": "Bay Lake, Florida, USA",
+  "category": "Java",
+  "is_remote": false,
+  "salary_min": null,
+  "salary_max": null,
+  "salary_interval": null,
+  "salary_currency": null,
+  "salary_annual": null,
+  "dedupe_key": "disney experiences|lead software engineer java backend|bay lake fl",
+  "date_posted": "2026-12-27",
+  "first_seen_at": "2026-12-28T03:55:16Z",
+  "last_seen_at": "2026-12-28T03:55:16Z",
+  "sources": [
+   {
+    "platform": "Dice",
+    "url": "https://www.dice.com/direct-apply/acdeae56-df8a-4499-9edd-f71cd3bd0f2e",
+    "seen_day": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": 103,
+  "title": "Software Engineer III - Java/AWS",
+  "company": "JPMorgan Chase & Co.",
+  "location": "Tampa, Florida, USA",
+  "category": "Java",
+  "is_remote": false,
+  "salary_min": null,
+  "salary_max": null,
+  "salary_interval": null,
+  "salary_currency": null,
+  "salary_annual": null,
+  "dedupe_key": "jpmorgan chase and|software engineer iii java aws|tampa fl",
+  "date_posted": "2026-12-27",
+  "first_seen_at": "2026-12-28T03:55:16Z",
+  "last_seen_at": "2026-12-28T03:55:16Z",
+  "sources": [
+   {
+    "platform": "Dice",
+    "url": "https://www.dice.com/job-detail/f94fcb7c-015d-4a2b-b5a2-ec21cf2ef2cb",
+    "seen_day": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": 104,
+  "title": "Java / AWS Senior Lead Software Engineer",
+  "company": "JPMorgan Chase & Co.",
+  "location": "Jersey City, New Jersey, USA",
+  "category": "Java",
+  "is_remote": false,
+  "salary_min": 175750.0,
+  "salary_max": 260000.0,
+  "salary_interval": "yearly",
+  "salary_currency": "USD",
+  "salary_annual": 260000.0,
+  "dedupe_key": "jpmorgan chase and|java aws senior lead software engineer|jersey city nj",
+  "date_posted": "2026-12-27",
+  "first_seen_at": "2026-12-28T03:55:16Z",
+  "last_seen_at": "2026-12-28T03:55:16Z",
+  "sources": [
+   {
+    "platform": "Dice",
+    "url": "https://www.dice.com/job-detail/3ef664c1-48f2-4149-90a6-ef7b8f7df915",
+    "seen_day": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": 105,
+  "title": "Java / AWS Lead Software Engineer",
+  "company": "JPMorgan Chase & Co.",
+  "location": "Jersey City, New Jersey, USA",
+  "category": "Java",
+  "is_remote": false,
+  "salary_min": 156750.0,
+  "salary_max": 215000.0,
+  "salary_interval": "yearly",
+  "salary_currency": "USD",
+  "salary_annual": 215000.0,
+  "dedupe_key": "jpmorgan chase and|java aws lead software engineer|jersey city nj",
+  "date_posted": "2026-12-27",
+  "first_seen_at": "2026-12-28T03:55:16Z",
+  "last_seen_at": "2026-12-28T03:55:16Z",
+  "sources": [
+   {
+    "platform": "Dice",
+    "url": "https://www.dice.com/job-detail/78493f01-97bd-4614-b03c-3b2d613b52ed",
+    "seen_day": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": 106,
+  "title": "Backend Software Engineer III - JAVA/Springboot",
+  "company": "JPMorgan Chase & Co.",
+  "location": "Chicago, Illinois, USA",
+  "category": "Java",
+  "is_remote": false,
+  "salary_min": 114000.0,
+  "salary_max": 155000.0,
+  "salary_interval": "yearly",
+  "salary_currency": "USD",
+  "salary_annual": 155000.0,
+  "dedupe_key": "jpmorgan chase and|backend software engineer iii java springboot|chicago il",
+  "date_posted": "2026-12-27",
+  "first_seen_at": "2026-12-28T03:55:16Z",
+  "last_seen_at": "2026-12-28T03:55:16Z",
+  "sources": [
+   {
+    "platform": "Dice",
+    "url": "https://www.dice.com/job-detail/11787cbf-f6d5-4de6-a7bb-7586258c2053",
+    "seen_day": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": 107,
+  "title": "Full Stack Technical Lead (AWS/Java)",
+  "company": "Vanguard",
+  "location": "Malvern, Pennsylvania, USA",
+  "category": "Java",
+  "is_remote": false,
+  "salary_min": null,
+  "salary_max": null,
+  "salary_interval": null,
+  "salary_currency": null,
+  "salary_annual": null,
+  "dedupe_key": "vanguard|full stack technical lead aws java|malvern pa",
+  "date_posted": "2026-12-27",
+  "first_seen_at": "2026-12-28T03:55:16Z",
+  "last_seen_at": "2026-12-28T03:55:16Z",
+  "sources": [
+   {
+    "platform": "Dice",
+    "url": "https://www.dice.com/direct-apply/6ba8a198-5686-42b7-b603-1679b31a6bb6",
+    "seen_day": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": 108,
+  "title": "Software Engineer - Client Trading Infrastructure (Java)",
+  "company": "Virtu Financial",
+  "location": "New York, New York, USA",
+  "category": "Java",
+  "is_remote": false,
+  "salary_min": 175000.0,
+  "salary_max": 200000.0,
+  "salary_interval": "yearly",
+  "salary_currency": "USD",
+  "salary_annual": 200000.0,
+  "dedupe_key": "virtu financial|software engineer client trading infrastructure java|new york ny",
+  "date_posted": "2026-12-27",
+  "first_seen_at": "2026-12-28T03:55:16Z",
+  "last_seen_at": "2026-12-28T03:55:16Z",
+  "sources": [
+   {
+    "platform": "Dice",
+    "url": "https://www.dice.com/job-detail/26b7c0ce-3e11-4c62-912f-3655dc278f31",
+    "seen_day": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": 109,
+  "title": "Python / FastAPI Backend Engineer - Investment AI",
+  "company": "Connexions Data Inc",
+  "location": "Jersey City, New Jersey, USA",
+  "category": "Python",
+  "is_remote": false,
+  "salary_min": null,
+  "salary_max": null,
+  "salary_interval": null,
+  "salary_currency": null,
+  "salary_annual": null,
+  "dedupe_key": "connexions data|python fastapi backend engineer investment ai|jersey city nj",
+  "date_posted": "2026-12-27",
+  "first_seen_at": "2026-12-28T03:55:16Z",
+  "last_seen_at": "2026-12-28T03:55:16Z",
+  "sources": [
+   {
+    "platform": "Dice",
+    "url": "https://www.dice.com/job-detail/7f1b55fd-a4a9-4280-a5a7-dd1ec453bda0",
+    "seen_day": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": 110,
+  "title": "Staff Machine Learning Engineer",
+  "company": "The Walt Disney Studios",
+  "location": "Burbank, California, USA",
+  "category": "AI/ML",
+  "is_remote": false,
+  "salary_min": null,
+  "salary_max": null,
+  "salary_interval": null,
+  "salary_currency": null,
+  "salary_annual": null,
+  "dedupe_key": "the walt disney studios|staff machine learning engineer|burbank ca",
+  "date_posted": "2026-12-27",
+  "first_seen_at": "2026-12-28T03:55:16Z",
+  "last_seen_at": "2026-12-28T03:55:16Z",
+  "sources": [
+   {
+    "platform": "Dice",
+    "url": "https://www.dice.com/direct-apply/297c9bb1-6906-4f9a-981a-8b1dfefc4f35",
+    "seen_day": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": 111,
+  "title": "Applied ML Engineer, Inference & Model Systems",
+  "company": "The Walt Disney Company (Corporate)",
+  "location": "San Francisco, California, USA",
+  "category": "AI/ML",
+  "is_remote": false,
+  "salary_min": null,
+  "salary_max": null,
+  "salary_interval": null,
+  "salary_currency": null,
+  "salary_annual": null,
+  "dedupe_key": "the walt disney company corporate|applied ml engineer inference and model systems|san francisco ca",
+  "date_posted": "2026-12-27",
+  "first_seen_at": "2026-12-28T03:55:16Z",
+  "last_seen_at": "2026-12-28T03:55:16Z",
+  "sources": [
+   {
+    "platform": "Dice",
+    "url": "https://www.dice.com/direct-apply/34695514-97e5-4741-9284-8e678495c653",
+    "seen_day": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": 112,
+  "title": "Applied ML Engineer, GPU Platform & Compute Infrastructure",
+  "company": "The Walt Disney Company (Corporate)",
+  "location": "San Francisco, California, USA",
+  "category": "AI/ML",
+  "is_remote": false,
+  "salary_min": null,
+  "salary_max": null,
+  "salary_interval": null,
+  "salary_currency": null,
+  "salary_annual": null,
+  "dedupe_key": "the walt disney company corporate|applied ml engineer gpu platform and compute infrastructure|san francisco ca",
+  "date_posted": "2026-12-27",
+  "first_seen_at": "2026-12-28T03:55:16Z",
+  "last_seen_at": "2026-12-28T03:55:16Z",
+  "sources": [
+   {
+    "platform": "Dice",
+    "url": "https://www.dice.com/direct-apply/0321d961-fb99-41ec-a4c1-e5d1caecacdf",
+    "seen_day": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": 113,
+  "title": "Senior Principal Machine Learning Engineer - Ad Platforms",
+  "company": "Disney Entertainment and ESPN Product & Technology",
+  "location": "Seattle, Washington, USA",
+  "category": "AI/ML",
+  "is_remote": false,
+  "salary_min": null,
+  "salary_max": null,
+  "salary_interval": null,
+  "salary_currency": null,
+  "salary_annual": null,
+  "dedupe_key": "disney entertainment and espn product and technology|senior principal machine learning engineer ad platforms|seattle wa",
+  "date_posted": "2026-12-27",
+  "first_seen_at": "2026-12-28T03:55:16Z",
+  "last_seen_at": "2026-12-28T03:55:16Z",
+  "sources": [
+   {
+    "platform": "Dice",
+    "url": "https://www.dice.com/direct-apply/eea7e917-f7bf-4e89-8c57-055de8a36695",
+    "seen_day": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": 114,
+  "title": "Senior Principal Machine Learning Engineer - Ad Platforms",
+  "company": "Disney Entertainment and ESPN Product & Technology",
+  "location": "San Francisco, California, USA",
+  "category": "AI/ML",
+  "is_remote": false,
+  "salary_min": null,
+  "salary_max": null,
+  "salary_interval": null,
+  "salary_currency": null,
+  "salary_annual": null,
+  "dedupe_key": "disney entertainment and espn product and technology|senior principal machine learning engineer ad platforms|san francisco ca",
+  "date_posted": "2026-12-27",
+  "first_seen_at": "2026-12-28T03:55:16Z",
+  "last_seen_at": "2026-12-28T03:55:16Z",
+  "sources": [
+   {
+    "platform": "Dice",
+    "url": "https://www.dice.com/direct-apply/1c38a431-3617-4949-b6f9-eb0f81e5d476",
+    "seen_day": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": 115,
+  "title": "Senior Principal Machine Learning Engineer - Ad Platforms",
+  "company": "Disney Entertainment and ESPN Product & Technology",
+  "location": "Glendale, California, USA",
+  "category": "AI/ML",
+  "is_remote": false,
+  "salary_min": null,
+  "salary_max": null,
+  "salary_interval": null,
+  "salary_currency": null,
+  "salary_annual": null,
+  "dedupe_key": "disney entertainment and espn product and technology|senior principal machine learning engineer ad platforms|glendale ca",
+  "date_posted": "2026-12-27",
+  "first_seen_at": "2026-12-28T03:55:16Z",
+  "last_seen_at": "2026-12-28T03:55:16Z",
+  "sources": [
+   {
+    "platform": "Dice",
+    "url": "https://www.dice.com/direct-apply/cb1aae56-6be8-44c9-b6f8-855a1686614d",
+    "seen_day": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": 116,
+  "title": "Principal Machine Learning Engineer",
+  "company": "Disney Entertainment and ESPN Product & Technology",
+  "location": "Seattle, Washington, USA",
+  "category": "AI/ML",
+  "is_remote": false,
+  "salary_min": null,
+  "salary_max": null,
+  "salary_interval": null,
+  "salary_currency": null,
+  "salary_annual": null,
+  "dedupe_key": "disney entertainment and espn product and technology|principal machine learning engineer|seattle wa",
+  "date_posted": "2026-12-27",
+  "first_seen_at": "2026-12-28T03:55:16Z",
+  "last_seen_at": "2026-12-28T03:55:16Z",
+  "sources": [
+   {
+    "platform": "Dice",
+    "url": "https://www.dice.com/direct-apply/463583bd-1aa0-48aa-a081-512ba1912b9b",
+    "seen_day": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": 117,
+  "title": "Principal Machine Learning Engineer",
+  "company": "Disney Entertainment and ESPN Product & Technology",
+  "location": "Glendale, California, USA",
+  "category": "AI/ML",
+  "is_remote": false,
+  "salary_min": null,
+  "salary_max": null,
+  "salary_interval": null,
+  "salary_currency": null,
+  "salary_annual": null,
+  "dedupe_key": "disney entertainment and espn product and technology|principal machine learning engineer|glendale ca",
+  "date_posted": "2026-12-27",
+  "first_seen_at": "2026-12-28T03:55:16Z",
+  "last_seen_at": "2026-12-28T03:55:16Z",
+  "sources": [
+   {
+    "platform": "Dice",
+    "url": "https://www.dice.com/direct-apply/322531f2-6929-481d-9625-76b39fed44ae",
+    "seen_day": "2026-12-27"
+   }
+  ]
+ },
+ {
+  "id": 118,
+  "title": "Senior Machine Learning Scientist",
+  "company": "Jobot",
+  "location": "Wake Forest, North Carolina, USA",
+  "category": "AI/ML",
+  "is_remote": false,
+  "salary_min": 175000.0,
+  "salary_max": 250000.0,
+  "salary_interval": "yearly",
+  "salary_currency": "USD",
+  "salary_annual": 250000.0,
+  "dedupe_key": "jobot|senior machine learning scientist|wake forest nc",
+  "date_posted": "2026-12-27",
+  "first_seen_at": "2026-12-28T03:55:16Z",
+  "last_seen_at": "2026-12-28T03:55:16Z",
+  "sources": [
+   {
+    "platform": "Dice",
+    "url": "https://www.dice.com/job-detail/857bce75-4f68-4d95-96a7-e0262fc360fc",
+    "seen_day": "2026-12-27"
+   }
+  ]
+ }
+]

@@ -1,5 +1,3 @@
-import { useCallback, useEffect, useState } from 'react';
-
 export const CATEGORIES = ['AI/ML', 'Data Engineer', 'Java', 'Python'] as const;
 export const PLATFORMS = ['LinkedIn', 'Indeed', 'Dice', 'Monster'] as const;
 export type Category = (typeof CATEGORIES)[number];
@@ -15,6 +13,7 @@ export const CATEGORY_COLOR: Record<Category, string> = {
 export interface Summary {
   demo_mode: boolean;
   timezone: string;
+  refresh_url?: string | null; // set when runs can only be started on GitHub
   total_24h: number;
   remote_24h: number;
   remote_pct: number | null;
@@ -67,28 +66,6 @@ export async function request<T>(url: string, init?: RequestInit): Promise<T> {
     throw new Error(typeof body?.detail === 'string' ? body.detail : `Request failed (${response.status})`);
   }
   return body as T;
-}
-
-/** Fetch `url`, again whenever it or `version` changes. Old data stays up while new data loads. */
-export function useApi<T>(url: string, version = 0) {
-  const [data, setData] = useState<T | null>(null);
-  const [error, setError] = useState<string | null>(null);
-  const [loading, setLoading] = useState(true);
-  const [attempt, setAttempt] = useState(0);
-  useEffect(() => {
-    const controller = new AbortController();
-    setLoading(true);
-    request<T>(url, { signal: controller.signal })
-      .then((result) => { setData(result); setError(null); setLoading(false); })
-      .catch((reason: Error) => {
-        if (controller.signal.aborted) return;
-        setError(reason.message);
-        setLoading(false);
-      });
-    return () => controller.abort();
-  }, [url, version, attempt]);
-  const reload = useCallback(() => setAttempt((n) => n + 1), []);
-  return { data, error, loading, reload };
 }
 
 /** "2026-12-27" -> "Dec 27", without shifting the day across time zones. */

@@ -2,7 +2,8 @@
 
 import { useState } from 'react';
 import { Bar, BarChart, CartesianGrid, ResponsiveContainer, Tooltip, XAxis, YAxis } from 'recharts';
-import { type Breakdown, type BreakdownRow, PLATFORMS, PLATFORM_COLOR, type Platform, shortDay, useApi } from '@/lib/api';
+import { type Breakdown, type BreakdownRow, PLATFORMS, PLATFORM_COLOR, type Platform, shortDay } from '@/lib/api';
+import { useApi } from '@/lib/useApi';
 import ChartCard, { ChartTooltip } from './ChartCard';
 
 interface SegmentProps { x?: number; y?: number; width?: number; height?: number; payload?: BreakdownRow; platform: Platform }

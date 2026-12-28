@@ -1,0 +1,46 @@
+{
+ "timezone": "America/New_York",
+ "last_updated": "2026-12-28T03:55:16Z",
+ "run": {
+  "id": 1,
+  "trigger": "catch-up",
+  "status": "partial",
+  "new_jobs": 118,
+  "started_at": "2026-12-28T03:54:59Z",
+  "finished_at": "2026-12-28T03:55:16Z",
+  "platforms": [
+   {
+    "platform": "LinkedIn",
+    "status": "partial",
+    "message": "Stopped early: response status code 429 (blocked: use a proxy)",
+    "found": 40,
+    "new": 27,
+    "unmatched": 13
+   },
+   {
+    "platform": "Indeed",
+    "status": "success",
+    "message": "",
+    "found": 28,
+    "new": 27,
+    "unmatched": 1
+   },
+   {
+    "platform": "Dice",
+    "status": "success",
+    "message": "",
+    "found": 87,
+    "new": 64,
+    "unmatched": 23
+   },
+   {
+    "platform": "Monster",
+    "status": "blocked",
+    "message": "HTTP 403",
+    "found": 0,
+    "new": 0,
+    "unmatched": 0
+   }
+  ]
+ }
+}

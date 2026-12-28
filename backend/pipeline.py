@@ -177,6 +177,11 @@ def start_run(trigger: str) -> bool:
     return True
 
 
+def wait_until_idle() -> None:
+    with _run_lock:
+        pass
+
+
 def close_interrupted_runs() -> None:
     """A run still marked as running at startup died with the previous process."""
     with transaction() as session:

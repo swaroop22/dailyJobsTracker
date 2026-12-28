@@ -1,12 +1,18 @@
-// Forwards /api/* to the FastAPI backend. BACKEND_URL is read on each request, so the
-// same build works everywhere, and the browser never needs CORS or the backend's address.
+// Answers /api/*. On Vercel the data comes from the JSON files in the GitHub repository.
+// Everywhere else, or when BACKEND_URL is set, requests go to the FastAPI backend.
 import type { NextRequest } from 'next/server';
+import { answer } from '@/lib/json-source';
 
 export const dynamic = 'force-dynamic';
+export const maxDuration = 60;
 
-async function forward(request: NextRequest, { params }: { params: Promise<{ path: string[] }> }) {
-  const base = (process.env.BACKEND_URL ?? 'http://127.0.0.1:8000').replace(/\/$/, '');
+const useJson = () => !process.env.BACKEND_URL && Boolean(process.env.VERCEL || process.env.DATA_URL);
+
+async function handle(request: NextRequest, { params }: { params: Promise<{ path: string[] }> }) {
   const path = (await params).path.map(encodeURIComponent).join('/');
+  if (useJson()) return answer(request.method, path, request.nextUrl.searchParams);
+
+  const base = (process.env.BACKEND_URL ?? 'http://127.0.0.1:8000').replace(/\/$/, '');
   try {
     const response = await fetch(`${base}/api/${path}${request.nextUrl.search}`, {
       method: request.method,
@@ -22,4 +28,4 @@ async function forward(request: NextRequest, { params }: { params: Promise<{ pat
   }
 }
 
-export { forward as GET, forward as POST };
+export { handle as GET, handle as POST };

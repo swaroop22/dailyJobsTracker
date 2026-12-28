@@ -2,7 +2,8 @@
 
 import { useState } from 'react';
 import { CartesianGrid, Line, LineChart, ResponsiveContainer, Tooltip, XAxis, YAxis } from 'recharts';
-import { CATEGORIES, CATEGORY_COLOR, type TrendPoint, shortDay, useApi } from '@/lib/api';
+import { CATEGORIES, CATEGORY_COLOR, type TrendPoint, shortDay } from '@/lib/api';
+import { useApi } from '@/lib/useApi';
 import ChartCard, { ChartTooltip } from './ChartCard';
 
 const RANGES = [7, 30] as const;
