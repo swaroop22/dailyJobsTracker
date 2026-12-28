@@ -209,8 +209,8 @@ async function startRun(): Promise<Run | null> {
       method: 'POST', body: JSON.stringify({ ref: BRANCH }),
     });
     if (!response.ok) throw new HttpError(502, `GitHub did not start the run (HTTP ${response.status}). Check GH_ACTIONS_TOKEN.`);
-    // A new run takes a few seconds to be listed.
-    for (let i = 0; i < 10 && (await newestWorkflowRun())?.id === before?.id; i++) {
+    // A new run can take 10 to 20 seconds to be listed.
+    for (let i = 0; i < 25 && (await newestWorkflowRun())?.id === before?.id; i++) {
       await new Promise((resolve) => setTimeout(resolve, 1000));
     }
   }

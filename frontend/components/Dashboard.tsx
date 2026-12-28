@@ -66,7 +66,7 @@ export default function Dashboard() {
             disabled={starting || running}
             className="button border-transparent bg-accent text-on-accent hover:bg-accent hover:opacity-90"
           >
-            {running ? 'Checking boards…' : 'Refresh now'}
+            {running ? 'Checking boards…' : starting ? 'Starting…' : 'Refresh now'}
           </button>
         )}
       </header>
