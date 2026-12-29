@@ -1,37 +1,37 @@
 {
  "timezone": "America/New_York",
- "last_updated": "2026-12-28T20:51:42Z",
+ "last_updated": "2026-12-29T18:06:57Z",
  "run": {
-  "id": 4,
+  "id": 5,
   "trigger": "scheduled",
   "status": "partial",
-  "new_jobs": 307,
-  "started_at": "2026-12-28T20:51:22Z",
-  "finished_at": "2026-12-28T20:51:42Z",
+  "new_jobs": 259,
+  "started_at": "2026-12-29T18:06:37Z",
+  "finished_at": "2026-12-29T18:06:57Z",
   "platforms": [
    {
     "platform": "LinkedIn",
     "status": "partial",
     "message": "Stopped early: response status code 429 (blocked: use a proxy)",
-    "found": 45,
-    "new": 36,
-    "unmatched": 6
+    "found": 20,
+    "new": 16,
+    "unmatched": 0
    },
    {
     "platform": "Indeed",
     "status": "success",
     "message": "",
-    "found": 126,
-    "new": 107,
-    "unmatched": 7
+    "found": 172,
+    "new": 126,
+    "unmatched": 8
    },
    {
     "platform": "Dice",
-    "status": "success",
-    "message": "",
-    "found": 207,
-    "new": 164,
-    "unmatched": 18
+    "status": "partial",
+    "message": "Stopped early: Dice returned an error: [{\"type\": \"text\", \"text\": \"Rate limit exceeded: 1000 requests per 1 minutes for client: anonymous\"}]",
+    "found": 160,
+    "new": 117,
+    "unmatched": 17
    },
    {
     "platform": "Monster",

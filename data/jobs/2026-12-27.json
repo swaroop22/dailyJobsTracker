@@ -451,7 +451,7 @@
   "dedupe_key": "caddis solutions|senior software engineer|annapolis junction md",
   "date_posted": "2026-12-27",
   "first_seen_at": "2026-12-28T03:55:14Z",
-  "last_seen_at": "2026-12-28T04:29:13Z",
+  "last_seen_at": "2026-12-29T18:06:52Z",
   "sources": [
    {
     "platform": "Indeed",
@@ -883,7 +883,7 @@
   "dedupe_key": "booz allen hamilton|software data engineer|honolulu hi",
   "date_posted": "2026-12-27",
   "first_seen_at": "2026-12-28T03:55:14Z",
-  "last_seen_at": "2026-12-28T04:29:23Z",
+  "last_seen_at": "2026-12-29T18:06:49Z",
   "sources": [
    {
     "platform": "LinkedIn",
@@ -4195,12 +4195,17 @@
   "dedupe_key": "base 2 solutions|senior java developer|washington dc",
   "date_posted": "2026-12-27",
   "first_seen_at": "2026-12-28T04:13:15Z",
-  "last_seen_at": "2026-12-28T04:13:15Z",
+  "last_seen_at": "2026-12-29T18:06:57Z",
   "sources": [
    {
     "platform": "LinkedIn",
     "url": "https://www.linkedin.com/jobs/view/4505529746",
     "seen_day": "2026-12-27"
+   },
+   {
+    "platform": "Dice",
+    "url": "https://www.dice.com/job-detail/1bc34fd3-7ea5-46a7-a6be-913ea5665857",
+    "seen_day": "2026-12-29"
    }
   ]
  },

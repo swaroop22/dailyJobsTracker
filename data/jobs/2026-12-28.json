@@ -38,7 +38,7 @@
   "dedupe_key": "kyndryl|early career consult program associate ai engineer|dallas tx",
   "date_posted": "2026-12-28",
   "first_seen_at": "2026-12-28T20:51:36Z",
-  "last_seen_at": "2026-12-28T20:51:36Z",
+  "last_seen_at": "2026-12-29T18:06:52Z",
   "sources": [
    {
     "platform": "Indeed",
@@ -86,7 +86,7 @@
   "dedupe_key": "stack infrastructure us|ai application engineer|denver co",
   "date_posted": "2026-12-28",
   "first_seen_at": "2026-12-28T20:51:36Z",
-  "last_seen_at": "2026-12-28T20:51:36Z",
+  "last_seen_at": "2026-12-29T18:06:52Z",
   "sources": [
    {
     "platform": "Indeed",
@@ -182,7 +182,7 @@
   "dedupe_key": "kyndryl|ai infrastructure engineer|dallas tx",
   "date_posted": "2026-12-28",
   "first_seen_at": "2026-12-28T20:51:36Z",
-  "last_seen_at": "2026-12-28T20:51:36Z",
+  "last_seen_at": "2026-12-29T18:06:52Z",
   "sources": [
    {
     "platform": "Indeed",
@@ -197,7 +197,7 @@
   "company": "Optum",
   "location": "Eden Prairie, MN, USA",
   "category": "AI/ML",
-  "is_remote": false,
+  "is_remote": true,
   "salary_min": 174500.0,
   "salary_max": 218500.0,
   "salary_interval": "yearly",
@@ -206,12 +206,17 @@
   "dedupe_key": "optum|lead ai ml engineer remote|eden prairie mn",
   "date_posted": "2026-12-28",
   "first_seen_at": "2026-12-28T20:51:36Z",
-  "last_seen_at": "2026-12-28T20:51:36Z",
+  "last_seen_at": "2026-12-29T18:06:52Z",
   "sources": [
    {
     "platform": "Indeed",
     "url": "https://www.indeed.com/viewjob?jk=ecbfe3a534f44a74",
     "seen_day": "2026-12-28"
+   },
+   {
+    "platform": "LinkedIn",
+    "url": "https://www.linkedin.com/jobs/view/4507024782",
+    "seen_day": "2026-12-29"
    }
   ]
  },
@@ -254,7 +259,7 @@
   "dedupe_key": "clera|ai engineer core product|san francisco ca",
   "date_posted": "2026-12-28",
   "first_seen_at": "2026-12-28T20:51:36Z",
-  "last_seen_at": "2026-12-28T20:51:36Z",
+  "last_seen_at": "2026-12-29T18:06:52Z",
   "sources": [
    {
     "platform": "Indeed",
@@ -326,7 +331,7 @@
   "dedupe_key": "caterpillar|principal ai automation engineer ml computer vision and data quality|irving tx",
   "date_posted": "2026-12-28",
   "first_seen_at": "2026-12-28T20:51:36Z",
-  "last_seen_at": "2026-12-28T20:51:36Z",
+  "last_seen_at": "2026-12-29T18:06:52Z",
   "sources": [
    {
     "platform": "Indeed",
@@ -366,15 +371,15 @@
   "location": "Dallas, TX, USA",
   "category": "Python",
   "is_remote": false,
-  "salary_min": null,
-  "salary_max": null,
-  "salary_interval": null,
-  "salary_currency": null,
-  "salary_annual": null,
+  "salary_min": 143640.0,
+  "salary_max": 327600.0,
+  "salary_interval": "yearly",
+  "salary_currency": "USD",
+  "salary_annual": 327600.0,
   "dedupe_key": "kyndryl|nvidia ai enterprise forward deployed engineer|dallas tx",
   "date_posted": "2026-12-28",
   "first_seen_at": "2026-12-28T20:51:36Z",
-  "last_seen_at": "2026-12-28T20:51:36Z",
+  "last_seen_at": "2026-12-29T18:06:52Z",
   "sources": [
    {
     "platform": "Indeed",
@@ -422,7 +427,7 @@
   "dedupe_key": "draftkings|senior machine learning engineer|boston ma",
   "date_posted": "2026-12-28",
   "first_seen_at": "2026-12-28T20:51:36Z",
-  "last_seen_at": "2026-12-28T20:51:36Z",
+  "last_seen_at": "2026-12-29T18:06:52Z",
   "sources": [
    {
     "platform": "Indeed",
@@ -542,7 +547,7 @@
   "dedupe_key": "bv teck|senior ai engineer|bridgewater nj",
   "date_posted": "2026-12-28",
   "first_seen_at": "2026-12-28T20:51:36Z",
-  "last_seen_at": "2026-12-28T20:51:36Z",
+  "last_seen_at": "2026-12-29T18:06:52Z",
   "sources": [
    {
     "platform": "Indeed",
@@ -566,12 +571,17 @@
   "dedupe_key": "visa|data engineer|foster city ca",
   "date_posted": "2026-12-28",
   "first_seen_at": "2026-12-28T20:51:36Z",
-  "last_seen_at": "2026-12-28T20:51:36Z",
+  "last_seen_at": "2026-12-29T18:06:57Z",
   "sources": [
    {
     "platform": "Indeed",
     "url": "https://www.indeed.com/viewjob?jk=526563591cc068b9",
     "seen_day": "2026-12-28"
+   },
+   {
+    "platform": "Dice",
+    "url": "https://www.dice.com/job-detail/6def32c3-086f-4f43-b663-07f73baa48b2",
+    "seen_day": "2026-12-29"
    }
   ]
  },
@@ -667,7 +677,7 @@
   "dedupe_key": "relx group|data engineer iii|alpharetta ga",
   "date_posted": "2026-12-28",
   "first_seen_at": "2026-12-28T20:51:36Z",
-  "last_seen_at": "2026-12-28T20:51:36Z",
+  "last_seen_at": "2026-12-29T18:06:52Z",
   "sources": [
    {
     "platform": "Indeed",
@@ -691,7 +701,7 @@
   "dedupe_key": "connexus credit union|business intelligence data engineer|remote",
   "date_posted": "2026-12-28",
   "first_seen_at": "2026-12-28T20:51:36Z",
-  "last_seen_at": "2026-12-28T20:51:36Z",
+  "last_seen_at": "2026-12-29T18:06:52Z",
   "sources": [
    {
     "platform": "Indeed",
@@ -739,12 +749,17 @@
   "dedupe_key": "booz allen hamilton|cyber data engineer|washington dc",
   "date_posted": "2026-12-28",
   "first_seen_at": "2026-12-28T20:51:36Z",
-  "last_seen_at": "2026-12-28T20:51:36Z",
+  "last_seen_at": "2026-12-29T18:06:57Z",
   "sources": [
    {
     "platform": "Indeed",
     "url": "https://www.indeed.com/viewjob?jk=a597372b268d1d50",
     "seen_day": "2026-12-28"
+   },
+   {
+    "platform": "Dice",
+    "url": "https://www.dice.com/job-detail/d5cd90da-925d-4d6d-ae95-0318dd100a3d",
+    "seen_day": "2026-12-29"
    }
   ]
  },
@@ -859,7 +874,7 @@
   "dedupe_key": "kyndryl|data engineer forward deployed engineer|dallas tx",
   "date_posted": "2026-12-28",
   "first_seen_at": "2026-12-28T20:51:36Z",
-  "last_seen_at": "2026-12-28T20:51:36Z",
+  "last_seen_at": "2026-12-29T18:06:52Z",
   "sources": [
    {
     "platform": "Indeed",
@@ -883,7 +898,7 @@
   "dedupe_key": "bv teck|data engineer|charlotte nc",
   "date_posted": "2026-12-28",
   "first_seen_at": "2026-12-28T20:51:36Z",
-  "last_seen_at": "2026-12-28T20:51:36Z",
+  "last_seen_at": "2026-12-29T18:06:52Z",
   "sources": [
    {
     "platform": "Indeed",
@@ -1027,7 +1042,7 @@
   "dedupe_key": "katalyst healthcares and life sciences|senior java developer|fl",
   "date_posted": "2026-12-28",
   "first_seen_at": "2026-12-28T20:51:36Z",
-  "last_seen_at": "2026-12-28T20:51:36Z",
+  "last_seen_at": "2026-12-29T18:06:52Z",
   "sources": [
    {
     "platform": "Indeed",
@@ -1051,7 +1066,7 @@
   "dedupe_key": "katalyst healthcares and life sciences|java full stack developer|south plainfield nj",
   "date_posted": "2026-12-28",
   "first_seen_at": "2026-12-28T20:51:36Z",
-  "last_seen_at": "2026-12-28T20:51:36Z",
+  "last_seen_at": "2026-12-29T18:06:52Z",
   "sources": [
    {
     "platform": "Indeed",
@@ -1123,7 +1138,7 @@
   "dedupe_key": "dollar general|software engineer ii|tn",
   "date_posted": "2026-12-28",
   "first_seen_at": "2026-12-28T20:51:36Z",
-  "last_seen_at": "2026-12-28T20:51:36Z",
+  "last_seen_at": "2026-12-29T18:06:52Z",
   "sources": [
    {
     "platform": "Indeed",
@@ -1315,7 +1330,7 @@
   "dedupe_key": "bv teck|full stack java developer|chantilly va",
   "date_posted": "2026-12-28",
   "first_seen_at": "2026-12-28T20:51:36Z",
-  "last_seen_at": "2026-12-28T20:51:36Z",
+  "last_seen_at": "2026-12-29T18:06:52Z",
   "sources": [
    {
     "platform": "Indeed",
@@ -1363,7 +1378,7 @@
   "dedupe_key": "spacex|software engineer unified billing|palo alto ca",
   "date_posted": "2026-12-28",
   "first_seen_at": "2026-12-28T20:51:36Z",
-  "last_seen_at": "2026-12-28T20:51:36Z",
+  "last_seen_at": "2026-12-29T18:06:52Z",
   "sources": [
    {
     "platform": "Indeed",
@@ -1723,7 +1738,7 @@
   "dedupe_key": "bank of america|vice president software engineer|addison tx",
   "date_posted": "2026-12-28",
   "first_seen_at": "2026-12-28T20:51:36Z",
-  "last_seen_at": "2026-12-28T20:51:36Z",
+  "last_seen_at": "2026-12-29T18:06:52Z",
   "sources": [
    {
     "platform": "Indeed",
@@ -1843,7 +1858,7 @@
   "dedupe_key": "porcestone a porcelain slab wholesale|back end developer woocommerce php and python|doral fl",
   "date_posted": "2026-12-28",
   "first_seen_at": "2026-12-28T20:51:36Z",
-  "last_seen_at": "2026-12-28T20:51:36Z",
+  "last_seen_at": "2026-12-29T18:06:52Z",
   "sources": [
    {
     "platform": "Indeed",
@@ -1891,7 +1906,7 @@
   "dedupe_key": "slickdevs com|devops engineer|remote",
   "date_posted": "2026-12-28",
   "first_seen_at": "2026-12-28T20:51:36Z",
-  "last_seen_at": "2026-12-28T20:51:36Z",
+  "last_seen_at": "2026-12-29T18:06:52Z",
   "sources": [
    {
     "platform": "Indeed",
@@ -1915,7 +1930,7 @@
   "dedupe_key": "shield|senior software engineer autonomous pilot integration expeditionary|arlington va",
   "date_posted": "2026-12-28",
   "first_seen_at": "2026-12-28T20:51:36Z",
-  "last_seen_at": "2026-12-28T20:51:36Z",
+  "last_seen_at": "2026-12-29T18:06:52Z",
   "sources": [
    {
     "platform": "Indeed",
@@ -1939,7 +1954,7 @@
   "dedupe_key": "shield|senior software engineer autonomous pilot integration weapons|arlington va",
   "date_posted": "2026-12-28",
   "first_seen_at": "2026-12-28T20:51:36Z",
-  "last_seen_at": "2026-12-28T20:51:36Z",
+  "last_seen_at": "2026-12-29T18:06:52Z",
   "sources": [
    {
     "platform": "Indeed",
@@ -2035,7 +2050,7 @@
   "dedupe_key": "booz allen hamilton|devsecops engineer|alexandria va",
   "date_posted": "2026-12-28",
   "first_seen_at": "2026-12-28T20:51:36Z",
-  "last_seen_at": "2026-12-28T20:51:36Z",
+  "last_seen_at": "2026-12-29T18:06:52Z",
   "sources": [
    {
     "platform": "Indeed",
@@ -2059,7 +2074,7 @@
   "dedupe_key": "pavago|devops engineer|",
   "date_posted": "2026-12-28",
   "first_seen_at": "2026-12-28T20:51:36Z",
-  "last_seen_at": "2026-12-28T20:51:36Z",
+  "last_seen_at": "2026-12-29T18:06:52Z",
   "sources": [
    {
     "platform": "Indeed",
@@ -2083,7 +2098,7 @@
   "dedupe_key": "goldman sachs|the core engineering new york associate quantitative engineering|new york ny",
   "date_posted": "2026-12-28",
   "first_seen_at": "2026-12-28T20:51:36Z",
-  "last_seen_at": "2026-12-28T20:51:36Z",
+  "last_seen_at": "2026-12-29T18:06:52Z",
   "sources": [
    {
     "platform": "Indeed",
@@ -2107,7 +2122,7 @@
   "dedupe_key": "clera|software engineer video pipeline|san francisco ca",
   "date_posted": "2026-12-28",
   "first_seen_at": "2026-12-28T20:51:36Z",
-  "last_seen_at": "2026-12-28T20:51:36Z",
+  "last_seen_at": "2026-12-29T18:06:52Z",
   "sources": [
    {
     "platform": "Indeed",
@@ -2203,7 +2218,7 @@
   "dedupe_key": "flagship pioneering|scientist i ii computational protein design|somerville ma",
   "date_posted": "2026-12-28",
   "first_seen_at": "2026-12-28T20:51:36Z",
-  "last_seen_at": "2026-12-28T20:51:36Z",
+  "last_seen_at": "2026-12-29T18:06:52Z",
   "sources": [
    {
     "platform": "Indeed",
@@ -2227,7 +2242,7 @@
   "dedupe_key": "lambda|senior software engineer billing and payments fraud|san francisco ca",
   "date_posted": "2026-12-28",
   "first_seen_at": "2026-12-28T20:51:36Z",
-  "last_seen_at": "2026-12-28T20:51:36Z",
+  "last_seen_at": "2026-12-29T18:06:52Z",
   "sources": [
    {
     "platform": "Indeed",
@@ -2251,7 +2266,7 @@
   "dedupe_key": "booz allen hamilton|cyber analytics and decision support engineer|washington dc",
   "date_posted": "2026-12-28",
   "first_seen_at": "2026-12-28T20:51:36Z",
-  "last_seen_at": "2026-12-28T20:51:36Z",
+  "last_seen_at": "2026-12-29T18:06:52Z",
   "sources": [
    {
     "platform": "Indeed",
@@ -2275,7 +2290,7 @@
   "dedupe_key": "lambda|staff software engineer billing and commerce|san francisco ca",
   "date_posted": "2026-12-28",
   "first_seen_at": "2026-12-28T20:51:36Z",
-  "last_seen_at": "2026-12-28T20:51:36Z",
+  "last_seen_at": "2026-12-29T18:06:52Z",
   "sources": [
    {
     "platform": "Indeed",
@@ -2347,7 +2362,7 @@
   "dedupe_key": "southland industries|senior database administrator data platform|dallas tx",
   "date_posted": "2026-12-28",
   "first_seen_at": "2026-12-28T20:51:36Z",
-  "last_seen_at": "2026-12-28T20:51:36Z",
+  "last_seen_at": "2026-12-29T18:06:52Z",
   "sources": [
    {
     "platform": "Indeed",
@@ -2803,12 +2818,17 @@
   "dedupe_key": "usaa|data engineer mid level|phoenix az",
   "date_posted": "2026-12-28",
   "first_seen_at": "2026-12-28T20:51:40Z",
-  "last_seen_at": "2026-12-28T20:51:40Z",
+  "last_seen_at": "2026-12-29T18:06:57Z",
   "sources": [
    {
     "platform": "LinkedIn",
     "url": "https://www.linkedin.com/jobs/view/4496490341",
     "seen_day": "2026-12-28"
+   },
+   {
+    "platform": "Dice",
+    "url": "https://www.dice.com/direct-apply/29991cc1-1c26-4637-9ef9-a63bf0b938ad",
+    "seen_day": "2026-12-29"
    }
   ]
  },
@@ -2827,7 +2847,7 @@
   "dedupe_key": "usaa|data engineer intermediate|phoenix az",
   "date_posted": "2026-12-28",
   "first_seen_at": "2026-12-28T20:51:40Z",
-  "last_seen_at": "2026-12-28T20:51:40Z",
+  "last_seen_at": "2026-12-29T18:06:49Z",
   "sources": [
    {
     "platform": "LinkedIn",
@@ -4579,7 +4599,7 @@
   "dedupe_key": "acadia technologies|google cloud platform data engineer|miami ok",
   "date_posted": "2026-12-28",
   "first_seen_at": "2026-12-28T20:51:42Z",
-  "last_seen_at": "2026-12-28T20:51:42Z",
+  "last_seen_at": "2026-12-29T18:06:57Z",
   "sources": [
    {
     "platform": "Dice",
@@ -5107,7 +5127,7 @@
   "dedupe_key": "aroha technologies|informatica mdm technical specialist|chicago il",
   "date_posted": "2026-12-28",
   "first_seen_at": "2026-12-28T20:51:42Z",
-  "last_seen_at": "2026-12-28T20:51:42Z",
+  "last_seen_at": "2026-12-29T18:06:57Z",
   "sources": [
    {
     "platform": "Dice",
@@ -5347,7 +5367,7 @@
   "dedupe_key": "ss software solutions|java fullstack developer|richardson tx",
   "date_posted": "2026-12-28",
   "first_seen_at": "2026-12-28T20:51:42Z",
-  "last_seen_at": "2026-12-28T20:51:42Z",
+  "last_seen_at": "2026-12-29T18:06:57Z",
   "sources": [
    {
     "platform": "Dice",
@@ -5371,7 +5391,7 @@
   "dedupe_key": "raas infotek|senior java full stack developer|austin tx",
   "date_posted": "2026-12-28",
   "first_seen_at": "2026-12-28T20:51:42Z",
-  "last_seen_at": "2026-12-28T20:51:42Z",
+  "last_seen_at": "2026-12-29T18:06:57Z",
   "sources": [
    {
     "platform": "Dice",
@@ -5395,7 +5415,7 @@
   "dedupe_key": "codeforce 360|java tdm lead test data management|atlanta ga",
   "date_posted": "2026-12-28",
   "first_seen_at": "2026-12-28T20:51:42Z",
-  "last_seen_at": "2026-12-28T20:51:42Z",
+  "last_seen_at": "2026-12-29T18:06:57Z",
   "sources": [
    {
     "platform": "Dice",
@@ -5419,7 +5439,7 @@
   "dedupe_key": "apptad|java technical lead|denver co",
   "date_posted": "2026-12-28",
   "first_seen_at": "2026-12-28T20:51:42Z",
-  "last_seen_at": "2026-12-28T20:51:42Z",
+  "last_seen_at": "2026-12-29T18:06:57Z",
   "sources": [
    {
     "platform": "Dice",
@@ -5443,7 +5463,7 @@
   "dedupe_key": "srs consulting|java techncial lead staff engineer|",
   "date_posted": "2026-12-28",
   "first_seen_at": "2026-12-28T20:51:42Z",
-  "last_seen_at": "2026-12-28T20:51:42Z",
+  "last_seen_at": "2026-12-29T18:06:57Z",
   "sources": [
    {
     "platform": "Dice",
@@ -5467,7 +5487,7 @@
   "dedupe_key": "vorizo|java full stack engineer|columbia tn",
   "date_posted": "2026-12-28",
   "first_seen_at": "2026-12-28T20:51:42Z",
-  "last_seen_at": "2026-12-28T20:51:42Z",
+  "last_seen_at": "2026-12-29T18:06:57Z",
   "sources": [
    {
     "platform": "Dice",
@@ -5515,7 +5535,7 @@
   "dedupe_key": "codeforce 360|java developer with sre experience|murphy tx",
   "date_posted": "2026-12-28",
   "first_seen_at": "2026-12-28T20:51:42Z",
-  "last_seen_at": "2026-12-28T20:51:42Z",
+  "last_seen_at": "2026-12-29T18:06:57Z",
   "sources": [
    {
     "platform": "Dice",
@@ -5563,7 +5583,7 @@
   "dedupe_key": "codeforce 360|java lead developer|murphy tx",
   "date_posted": "2026-12-28",
   "first_seen_at": "2026-12-28T20:51:42Z",
-  "last_seen_at": "2026-12-28T20:51:42Z",
+  "last_seen_at": "2026-12-29T18:06:57Z",
   "sources": [
    {
     "platform": "Dice",
@@ -5611,7 +5631,7 @@
   "dedupe_key": "enexus global|java sdet|st louis mo",
   "date_posted": "2026-12-28",
   "first_seen_at": "2026-12-28T20:51:42Z",
-  "last_seen_at": "2026-12-28T20:51:42Z",
+  "last_seen_at": "2026-12-29T18:06:57Z",
   "sources": [
    {
     "platform": "Dice",
@@ -5731,7 +5751,7 @@
   "dedupe_key": "goldenpick technologies|sdet engineer api testing with java|o fallon mo",
   "date_posted": "2026-12-28",
   "first_seen_at": "2026-12-28T20:51:42Z",
-  "last_seen_at": "2026-12-28T20:51:42Z",
+  "last_seen_at": "2026-12-29T18:06:57Z",
   "sources": [
    {
     "platform": "Dice",
@@ -5851,7 +5871,7 @@
   "dedupe_key": "acadia technologies|j2ee developer|new york ny",
   "date_posted": "2026-12-28",
   "first_seen_at": "2026-12-28T20:51:42Z",
-  "last_seen_at": "2026-12-28T20:51:42Z",
+  "last_seen_at": "2026-12-29T18:06:57Z",
   "sources": [
    {
     "platform": "Dice",
@@ -6019,7 +6039,7 @@
   "dedupe_key": "ait global|senior backend java with spring microservices|mountain view ca",
   "date_posted": "2026-12-28",
   "first_seen_at": "2026-12-28T20:51:42Z",
-  "last_seen_at": "2026-12-28T20:51:42Z",
+  "last_seen_at": "2026-12-29T18:06:57Z",
   "sources": [
    {
     "platform": "Dice",
@@ -6043,7 +6063,7 @@
   "dedupe_key": "aroha technologies|java developer with production support|san antonio tx",
   "date_posted": "2026-12-28",
   "first_seen_at": "2026-12-28T20:51:42Z",
-  "last_seen_at": "2026-12-28T20:51:42Z",
+  "last_seen_at": "2026-12-29T18:06:57Z",
   "sources": [
    {
     "platform": "Dice",
@@ -6451,7 +6471,7 @@
   "dedupe_key": "sage it|f2f interview frisco tx urgent hiring senior python full stack engineer|tx",
   "date_posted": "2026-12-28",
   "first_seen_at": "2026-12-28T20:51:42Z",
-  "last_seen_at": "2026-12-28T20:51:42Z",
+  "last_seen_at": "2026-12-29T18:06:57Z",
   "sources": [
    {
     "platform": "Dice",
@@ -6475,7 +6495,7 @@
   "dedupe_key": "central business solutions|software engineer python and c++ _ ay|irvine ca",
   "date_posted": "2026-12-28",
   "first_seen_at": "2026-12-28T20:51:42Z",
-  "last_seen_at": "2026-12-28T20:51:42Z",
+  "last_seen_at": "2026-12-29T18:06:57Z",
   "sources": [
    {
     "platform": "Dice",
@@ -6499,7 +6519,7 @@
   "dedupe_key": "codeforce 360|python aws and google cloud platform security engineer|",
   "date_posted": "2026-12-28",
   "first_seen_at": "2026-12-28T20:51:42Z",
-  "last_seen_at": "2026-12-28T20:51:42Z",
+  "last_seen_at": "2026-12-29T18:06:57Z",
   "sources": [
    {
     "platform": "Dice",
@@ -7051,7 +7071,7 @@
   "dedupe_key": "technogen|senior soc analyst with ai ml data science|va",
   "date_posted": "2026-12-28",
   "first_seen_at": "2026-12-28T20:51:42Z",
-  "last_seen_at": "2026-12-28T20:51:42Z",
+  "last_seen_at": "2026-12-29T18:06:57Z",
   "sources": [
    {
     "platform": "Dice",
@@ -7315,7 +7335,7 @@
   "dedupe_key": "capital one|machine learning engineer 5 finance tech|richmond va",
   "date_posted": "2026-12-28",
   "first_seen_at": "2026-12-28T20:51:42Z",
-  "last_seen_at": "2026-12-28T20:51:42Z",
+  "last_seen_at": "2026-12-29T18:06:57Z",
   "sources": [
    {
     "platform": "Dice",
