@@ -523,12 +523,17 @@
   "dedupe_key": "mufg|data engineering and ai solutions lead vice president|jersey city nj",
   "date_posted": "2026-12-28",
   "first_seen_at": "2026-12-28T20:51:36Z",
-  "last_seen_at": "2026-12-28T20:51:36Z",
+  "last_seen_at": "2026-12-30T21:40:09Z",
   "sources": [
    {
     "platform": "Indeed",
     "url": "https://www.indeed.com/viewjob?jk=41f3a3964db37e82",
     "seen_day": "2026-12-28"
+   },
+   {
+    "platform": "Dice",
+    "url": "https://www.dice.com/job-detail/9fc8ee66-f664-4960-84e4-42fc4b7018d8",
+    "seen_day": "2026-12-30"
    }
   ]
  },
@@ -571,7 +576,7 @@
   "dedupe_key": "visa|data engineer|foster city ca",
   "date_posted": "2026-12-28",
   "first_seen_at": "2026-12-28T20:51:36Z",
-  "last_seen_at": "2026-12-29T18:06:57Z",
+  "last_seen_at": "2026-12-30T21:39:55Z",
   "sources": [
    {
     "platform": "Indeed",
@@ -3999,7 +4004,7 @@
   "dedupe_key": "dcm infotech|senior ai forward deployment engineer enterprise ai solutions|",
   "date_posted": "2026-12-28",
   "first_seen_at": "2026-12-28T20:51:42Z",
-  "last_seen_at": "2026-12-28T20:51:42Z",
+  "last_seen_at": "2026-12-30T21:40:09Z",
   "sources": [
    {
     "platform": "Dice",
@@ -4767,7 +4772,7 @@
   "dedupe_key": "digitive|only w2 data engineer kafka iics and snowflake|libertyville il",
   "date_posted": "2026-12-28",
   "first_seen_at": "2026-12-28T20:51:42Z",
-  "last_seen_at": "2026-12-28T20:51:42Z",
+  "last_seen_at": "2026-12-30T21:40:09Z",
   "sources": [
    {
     "platform": "Dice",
@@ -6039,7 +6044,7 @@
   "dedupe_key": "ait global|senior backend java with spring microservices|mountain view ca",
   "date_posted": "2026-12-28",
   "first_seen_at": "2026-12-28T20:51:42Z",
-  "last_seen_at": "2026-12-29T18:06:57Z",
+  "last_seen_at": "2026-12-30T21:40:09Z",
   "sources": [
    {
     "platform": "Dice",
@@ -6639,7 +6644,7 @@
   "dedupe_key": "turing enterprises|remote python typescript engineer|",
   "date_posted": "2026-12-28",
   "first_seen_at": "2026-12-28T20:51:42Z",
-  "last_seen_at": "2026-12-28T20:51:42Z",
+  "last_seen_at": "2026-12-30T21:40:09Z",
   "sources": [
    {
     "platform": "Dice",
@@ -6663,7 +6668,7 @@
   "dedupe_key": "turing enterprises|remote software engineer python typescript|",
   "date_posted": "2026-12-28",
   "first_seen_at": "2026-12-28T20:51:42Z",
-  "last_seen_at": "2026-12-28T20:51:42Z",
+  "last_seen_at": "2026-12-30T21:40:09Z",
   "sources": [
    {
     "platform": "Dice",
@@ -6687,7 +6692,7 @@
   "dedupe_key": "turing enterprises|remote backend engineer python fastapi|",
   "date_posted": "2026-12-28",
   "first_seen_at": "2026-12-28T20:51:42Z",
-  "last_seen_at": "2026-12-28T20:51:42Z",
+  "last_seen_at": "2026-12-30T21:40:09Z",
   "sources": [
    {
     "platform": "Dice",
@@ -6711,7 +6716,7 @@
   "dedupe_key": "turing enterprises|remote software developer python typescript|",
   "date_posted": "2026-12-28",
   "first_seen_at": "2026-12-28T20:51:42Z",
-  "last_seen_at": "2026-12-28T20:51:42Z",
+  "last_seen_at": "2026-12-30T21:40:09Z",
   "sources": [
    {
     "platform": "Dice",
@@ -6951,7 +6956,7 @@
   "dedupe_key": "dgn technologies|machine learning engineer 5|sunnyvale ca",
   "date_posted": "2026-12-28",
   "first_seen_at": "2026-12-28T20:51:42Z",
-  "last_seen_at": "2026-12-28T20:51:42Z",
+  "last_seen_at": "2026-12-30T21:40:09Z",
   "sources": [
    {
     "platform": "Dice",

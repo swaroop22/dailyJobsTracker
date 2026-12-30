@@ -355,7 +355,7 @@
   "dedupe_key": "ibm|data engineer data integration|brookhaven ga",
   "date_posted": "2026-12-29",
   "first_seen_at": "2026-12-29T18:06:49Z",
-  "last_seen_at": "2026-12-29T18:06:49Z",
+  "last_seen_at": "2026-12-30T21:39:54Z",
   "sources": [
    {
     "platform": "LinkedIn",
@@ -1051,12 +1051,17 @@
   "dedupe_key": "verizon|full stack ai software engineer|irving tx",
   "date_posted": "2026-12-28",
   "first_seen_at": "2026-12-29T18:06:52Z",
-  "last_seen_at": "2026-12-29T18:06:52Z",
+  "last_seen_at": "2026-12-30T21:40:09Z",
   "sources": [
    {
     "platform": "Indeed",
     "url": "https://www.indeed.com/viewjob?jk=1a5ed309c3efc112",
     "seen_day": "2026-12-29"
+   },
+   {
+    "platform": "Dice",
+    "url": "https://www.dice.com/job-detail/8ba988a9-0e11-4868-b2ad-3d1a5ec5640d",
+    "seen_day": "2026-12-30"
    }
   ]
  },
@@ -1435,7 +1440,7 @@
   "dedupe_key": "180 seminole hard rock support services|data analytics engineer|davie fl",
   "date_posted": "2026-12-29",
   "first_seen_at": "2026-12-29T18:06:52Z",
-  "last_seen_at": "2026-12-29T18:06:52Z",
+  "last_seen_at": "2026-12-30T21:39:55Z",
   "sources": [
    {
     "platform": "Indeed",
@@ -1987,12 +1992,17 @@
   "dedupe_key": "metrostar systems|senior data engineer iii 6945|reston va",
   "date_posted": "2026-12-28",
   "first_seen_at": "2026-12-29T18:06:52Z",
-  "last_seen_at": "2026-12-29T18:06:52Z",
+  "last_seen_at": "2026-12-30T21:40:09Z",
   "sources": [
    {
     "platform": "Indeed",
     "url": "https://www.indeed.com/viewjob?jk=97f77b9474be2190",
     "seen_day": "2026-12-29"
+   },
+   {
+    "platform": "Dice",
+    "url": "https://www.dice.com/job-detail/56585649-a724-41b2-9fd1-2a2005c0a4d0",
+    "seen_day": "2026-12-30"
    }
   ]
  },
@@ -2923,7 +2933,7 @@
   "dedupe_key": "symbotic|new grad robotics controls engineer|wilmington ma",
   "date_posted": "2026-12-28",
   "first_seen_at": "2026-12-29T18:06:52Z",
-  "last_seen_at": "2026-12-29T18:06:52Z",
+  "last_seen_at": "2026-12-30T21:39:55Z",
   "sources": [
    {
     "platform": "Indeed",
@@ -4507,7 +4517,7 @@
   "dedupe_key": "raas infotek|senior data engineer|",
   "date_posted": "2026-12-29",
   "first_seen_at": "2026-12-29T18:06:57Z",
-  "last_seen_at": "2026-12-29T18:06:57Z",
+  "last_seen_at": "2026-12-30T21:40:09Z",
   "sources": [
    {
     "platform": "Dice",
