@@ -1,37 +1,37 @@
 {
  "timezone": "America/New_York",
- "last_updated": "2026-12-30T21:40:09Z",
+ "last_updated": "2026-12-31T17:57:27Z",
  "run": {
-  "id": 6,
+  "id": 7,
   "trigger": "scheduled",
   "status": "partial",
-  "new_jobs": 284,
-  "started_at": "2026-12-30T21:39:41Z",
-  "finished_at": "2026-12-30T21:40:09Z",
+  "new_jobs": 189,
+  "started_at": "2026-12-31T17:56:21Z",
+  "finished_at": "2026-12-31T17:57:27Z",
   "platforms": [
    {
     "platform": "LinkedIn",
     "status": "partial",
     "message": "Stopped early: response status code 429 (blocked: use a proxy)",
-    "found": 20,
-    "new": 18,
+    "found": 10,
+    "new": 8,
     "unmatched": 1
    },
    {
     "platform": "Indeed",
     "status": "success",
     "message": "",
-    "found": 165,
-    "new": 146,
-    "unmatched": 16
+    "found": 154,
+    "new": 113,
+    "unmatched": 11
    },
    {
     "platform": "Dice",
     "status": "success",
     "message": "",
-    "found": 159,
-    "new": 120,
-    "unmatched": 21
+    "found": 131,
+    "new": 68,
+    "unmatched": 23
    },
    {
     "platform": "Monster",

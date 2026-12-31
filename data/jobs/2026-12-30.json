@@ -110,7 +110,7 @@
   "dedupe_key": "capital one|machine learning engineer 4 risk tech|richmond va",
   "date_posted": "2026-12-30",
   "first_seen_at": "2026-12-30T21:39:54Z",
-  "last_seen_at": "2026-12-30T21:39:54Z",
+  "last_seen_at": "2026-12-31T17:56:28Z",
   "sources": [
    {
     "platform": "LinkedIn",
@@ -446,7 +446,7 @@
   "dedupe_key": "byclarity technology and consulting|data and ai solutions engineer|austin tx",
   "date_posted": "2026-12-30",
   "first_seen_at": "2026-12-30T21:39:55Z",
-  "last_seen_at": "2026-12-30T21:39:55Z",
+  "last_seen_at": "2026-12-31T17:56:36Z",
   "sources": [
    {
     "platform": "Indeed",
@@ -542,7 +542,7 @@
   "dedupe_key": "nvidia|cybersecurity ai product engineer software enterprise products|santa clara ca",
   "date_posted": "2026-12-30",
   "first_seen_at": "2026-12-30T21:39:55Z",
-  "last_seen_at": "2026-12-30T21:39:55Z",
+  "last_seen_at": "2026-12-31T17:56:36Z",
   "sources": [
    {
     "platform": "Indeed",
@@ -619,7 +619,7 @@
   "dedupe_key": "ntt data|senior full stack python engineer databricks and ai genai|atlanta ga",
   "date_posted": "2026-12-30",
   "first_seen_at": "2026-12-30T21:39:55Z",
-  "last_seen_at": "2026-12-30T21:39:55Z",
+  "last_seen_at": "2026-12-31T17:56:36Z",
   "sources": [
    {
     "platform": "Indeed",
@@ -643,12 +643,17 @@
   "dedupe_key": "university of washington|forward deployed ai engineer|seattle wa",
   "date_posted": "2026-12-30",
   "first_seen_at": "2026-12-30T21:39:55Z",
-  "last_seen_at": "2026-12-30T21:39:55Z",
+  "last_seen_at": "2026-12-31T17:57:26Z",
   "sources": [
    {
     "platform": "Indeed",
     "url": "https://www.indeed.com/viewjob?jk=a9e950dee3fc48d3",
     "seen_day": "2026-12-30"
+   },
+   {
+    "platform": "Dice",
+    "url": "https://www.dice.com/job-detail/7858a691-61d7-4d3b-bd7e-654af15bcff7",
+    "seen_day": "2026-12-31"
    }
   ]
  },
@@ -811,7 +816,7 @@
   "dedupe_key": "nyla technology solutions|senior big data engineer|annapolis junction md",
   "date_posted": "2026-12-30",
   "first_seen_at": "2026-12-30T21:39:55Z",
-  "last_seen_at": "2026-12-30T21:39:55Z",
+  "last_seen_at": "2026-12-31T17:56:36Z",
   "sources": [
    {
     "platform": "Indeed",
@@ -835,7 +840,7 @@
   "dedupe_key": "ntt data|lead infrastructure engineer ai platform|dallas tx",
   "date_posted": "2026-12-30",
   "first_seen_at": "2026-12-30T21:39:55Z",
-  "last_seen_at": "2026-12-30T21:39:55Z",
+  "last_seen_at": "2026-12-31T17:56:36Z",
   "sources": [
    {
     "platform": "Indeed",
@@ -883,7 +888,7 @@
   "dedupe_key": "quintuplea tutoring|part time stem instructor coding ai robotics and engineering|mission viejo ca",
   "date_posted": "2026-12-30",
   "first_seen_at": "2026-12-30T21:39:55Z",
-  "last_seen_at": "2026-12-30T21:39:55Z",
+  "last_seen_at": "2026-12-31T17:56:36Z",
   "sources": [
    {
     "platform": "Indeed",
@@ -1003,7 +1008,7 @@
   "dedupe_key": "lincoln financial|senior director cloud engineering operations and delivery aws ai ml platform operations|greensboro nc",
   "date_posted": "2026-12-30",
   "first_seen_at": "2026-12-30T21:39:55Z",
-  "last_seen_at": "2026-12-30T21:39:55Z",
+  "last_seen_at": "2026-12-31T17:56:36Z",
   "sources": [
    {
     "platform": "Indeed",
@@ -1027,7 +1032,7 @@
   "dedupe_key": "cesiumastro|senior staff ml project engineer|austin tx",
   "date_posted": "2026-12-30",
   "first_seen_at": "2026-12-30T21:39:55Z",
-  "last_seen_at": "2026-12-30T21:39:55Z",
+  "last_seen_at": "2026-12-31T17:56:36Z",
   "sources": [
    {
     "platform": "Indeed",
@@ -1219,7 +1224,7 @@
   "dedupe_key": "vanderbilt health|term data engineer|nashville tn",
   "date_posted": "2026-12-30",
   "first_seen_at": "2026-12-30T21:39:55Z",
-  "last_seen_at": "2026-12-30T21:39:55Z",
+  "last_seen_at": "2026-12-31T17:56:36Z",
   "sources": [
    {
     "platform": "Indeed",
@@ -1291,7 +1296,7 @@
   "dedupe_key": "vidha it solutions|senior data engineer level 2|vienna va",
   "date_posted": "2026-12-30",
   "first_seen_at": "2026-12-30T21:39:55Z",
-  "last_seen_at": "2026-12-30T21:39:55Z",
+  "last_seen_at": "2026-12-31T17:56:36Z",
   "sources": [
    {
     "platform": "Indeed",
@@ -1411,7 +1416,7 @@
   "dedupe_key": "optimized payments|lead data engineer payments risk|atlanta ga",
   "date_posted": "2026-12-30",
   "first_seen_at": "2026-12-30T21:39:55Z",
-  "last_seen_at": "2026-12-30T21:39:55Z",
+  "last_seen_at": "2026-12-31T17:56:36Z",
   "sources": [
    {
     "platform": "Indeed",
@@ -1555,7 +1560,7 @@
   "dedupe_key": "indev|databricks engineer full stack data and analytics w active top secret or dhs clearance|springfield va",
   "date_posted": "2026-12-30",
   "first_seen_at": "2026-12-30T21:39:55Z",
-  "last_seen_at": "2026-12-30T21:39:55Z",
+  "last_seen_at": "2026-12-31T17:56:36Z",
   "sources": [
    {
     "platform": "Indeed",
@@ -2083,7 +2088,7 @@
   "dedupe_key": "josh s landscape management|experienced software developer|gary in",
   "date_posted": "2026-12-30",
   "first_seen_at": "2026-12-30T21:39:55Z",
-  "last_seen_at": "2026-12-30T21:39:55Z",
+  "last_seen_at": "2026-12-31T17:56:36Z",
   "sources": [
    {
     "platform": "Indeed",
@@ -2203,7 +2208,7 @@
   "dedupe_key": "mohegan sun|senior mobile application developer|uncasville ct",
   "date_posted": "2026-12-30",
   "first_seen_at": "2026-12-30T21:39:55Z",
-  "last_seen_at": "2026-12-30T21:39:55Z",
+  "last_seen_at": "2026-12-31T17:56:36Z",
   "sources": [
    {
     "platform": "Indeed",
@@ -2299,7 +2304,7 @@
   "dedupe_key": "indev|full stack developer w active top secret or dhs clearance|springfield va",
   "date_posted": "2026-12-30",
   "first_seen_at": "2026-12-30T21:39:55Z",
-  "last_seen_at": "2026-12-30T21:39:55Z",
+  "last_seen_at": "2026-12-31T17:56:36Z",
   "sources": [
    {
     "platform": "Indeed",
@@ -2347,7 +2352,7 @@
   "dedupe_key": "oracle|software developer|austin tx",
   "date_posted": "2026-12-30",
   "first_seen_at": "2026-12-30T21:39:55Z",
-  "last_seen_at": "2026-12-30T21:39:55Z",
+  "last_seen_at": "2026-12-31T17:56:36Z",
   "sources": [
    {
     "platform": "Indeed",
@@ -2419,7 +2424,7 @@
   "dedupe_key": "the jackson laboratory|associate scientific software engineer|farmington ct",
   "date_posted": "2026-12-30",
   "first_seen_at": "2026-12-30T21:39:55Z",
-  "last_seen_at": "2026-12-30T21:39:55Z",
+  "last_seen_at": "2026-12-31T17:56:36Z",
   "sources": [
    {
     "platform": "Indeed",
@@ -2467,7 +2472,7 @@
   "dedupe_key": "digital harbor|senior software engineer team lead|lehi ut",
   "date_posted": "2026-12-30",
   "first_seen_at": "2026-12-30T21:39:55Z",
-  "last_seen_at": "2026-12-30T21:39:55Z",
+  "last_seen_at": "2026-12-31T17:56:36Z",
   "sources": [
    {
     "platform": "Indeed",
@@ -2515,7 +2520,7 @@
   "dedupe_key": "accenture federal services|sailpoint developer|fort belvoir va",
   "date_posted": "2026-12-30",
   "first_seen_at": "2026-12-30T21:39:55Z",
-  "last_seen_at": "2026-12-30T21:39:55Z",
+  "last_seen_at": "2026-12-31T17:56:36Z",
   "sources": [
    {
     "platform": "Indeed",
@@ -2587,7 +2592,7 @@
   "dedupe_key": "meridianlink|staff software engineer tazworks|remote",
   "date_posted": "2026-12-30",
   "first_seen_at": "2026-12-30T21:39:55Z",
-  "last_seen_at": "2026-12-30T21:39:55Z",
+  "last_seen_at": "2026-12-31T17:56:36Z",
   "sources": [
    {
     "platform": "Indeed",
@@ -2635,7 +2640,7 @@
   "dedupe_key": "disney entertainment and sports|principal product software engineer|glendale ca",
   "date_posted": "2026-12-30",
   "first_seen_at": "2026-12-30T21:39:55Z",
-  "last_seen_at": "2026-12-30T21:39:55Z",
+  "last_seen_at": "2026-12-31T17:56:36Z",
   "sources": [
    {
     "platform": "Indeed",
@@ -2731,7 +2736,7 @@
   "dedupe_key": "morgan stanley|director software engineer|new york ny",
   "date_posted": "2026-12-30",
   "first_seen_at": "2026-12-30T21:39:55Z",
-  "last_seen_at": "2026-12-30T21:39:55Z",
+  "last_seen_at": "2026-12-31T17:56:36Z",
   "sources": [
    {
     "platform": "Indeed",
@@ -3139,7 +3144,7 @@
   "dedupe_key": "bitsight|senior devops engineer|raleigh nc",
   "date_posted": "2026-12-30",
   "first_seen_at": "2026-12-30T21:39:55Z",
-  "last_seen_at": "2026-12-30T21:39:55Z",
+  "last_seen_at": "2026-12-31T17:56:36Z",
   "sources": [
    {
     "platform": "Indeed",
@@ -3331,7 +3336,7 @@
   "dedupe_key": "agile space industries|enterprise technology leader|durango co",
   "date_posted": "2026-12-30",
   "first_seen_at": "2026-12-30T21:39:55Z",
-  "last_seen_at": "2026-12-30T21:39:55Z",
+  "last_seen_at": "2026-12-31T17:56:36Z",
   "sources": [
    {
     "platform": "Indeed",
@@ -3523,7 +3528,7 @@
   "dedupe_key": "capstone research|senior computer engineer|arlington va",
   "date_posted": "2026-12-30",
   "first_seen_at": "2026-12-30T21:39:55Z",
-  "last_seen_at": "2026-12-30T21:39:55Z",
+  "last_seen_at": "2026-12-31T17:56:36Z",
   "sources": [
    {
     "platform": "Indeed",
@@ -3595,7 +3600,7 @@
   "dedupe_key": "mass general brigham payroll|research fellow in ct image reconstruction with deep learning models|boston ma",
   "date_posted": "2026-12-30",
   "first_seen_at": "2026-12-30T21:39:55Z",
-  "last_seen_at": "2026-12-30T21:39:55Z",
+  "last_seen_at": "2026-12-31T17:56:36Z",
   "sources": [
    {
     "platform": "Indeed",
@@ -3691,7 +3696,7 @@
   "dedupe_key": "ensco|senior reliability engineer|endicott ny",
   "date_posted": "2026-12-30",
   "first_seen_at": "2026-12-30T21:39:55Z",
-  "last_seen_at": "2026-12-30T21:39:55Z",
+  "last_seen_at": "2026-12-31T17:56:36Z",
   "sources": [
    {
     "platform": "Indeed",
@@ -3787,7 +3792,7 @@
   "dedupe_key": "coreweave|senior product designer|bellevue wa",
   "date_posted": "2026-12-30",
   "first_seen_at": "2026-12-30T21:39:55Z",
-  "last_seen_at": "2026-12-30T21:39:55Z",
+  "last_seen_at": "2026-12-31T17:56:36Z",
   "sources": [
    {
     "platform": "Indeed",
@@ -4003,7 +4008,7 @@
   "dedupe_key": "photon|java + ai agentic workflow engineer|sunnyvale ca",
   "date_posted": "2026-12-30",
   "first_seen_at": "2026-12-30T21:40:09Z",
-  "last_seen_at": "2026-12-30T21:40:09Z",
+  "last_seen_at": "2026-12-31T17:57:26Z",
   "sources": [
    {
     "platform": "Dice",
@@ -4051,7 +4056,7 @@
   "dedupe_key": "geopaq logic|ai data engineer senior staff forward deployed engineer|denver co",
   "date_posted": "2026-12-30",
   "first_seen_at": "2026-12-30T21:40:09Z",
-  "last_seen_at": "2026-12-30T21:40:09Z",
+  "last_seen_at": "2026-12-31T17:57:26Z",
   "sources": [
    {
     "platform": "Dice",
@@ -4315,7 +4320,7 @@
   "dedupe_key": "citi|senior agentic ai engineer vp|irving tx",
   "date_posted": "2026-12-30",
   "first_seen_at": "2026-12-30T21:40:09Z",
-  "last_seen_at": "2026-12-30T21:40:09Z",
+  "last_seen_at": "2026-12-31T17:57:26Z",
   "sources": [
    {
     "platform": "Dice",
@@ -4363,7 +4368,7 @@
   "dedupe_key": "citi|agentic ai engineer avp|irving tx",
   "date_posted": "2026-12-30",
   "first_seen_at": "2026-12-30T21:40:09Z",
-  "last_seen_at": "2026-12-30T21:40:09Z",
+  "last_seen_at": "2026-12-31T17:57:26Z",
   "sources": [
    {
     "platform": "Dice",
@@ -4603,7 +4608,7 @@
   "dedupe_key": "aroha technologies|aws cloud engineer agentic ai experience|west sacramento ca",
   "date_posted": "2026-12-30",
   "first_seen_at": "2026-12-30T21:40:09Z",
-  "last_seen_at": "2026-12-30T21:40:09Z",
+  "last_seen_at": "2026-12-31T17:57:26Z",
   "sources": [
    {
     "platform": "Dice",
@@ -4627,7 +4632,7 @@
   "dedupe_key": "dcm infotech|senior databricks engineer|",
   "date_posted": "2026-12-30",
   "first_seen_at": "2026-12-30T21:40:09Z",
-  "last_seen_at": "2026-12-30T21:40:09Z",
+  "last_seen_at": "2026-12-31T17:57:26Z",
   "sources": [
    {
     "platform": "Dice",
@@ -4651,7 +4656,7 @@
   "dedupe_key": "arch systems|senior azure data migration engineer|",
   "date_posted": "2026-12-30",
   "first_seen_at": "2026-12-30T21:40:09Z",
-  "last_seen_at": "2026-12-30T21:40:09Z",
+  "last_seen_at": "2026-12-31T17:57:26Z",
   "sources": [
    {
     "platform": "Dice",
@@ -4675,7 +4680,7 @@
   "dedupe_key": "itc infotech usa|data engineer|seattle wa",
   "date_posted": "2026-12-30",
   "first_seen_at": "2026-12-30T21:40:09Z",
-  "last_seen_at": "2026-12-30T21:40:09Z",
+  "last_seen_at": "2026-12-31T17:57:26Z",
   "sources": [
    {
     "platform": "Dice",
@@ -4699,7 +4704,7 @@
   "dedupe_key": "mitchell martin|senior data engineer|merrifield va",
   "date_posted": "2026-12-30",
   "first_seen_at": "2026-12-30T21:40:09Z",
-  "last_seen_at": "2026-12-30T21:40:09Z",
+  "last_seen_at": "2026-12-31T17:57:26Z",
   "sources": [
    {
     "platform": "Dice",
@@ -4723,7 +4728,7 @@
   "dedupe_key": "shrive technologies|service delivery manager gcp databricks and data engineering w2 candidates only|chicago il",
   "date_posted": "2026-12-30",
   "first_seen_at": "2026-12-30T21:40:09Z",
-  "last_seen_at": "2026-12-30T21:40:09Z",
+  "last_seen_at": "2026-12-31T17:57:26Z",
   "sources": [
    {
     "platform": "Dice",
@@ -4747,7 +4752,7 @@
   "dedupe_key": "smksoft|senior data engineer|vienna va",
   "date_posted": "2026-12-30",
   "first_seen_at": "2026-12-30T21:40:09Z",
-  "last_seen_at": "2026-12-30T21:40:09Z",
+  "last_seen_at": "2026-12-31T17:57:26Z",
   "sources": [
    {
     "platform": "Dice",
@@ -5491,7 +5496,7 @@
   "dedupe_key": "petadata|java full stack developer with angular|raleigh nc",
   "date_posted": "2026-12-30",
   "first_seen_at": "2026-12-30T21:40:09Z",
-  "last_seen_at": "2026-12-30T21:40:09Z",
+  "last_seen_at": "2026-12-31T17:57:26Z",
   "sources": [
    {
     "platform": "Dice",
@@ -5515,7 +5520,7 @@
   "dedupe_key": "greycell labs|full stack java developer w google cloud platform hbits 08 15224|albany ny",
   "date_posted": "2026-12-30",
   "first_seen_at": "2026-12-30T21:40:09Z",
-  "last_seen_at": "2026-12-30T21:40:09Z",
+  "last_seen_at": "2026-12-31T17:57:26Z",
   "sources": [
    {
     "platform": "Dice",
@@ -5539,7 +5544,7 @@
   "dedupe_key": "nic info tek|senior core java developer w d market rate exp|new york ny",
   "date_posted": "2026-12-30",
   "first_seen_at": "2026-12-30T21:40:09Z",
-  "last_seen_at": "2026-12-30T21:40:09Z",
+  "last_seen_at": "2026-12-31T17:57:26Z",
   "sources": [
    {
     "platform": "Dice",
@@ -5563,7 +5568,7 @@
   "dedupe_key": "collabera|junior java developer|tampa fl",
   "date_posted": "2026-12-30",
   "first_seen_at": "2026-12-30T21:40:09Z",
-  "last_seen_at": "2026-12-30T21:40:09Z",
+  "last_seen_at": "2026-12-31T17:57:26Z",
   "sources": [
    {
     "platform": "Dice",
@@ -5587,7 +5592,7 @@
   "dedupe_key": "bits and bytes technology solutions|senior java developer|albany ny",
   "date_posted": "2026-12-30",
   "first_seen_at": "2026-12-30T21:40:09Z",
-  "last_seen_at": "2026-12-30T21:40:09Z",
+  "last_seen_at": "2026-12-31T17:57:26Z",
   "sources": [
    {
     "platform": "Dice",
@@ -5611,7 +5616,7 @@
   "dedupe_key": "tekdelite|java full stack developer|farmington hills mi",
   "date_posted": "2026-12-30",
   "first_seen_at": "2026-12-30T21:40:09Z",
-  "last_seen_at": "2026-12-30T21:40:09Z",
+  "last_seen_at": "2026-12-31T17:57:26Z",
   "sources": [
    {
     "platform": "Dice",
@@ -5635,7 +5640,7 @@
   "dedupe_key": "empower professionals|java full stack developer react angular only local and f2f must|alpharetta ga",
   "date_posted": "2026-12-30",
   "first_seen_at": "2026-12-30T21:40:09Z",
-  "last_seen_at": "2026-12-30T21:40:09Z",
+  "last_seen_at": "2026-12-31T17:57:26Z",
   "sources": [
    {
     "platform": "Dice",
@@ -5659,7 +5664,7 @@
   "dedupe_key": "empower professionals|java full stack developer react angular only local and f2f must|new york ny",
   "date_posted": "2026-12-30",
   "first_seen_at": "2026-12-30T21:40:09Z",
-  "last_seen_at": "2026-12-30T21:40:09Z",
+  "last_seen_at": "2026-12-31T17:57:26Z",
   "sources": [
    {
     "platform": "Dice",
@@ -5683,7 +5688,7 @@
   "dedupe_key": "cybrty|senior full stack java developer angular and google cloud platform|albany ny",
   "date_posted": "2026-12-30",
   "first_seen_at": "2026-12-30T21:40:09Z",
-  "last_seen_at": "2026-12-30T21:40:09Z",
+  "last_seen_at": "2026-12-31T17:57:26Z",
   "sources": [
    {
     "platform": "Dice",
@@ -5707,7 +5712,7 @@
   "dedupe_key": "prolim global|software engineer 3 java|austin tx",
   "date_posted": "2026-12-30",
   "first_seen_at": "2026-12-30T21:40:09Z",
-  "last_seen_at": "2026-12-30T21:40:09Z",
+  "last_seen_at": "2026-12-31T17:57:26Z",
   "sources": [
    {
     "platform": "Dice",
@@ -5731,7 +5736,7 @@
   "dedupe_key": "raas infotek|senior java full stack developer|",
   "date_posted": "2026-12-30",
   "first_seen_at": "2026-12-30T21:40:09Z",
-  "last_seen_at": "2026-12-30T21:40:09Z",
+  "last_seen_at": "2026-12-31T17:57:26Z",
   "sources": [
    {
     "platform": "Dice",
@@ -6307,7 +6312,7 @@
   "dedupe_key": "cis technologies|senior software engineer python|",
   "date_posted": "2026-12-30",
   "first_seen_at": "2026-12-30T21:40:09Z",
-  "last_seen_at": "2026-12-30T21:40:09Z",
+  "last_seen_at": "2026-12-31T17:57:26Z",
   "sources": [
    {
     "platform": "Dice",
@@ -6331,7 +6336,7 @@
   "dedupe_key": "tandym tech|python adobe analytics sql analyst|fort worth tx",
   "date_posted": "2026-12-30",
   "first_seen_at": "2026-12-30T21:40:09Z",
-  "last_seen_at": "2026-12-30T21:40:09Z",
+  "last_seen_at": "2026-12-31T17:57:26Z",
   "sources": [
    {
     "platform": "Dice",
@@ -6355,7 +6360,7 @@
   "dedupe_key": "petadata|senior python developer|west lake hills tx",
   "date_posted": "2026-12-30",
   "first_seen_at": "2026-12-30T21:40:09Z",
-  "last_seen_at": "2026-12-30T21:40:09Z",
+  "last_seen_at": "2026-12-31T17:57:26Z",
   "sources": [
    {
     "platform": "Dice",
@@ -6379,7 +6384,7 @@
   "dedupe_key": "virtusa|junior python engineer no agencies or sponsorship w2 only|hartford ct",
   "date_posted": "2026-12-30",
   "first_seen_at": "2026-12-30T21:40:09Z",
-  "last_seen_at": "2026-12-30T21:40:09Z",
+  "last_seen_at": "2026-12-31T17:57:26Z",
   "sources": [
    {
     "platform": "Dice",
@@ -6547,7 +6552,7 @@
   "dedupe_key": "tech mahindra americas|machine learning engineer|san jose ca",
   "date_posted": "2026-12-30",
   "first_seen_at": "2026-12-30T21:40:09Z",
-  "last_seen_at": "2026-12-30T21:40:09Z",
+  "last_seen_at": "2026-12-31T17:57:26Z",
   "sources": [
    {
     "platform": "Dice",
@@ -6763,7 +6768,7 @@
   "dedupe_key": "unitedhealth group|senior manager ai ml engineering remote|eden prairie mn",
   "date_posted": "2026-12-29",
   "first_seen_at": "2026-12-30T21:40:09Z",
-  "last_seen_at": "2026-12-30T21:40:09Z",
+  "last_seen_at": "2026-12-31T17:57:26Z",
   "sources": [
    {
     "platform": "Dice",
