@@ -158,5 +158,37 @@
    "Java": 51,
    "Python": 11
   }
+ },
+ "2027-01-01": {
+  "Dice": {
+   "AI/ML": 51,
+   "Data Engineer": 21,
+   "Java": 10,
+   "Python": 4
+  },
+  "Indeed": {
+   "AI/ML": 50,
+   "Data Engineer": 15,
+   "Java": 31,
+   "Python": 1
+  },
+  "LinkedIn": {
+   "AI/ML": 0,
+   "Data Engineer": 0,
+   "Java": 0,
+   "Python": 0
+  },
+  "Monster": {
+   "AI/ML": 0,
+   "Data Engineer": 0,
+   "Java": 0,
+   "Python": 0
+  },
+  "all": {
+   "AI/ML": 95,
+   "Data Engineer": 34,
+   "Java": 40,
+   "Python": 4
+  }
  }
 }

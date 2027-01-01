@@ -1,0 +1,4189 @@
+[
+ {
+  "id": 1225,
+  "title": "AI Engineer – Technology & Operational Transformation",
+  "company": "Ten West Partners",
+  "location": "Remote, USA",
+  "category": "AI/ML",
+  "is_remote": true,
+  "salary_min": 80.0,
+  "salary_max": 150.0,
+  "salary_interval": "hourly",
+  "salary_currency": "USD",
+  "salary_annual": 312000.0,
+  "dedupe_key": "ten west partners|ai engineer technology and operational transformation|remote",
+  "date_posted": "2027-01-01",
+  "first_seen_at": "2027-01-01T18:17:19Z",
+  "last_seen_at": "2027-01-01T18:17:19Z",
+  "sources": [
+   {
+    "platform": "Indeed",
+    "url": "https://www.indeed.com/viewjob?jk=a6bc66260dc427a7",
+    "seen_day": "2027-01-01"
+   }
+  ]
+ },
+ {
+  "id": 1226,
+  "title": "Early Careers: Applied AI Engineer",
+  "company": "Fortinet",
+  "location": "Sunnyvale, CA, USA",
+  "category": "AI/ML",
+  "is_remote": false,
+  "salary_min": 101600.0,
+  "salary_max": 124200.0,
+  "salary_interval": "yearly",
+  "salary_currency": "USD",
+  "salary_annual": 124200.0,
+  "dedupe_key": "fortinet|early careers applied ai engineer|sunnyvale ca",
+  "date_posted": "2027-01-01",
+  "first_seen_at": "2027-01-01T18:17:19Z",
+  "last_seen_at": "2027-01-01T18:17:42Z",
+  "sources": [
+   {
+    "platform": "Indeed",
+    "url": "https://www.indeed.com/viewjob?jk=783c6029fe85372d",
+    "seen_day": "2027-01-01"
+   },
+   {
+    "platform": "Dice",
+    "url": "https://www.dice.com/job-detail/44574daf-6890-44e4-8340-37be4a0950eb",
+    "seen_day": "2027-01-01"
+   }
+  ]
+ },
+ {
+  "id": 1227,
+  "title": "Python AI Engineer - Applied Data Science - Assistant Vice President",
+  "company": "Deutsche Bank",
+  "location": "New York, NY, USA",
+  "category": "AI/ML",
+  "is_remote": false,
+  "salary_min": 110000.0,
+  "salary_max": 163000.0,
+  "salary_interval": "yearly",
+  "salary_currency": "USD",
+  "salary_annual": 163000.0,
+  "dedupe_key": "deutsche bank|python ai engineer applied data science assistant vice president|new york ny",
+  "date_posted": "2027-01-01",
+  "first_seen_at": "2027-01-01T18:17:19Z",
+  "last_seen_at": "2027-01-01T18:17:42Z",
+  "sources": [
+   {
+    "platform": "Indeed",
+    "url": "https://www.indeed.com/viewjob?jk=8de6121654fa7bfc",
+    "seen_day": "2027-01-01"
+   },
+   {
+    "platform": "Dice",
+    "url": "https://www.dice.com/job-detail/eb1a5f5b-824d-485e-a18c-bed24055d3ef",
+    "seen_day": "2027-01-01"
+   }
+  ]
+ },
+ {
+  "id": 1228,
+  "title": "Senior AI/ML Software Engineer",
+  "company": "CVS Health",
+  "location": "GA, USA",
+  "category": "AI/ML",
+  "is_remote": true,
+  "salary_min": 83430.0,
+  "salary_max": 166860.0,
+  "salary_interval": "yearly",
+  "salary_currency": "USD",
+  "salary_annual": 166860.0,
+  "dedupe_key": "cvs health|senior ai ml software engineer|ga",
+  "date_posted": "2027-01-01",
+  "first_seen_at": "2027-01-01T18:17:19Z",
+  "last_seen_at": "2027-01-01T18:17:19Z",
+  "sources": [
+   {
+    "platform": "Indeed",
+    "url": "https://www.indeed.com/viewjob?jk=069295365949e9d0",
+    "seen_day": "2027-01-01"
+   }
+  ]
+ },
+ {
+  "id": 1229,
+  "title": "Senior IDP & AI Engineer",
+  "company": "Department of Finance",
+  "location": "Manhattan, NY, USA",
+  "category": "AI/ML",
+  "is_remote": false,
+  "salary_min": 125000.0,
+  "salary_max": 140000.0,
+  "salary_interval": "yearly",
+  "salary_currency": "USD",
+  "salary_annual": 140000.0,
+  "dedupe_key": "department of finance|senior idp and ai engineer|manhattan ny",
+  "date_posted": "2027-01-01",
+  "first_seen_at": "2027-01-01T18:17:19Z",
+  "last_seen_at": "2027-01-01T18:17:19Z",
+  "sources": [
+   {
+    "platform": "Indeed",
+    "url": "https://www.indeed.com/viewjob?jk=d8b621e4928f9e91",
+    "seen_day": "2027-01-01"
+   }
+  ]
+ },
+ {
+  "id": 1230,
+  "title": "Senior AI Software Engineer",
+  "company": "ChenMed",
+  "location": "Miami, FL, USA",
+  "category": "AI/ML",
+  "is_remote": false,
+  "salary_min": 110479.0,
+  "salary_max": 157828.0,
+  "salary_interval": "yearly",
+  "salary_currency": "USD",
+  "salary_annual": 157828.0,
+  "dedupe_key": "chenmed|senior ai software engineer|miami fl",
+  "date_posted": "2027-01-01",
+  "first_seen_at": "2027-01-01T18:17:19Z",
+  "last_seen_at": "2027-01-01T18:17:42Z",
+  "sources": [
+   {
+    "platform": "Indeed",
+    "url": "https://www.indeed.com/viewjob?jk=2d7e371b987113cc",
+    "seen_day": "2027-01-01"
+   },
+   {
+    "platform": "Dice",
+    "url": "https://www.dice.com/job-detail/b6045e6c-5b4b-44c8-989d-712d9078a27f",
+    "seen_day": "2027-01-01"
+   }
+  ]
+ },
+ {
+  "id": 1231,
+  "title": "CX AI Solution Lead (Solutions Engineer Executive Advisor)",
+  "company": "Elevance Health",
+  "location": "Atlanta, GA, USA",
+  "category": "AI/ML",
+  "is_remote": false,
+  "salary_min": null,
+  "salary_max": null,
+  "salary_interval": null,
+  "salary_currency": null,
+  "salary_annual": null,
+  "dedupe_key": "elevance health|cx ai solution lead solutions engineer executive advisor|atlanta ga",
+  "date_posted": "2027-01-01",
+  "first_seen_at": "2027-01-01T18:17:19Z",
+  "last_seen_at": "2027-01-01T18:17:19Z",
+  "sources": [
+   {
+    "platform": "Indeed",
+    "url": "https://www.indeed.com/viewjob?jk=7249d67286dd9853",
+    "seen_day": "2027-01-01"
+   }
+  ]
+ },
+ {
+  "id": 1232,
+  "title": "Senior Python AI Engineer / Tech Lead - Vice President",
+  "company": "Deutsche Bank",
+  "location": "New York, NY, USA",
+  "category": "AI/ML",
+  "is_remote": false,
+  "salary_min": 153000.0,
+  "salary_max": 228000.0,
+  "salary_interval": "yearly",
+  "salary_currency": "USD",
+  "salary_annual": 228000.0,
+  "dedupe_key": "deutsche bank|senior python ai engineer tech lead vice president|new york ny",
+  "date_posted": "2027-01-01",
+  "first_seen_at": "2027-01-01T18:17:19Z",
+  "last_seen_at": "2027-01-01T18:17:42Z",
+  "sources": [
+   {
+    "platform": "Indeed",
+    "url": "https://www.indeed.com/viewjob?jk=c84a537d316f4b13",
+    "seen_day": "2027-01-01"
+   },
+   {
+    "platform": "Dice",
+    "url": "https://www.dice.com/job-detail/94c6dfe4-d4f2-492a-a2ae-ec393c53d29c",
+    "seen_day": "2027-01-01"
+   }
+  ]
+ },
+ {
+  "id": 1233,
+  "title": ".NET Lead – (Gen AI,Azure,Angular)",
+  "company": "Cognizant",
+  "location": "Atlanta, GA, USA",
+  "category": "AI/ML",
+  "is_remote": false,
+  "salary_min": 70000.0,
+  "salary_max": 117000.0,
+  "salary_interval": "yearly",
+  "salary_currency": "USD",
+  "salary_annual": 117000.0,
+  "dedupe_key": "cognizant|net lead gen ai azure angular|atlanta ga",
+  "date_posted": "2027-01-01",
+  "first_seen_at": "2027-01-01T18:17:19Z",
+  "last_seen_at": "2027-01-01T18:17:19Z",
+  "sources": [
+   {
+    "platform": "Indeed",
+    "url": "https://www.indeed.com/viewjob?jk=d5271050e5bdf2a7",
+    "seen_day": "2027-01-01"
+   }
+  ]
+ },
+ {
+  "id": 1234,
+  "title": "Lead Full Stack .NET – AI, Azure,Angular",
+  "company": "Cognizant",
+  "location": "Alpharetta, GA, USA",
+  "category": "AI/ML",
+  "is_remote": false,
+  "salary_min": 70000.0,
+  "salary_max": 117000.0,
+  "salary_interval": "yearly",
+  "salary_currency": "USD",
+  "salary_annual": 117000.0,
+  "dedupe_key": "cognizant|lead full stack net ai azure angular|alpharetta ga",
+  "date_posted": "2027-01-01",
+  "first_seen_at": "2027-01-01T18:17:19Z",
+  "last_seen_at": "2027-01-01T18:17:19Z",
+  "sources": [
+   {
+    "platform": "Indeed",
+    "url": "https://www.indeed.com/viewjob?jk=0afbc5065345b3c4",
+    "seen_day": "2027-01-01"
+   }
+  ]
+ },
+ {
+  "id": 1235,
+  "title": "AI Engineer",
+  "company": "Cetera Financial Group",
+  "location": "Dallas, TX, USA",
+  "category": "AI/ML",
+  "is_remote": false,
+  "salary_min": null,
+  "salary_max": null,
+  "salary_interval": null,
+  "salary_currency": null,
+  "salary_annual": null,
+  "dedupe_key": "cetera financial group|ai engineer|dallas tx",
+  "date_posted": "2026-12-31",
+  "first_seen_at": "2027-01-01T18:17:19Z",
+  "last_seen_at": "2027-01-01T18:17:19Z",
+  "sources": [
+   {
+    "platform": "Indeed",
+    "url": "https://www.indeed.com/viewjob?jk=abdecbc5d508eaee",
+    "seen_day": "2027-01-01"
+   }
+  ]
+ },
+ {
+  "id": 1236,
+  "title": "HPC Applications AI Analyst",
+  "company": "Axiom Consultants",
+  "location": "College Park, MD, USA",
+  "category": "AI/ML",
+  "is_remote": false,
+  "salary_min": 120000.0,
+  "salary_max": 140000.0,
+  "salary_interval": "yearly",
+  "salary_currency": "USD",
+  "salary_annual": 140000.0,
+  "dedupe_key": "axiom consultants|hpc applications ai analyst|college park md",
+  "date_posted": "2026-12-31",
+  "first_seen_at": "2027-01-01T18:17:19Z",
+  "last_seen_at": "2027-01-01T18:17:19Z",
+  "sources": [
+   {
+    "platform": "Indeed",
+    "url": "https://www.indeed.com/viewjob?jk=8c2dd9392c48aa3e",
+    "seen_day": "2027-01-01"
+   }
+  ]
+ },
+ {
+  "id": 1237,
+  "title": "Senior Customer AI Engineer - Token Factory",
+  "company": "Nebius",
+  "location": "Austin, TX, USA",
+  "category": "AI/ML",
+  "is_remote": true,
+  "salary_min": 209800.0,
+  "salary_max": 262200.0,
+  "salary_interval": "yearly",
+  "salary_currency": "USD",
+  "salary_annual": 262200.0,
+  "dedupe_key": "nebius|senior customer ai engineer token factory|austin tx",
+  "date_posted": "2026-12-31",
+  "first_seen_at": "2027-01-01T18:17:19Z",
+  "last_seen_at": "2027-01-01T18:17:19Z",
+  "sources": [
+   {
+    "platform": "Indeed",
+    "url": "https://www.indeed.com/viewjob?jk=d2e4f793524d6479",
+    "seen_day": "2027-01-01"
+   }
+  ]
+ },
+ {
+  "id": 1238,
+  "title": "Associate AI Engineer",
+  "company": "Hawaii Medical Service Association",
+  "location": "Honolulu, HI, USA",
+  "category": "AI/ML",
+  "is_remote": false,
+  "salary_min": null,
+  "salary_max": null,
+  "salary_interval": null,
+  "salary_currency": null,
+  "salary_annual": null,
+  "dedupe_key": "hawaii medical service association|associate ai engineer|honolulu hi",
+  "date_posted": "2026-12-31",
+  "first_seen_at": "2027-01-01T18:17:19Z",
+  "last_seen_at": "2027-01-01T18:17:19Z",
+  "sources": [
+   {
+    "platform": "Indeed",
+    "url": "https://www.indeed.com/viewjob?jk=b101ffd571109126",
+    "seen_day": "2027-01-01"
+   }
+  ]
+ },
+ {
+  "id": 1239,
+  "title": "AI Engineer III",
+  "company": "Propio LS LLC",
+  "location": "Remote, USA",
+  "category": "AI/ML",
+  "is_remote": true,
+  "salary_min": null,
+  "salary_max": null,
+  "salary_interval": null,
+  "salary_currency": null,
+  "salary_annual": null,
+  "dedupe_key": "propio ls|ai engineer iii|remote",
+  "date_posted": "2026-12-31",
+  "first_seen_at": "2027-01-01T18:17:19Z",
+  "last_seen_at": "2027-01-01T18:17:19Z",
+  "sources": [
+   {
+    "platform": "Indeed",
+    "url": "https://www.indeed.com/viewjob?jk=806b0e63f2528f80",
+    "seen_day": "2027-01-01"
+   }
+  ]
+ },
+ {
+  "id": 1240,
+  "title": "AI Software Engineer 100% Remote",
+  "company": "Temp Experts",
+  "location": "FL, USA",
+  "category": "AI/ML",
+  "is_remote": true,
+  "salary_min": null,
+  "salary_max": null,
+  "salary_interval": null,
+  "salary_currency": null,
+  "salary_annual": null,
+  "dedupe_key": "temp experts|ai software engineer 100 remote|fl",
+  "date_posted": "2026-12-31",
+  "first_seen_at": "2027-01-01T18:17:19Z",
+  "last_seen_at": "2027-01-01T18:17:19Z",
+  "sources": [
+   {
+    "platform": "Indeed",
+    "url": "https://www.indeed.com/viewjob?jk=f03ea310b0c40206",
+    "seen_day": "2027-01-01"
+   }
+  ]
+ },
+ {
+  "id": 1241,
+  "title": "Senior AI Data Solutions Engineer",
+  "company": "Air Methods",
+  "location": "Central, TX, USA",
+  "category": "Data Engineer",
+  "is_remote": false,
+  "salary_min": null,
+  "salary_max": null,
+  "salary_interval": null,
+  "salary_currency": null,
+  "salary_annual": null,
+  "dedupe_key": "air methods|senior ai data solutions engineer|central tx",
+  "date_posted": "2026-12-31",
+  "first_seen_at": "2027-01-01T18:17:19Z",
+  "last_seen_at": "2027-01-01T18:17:19Z",
+  "sources": [
+   {
+    "platform": "Indeed",
+    "url": "https://www.indeed.com/viewjob?jk=d5b850e9bea99bb6",
+    "seen_day": "2027-01-01"
+   }
+  ]
+ },
+ {
+  "id": 1242,
+  "title": "Power Platform & AI Automation Developer- St Charles",
+  "company": "Sydenstricker Nobbe Partners",
+  "location": "Saint Charles, MO, USA",
+  "category": "AI/ML",
+  "is_remote": false,
+  "salary_min": null,
+  "salary_max": null,
+  "salary_interval": null,
+  "salary_currency": null,
+  "salary_annual": null,
+  "dedupe_key": "sydenstricker nobbe partners|power platform and ai automation developer st charles|saint charles mo",
+  "date_posted": "2026-12-31",
+  "first_seen_at": "2027-01-01T18:17:19Z",
+  "last_seen_at": "2027-01-01T18:17:19Z",
+  "sources": [
+   {
+    "platform": "Indeed",
+    "url": "https://www.indeed.com/viewjob?jk=2b18b3b3e6a0ebc9",
+    "seen_day": "2027-01-01"
+   }
+  ]
+ },
+ {
+  "id": 1243,
+  "title": "AI Engineer 100% Remote (U.S., Eastern core hours)",
+  "company": "Temp Experts",
+  "location": "FL, USA",
+  "category": "AI/ML",
+  "is_remote": true,
+  "salary_min": null,
+  "salary_max": null,
+  "salary_interval": null,
+  "salary_currency": null,
+  "salary_annual": null,
+  "dedupe_key": "temp experts|ai engineer 100 remote u s eastern core hours|fl",
+  "date_posted": "2026-12-31",
+  "first_seen_at": "2027-01-01T18:17:19Z",
+  "last_seen_at": "2027-01-01T18:17:19Z",
+  "sources": [
+   {
+    "platform": "Indeed",
+    "url": "https://www.indeed.com/viewjob?jk=072a0174d35238b8",
+    "seen_day": "2027-01-01"
+   }
+  ]
+ },
+ {
+  "id": 1244,
+  "title": "Senior AI Engineer",
+  "company": "Hawaii Medical Service Association",
+  "location": "Honolulu, HI, USA",
+  "category": "AI/ML",
+  "is_remote": false,
+  "salary_min": null,
+  "salary_max": null,
+  "salary_interval": null,
+  "salary_currency": null,
+  "salary_annual": null,
+  "dedupe_key": "hawaii medical service association|senior ai engineer|honolulu hi",
+  "date_posted": "2026-12-31",
+  "first_seen_at": "2027-01-01T18:17:19Z",
+  "last_seen_at": "2027-01-01T18:17:19Z",
+  "sources": [
+   {
+    "platform": "Indeed",
+    "url": "https://www.indeed.com/viewjob?jk=71630c9014b942e8",
+    "seen_day": "2027-01-01"
+   }
+  ]
+ },
+ {
+  "id": 1245,
+  "title": "Senior Data Scientist AI Engineer",
+  "company": "Trillion Technology Solutions",
+  "location": "Fort Meade, MD, USA",
+  "category": "AI/ML",
+  "is_remote": false,
+  "salary_min": 160000.0,
+  "salary_max": 190000.0,
+  "salary_interval": "yearly",
+  "salary_currency": "USD",
+  "salary_annual": 190000.0,
+  "dedupe_key": "trillion technology solutions|senior data scientist ai engineer|fort meade md",
+  "date_posted": "2026-12-31",
+  "first_seen_at": "2027-01-01T18:17:19Z",
+  "last_seen_at": "2027-01-01T18:17:19Z",
+  "sources": [
+   {
+    "platform": "Indeed",
+    "url": "https://www.indeed.com/viewjob?jk=bb70e05857981f65",
+    "seen_day": "2027-01-01"
+   }
+  ]
+ },
+ {
+  "id": 1246,
+  "title": "Senior Data Scientist AI Engineer SME",
+  "company": "Trillion Technology Solutions",
+  "location": "Fort Meade, MD, USA",
+  "category": "AI/ML",
+  "is_remote": false,
+  "salary_min": 175000.0,
+  "salary_max": 201000.0,
+  "salary_interval": "yearly",
+  "salary_currency": "USD",
+  "salary_annual": 201000.0,
+  "dedupe_key": "trillion technology solutions|senior data scientist ai engineer sme|fort meade md",
+  "date_posted": "2026-12-31",
+  "first_seen_at": "2027-01-01T18:17:19Z",
+  "last_seen_at": "2027-01-01T18:17:19Z",
+  "sources": [
+   {
+    "platform": "Indeed",
+    "url": "https://www.indeed.com/viewjob?jk=0a781f8b93495edc",
+    "seen_day": "2027-01-01"
+   }
+  ]
+ },
+ {
+  "id": 1247,
+  "title": "Systems Engineer 4 (AI-focused)",
+  "company": "Base-2 Solutions, LLC",
+  "location": "Annapolis Junction, MD, USA",
+  "category": "AI/ML",
+  "is_remote": false,
+  "salary_min": null,
+  "salary_max": null,
+  "salary_interval": null,
+  "salary_currency": null,
+  "salary_annual": null,
+  "dedupe_key": "base 2 solutions|systems engineer 4 ai focused|annapolis junction md",
+  "date_posted": "2026-12-31",
+  "first_seen_at": "2027-01-01T18:17:19Z",
+  "last_seen_at": "2027-01-01T18:17:19Z",
+  "sources": [
+   {
+    "platform": "Indeed",
+    "url": "https://www.indeed.com/viewjob?jk=f1a1df4d46af0e42",
+    "seen_day": "2027-01-01"
+   }
+  ]
+ },
+ {
+  "id": 1248,
+  "title": "Senior Machine Learning Engineer (Chicago)",
+  "company": "Fitch Group",
+  "location": "Chicago, IL, USA",
+  "category": "AI/ML",
+  "is_remote": false,
+  "salary_min": 130000.0,
+  "salary_max": 150000.0,
+  "salary_interval": "yearly",
+  "salary_currency": "USD",
+  "salary_annual": 150000.0,
+  "dedupe_key": "fitch group|senior machine learning engineer chicago|chicago il",
+  "date_posted": "2026-12-31",
+  "first_seen_at": "2027-01-01T18:17:19Z",
+  "last_seen_at": "2027-01-01T18:17:19Z",
+  "sources": [
+   {
+    "platform": "Indeed",
+    "url": "https://www.indeed.com/viewjob?jk=e4ab7b8f001961cf",
+    "seen_day": "2027-01-01"
+   }
+  ]
+ },
+ {
+  "id": 1249,
+  "title": "Senior Machine Learning Engineer (Chicago)",
+  "company": "FitchGroup",
+  "location": "Chicago, IL, USA",
+  "category": "AI/ML",
+  "is_remote": false,
+  "salary_min": 130000.0,
+  "salary_max": 150000.0,
+  "salary_interval": "yearly",
+  "salary_currency": "USD",
+  "salary_annual": 150000.0,
+  "dedupe_key": "fitchgroup|senior machine learning engineer chicago|chicago il",
+  "date_posted": "2026-12-31",
+  "first_seen_at": "2027-01-01T18:17:19Z",
+  "last_seen_at": "2027-01-01T18:17:19Z",
+  "sources": [
+   {
+    "platform": "Indeed",
+    "url": "https://www.indeed.com/viewjob?jk=5b71e2c847131aea",
+    "seen_day": "2027-01-01"
+   }
+  ]
+ },
+ {
+  "id": 1250,
+  "title": "Full Stack Software Engineer, AWS Data Center Engineering",
+  "company": "Amazon.com",
+  "location": "Seattle, WA, USA",
+  "category": "Data Engineer",
+  "is_remote": false,
+  "salary_min": 143700.0,
+  "salary_max": 194400.0,
+  "salary_interval": "yearly",
+  "salary_currency": "USD",
+  "salary_annual": 194400.0,
+  "dedupe_key": "amazon com|full stack software engineer aws data center engineering|seattle wa",
+  "date_posted": "2027-01-01",
+  "first_seen_at": "2027-01-01T18:17:19Z",
+  "last_seen_at": "2027-01-01T18:17:19Z",
+  "sources": [
+   {
+    "platform": "Indeed",
+    "url": "https://www.indeed.com/viewjob?jk=233eab88a590e17f",
+    "seen_day": "2027-01-01"
+   }
+  ]
+ },
+ {
+  "id": 1251,
+  "title": "Data Engineer, Ground Network Engineering (Gateway)",
+  "company": "SpaceX",
+  "location": "Redmond, WA, USA",
+  "category": "Data Engineer",
+  "is_remote": false,
+  "salary_min": 140000.0,
+  "salary_max": 200000.0,
+  "salary_interval": "yearly",
+  "salary_currency": "USD",
+  "salary_annual": 200000.0,
+  "dedupe_key": "spacex|data engineer ground network engineering gateway|redmond wa",
+  "date_posted": "2027-01-01",
+  "first_seen_at": "2027-01-01T18:17:19Z",
+  "last_seen_at": "2027-01-01T18:17:42Z",
+  "sources": [
+   {
+    "platform": "Indeed",
+    "url": "https://www.indeed.com/viewjob?jk=ff6370feafae080d",
+    "seen_day": "2027-01-01"
+   },
+   {
+    "platform": "Dice",
+    "url": "https://www.dice.com/job-detail/81ff0aed-33f2-44d1-b5f7-25e97e519f82",
+    "seen_day": "2027-01-01"
+   }
+  ]
+ },
+ {
+  "id": 1252,
+  "title": "Data Ingestion Software Engineer",
+  "company": "Nyla Technology Solutions",
+  "location": "Annapolis Junction, MD, USA",
+  "category": "Java",
+  "is_remote": false,
+  "salary_min": 150000.0,
+  "salary_max": 250000.0,
+  "salary_interval": "yearly",
+  "salary_currency": "USD",
+  "salary_annual": 250000.0,
+  "dedupe_key": "nyla technology solutions|data ingestion software engineer|annapolis junction md",
+  "date_posted": "2027-01-01",
+  "first_seen_at": "2027-01-01T18:17:19Z",
+  "last_seen_at": "2027-01-01T18:17:19Z",
+  "sources": [
+   {
+    "platform": "Indeed",
+    "url": "https://www.indeed.com/viewjob?jk=9dedf429510ac050",
+    "seen_day": "2027-01-01"
+   }
+  ]
+ },
+ {
+  "id": 1253,
+  "title": "Mid Level Software and Data Engineer",
+  "company": "Trinzic",
+  "location": "San Antonio, TX, USA",
+  "category": "Data Engineer",
+  "is_remote": false,
+  "salary_min": null,
+  "salary_max": null,
+  "salary_interval": null,
+  "salary_currency": null,
+  "salary_annual": null,
+  "dedupe_key": "trinzic|mid level software and data engineer|san antonio tx",
+  "date_posted": "2027-01-01",
+  "first_seen_at": "2027-01-01T18:17:19Z",
+  "last_seen_at": "2027-01-01T18:17:19Z",
+  "sources": [
+   {
+    "platform": "Indeed",
+    "url": "https://www.indeed.com/viewjob?jk=8a2295886ac3ecb5",
+    "seen_day": "2027-01-01"
+   }
+  ]
+ },
+ {
+  "id": 1254,
+  "title": "Data & Analytics Senior Engineer",
+  "company": "Anaplan",
+  "location": "Minneapolis, MN, USA",
+  "category": "Data Engineer",
+  "is_remote": false,
+  "salary_min": 112000.0,
+  "salary_max": 145000.0,
+  "salary_interval": "yearly",
+  "salary_currency": "USD",
+  "salary_annual": 145000.0,
+  "dedupe_key": "anaplan|data and analytics senior engineer|minneapolis mn",
+  "date_posted": "2026-12-31",
+  "first_seen_at": "2027-01-01T18:17:19Z",
+  "last_seen_at": "2027-01-01T18:17:19Z",
+  "sources": [
+   {
+    "platform": "Indeed",
+    "url": "https://www.indeed.com/viewjob?jk=0ee8de795aa912bd",
+    "seen_day": "2027-01-01"
+   }
+  ]
+ },
+ {
+  "id": 1255,
+  "title": "Senior PySpark Developer / AWS Data Engineer",
+  "company": "UST",
+  "location": "Chicago, IL, USA",
+  "category": "Data Engineer",
+  "is_remote": true,
+  "salary_min": 88000.0,
+  "salary_max": 132000.0,
+  "salary_interval": "yearly",
+  "salary_currency": "USD",
+  "salary_annual": 132000.0,
+  "dedupe_key": "ust|senior pyspark developer aws data engineer|chicago il",
+  "date_posted": "2026-12-31",
+  "first_seen_at": "2027-01-01T18:17:19Z",
+  "last_seen_at": "2027-01-01T18:17:19Z",
+  "sources": [
+   {
+    "platform": "Indeed",
+    "url": "https://www.indeed.com/viewjob?jk=106e05ac55eb42fe",
+    "seen_day": "2027-01-01"
+   }
+  ]
+ },
+ {
+  "id": 1256,
+  "title": "Sr. Snowflake Data Engineer",
+  "company": "Wipro",
+  "location": "Dallas, TX, USA",
+  "category": "Data Engineer",
+  "is_remote": false,
+  "salary_min": 80000.0,
+  "salary_max": 158000.0,
+  "salary_interval": "yearly",
+  "salary_currency": "USD",
+  "salary_annual": 158000.0,
+  "dedupe_key": "wipro|senior snowflake data engineer|dallas tx",
+  "date_posted": "2026-12-31",
+  "first_seen_at": "2027-01-01T18:17:19Z",
+  "last_seen_at": "2027-01-01T18:17:19Z",
+  "sources": [
+   {
+    "platform": "Indeed",
+    "url": "https://www.indeed.com/viewjob?jk=21f7afbcf4a5a7f2",
+    "seen_day": "2027-01-01"
+   }
+  ]
+ },
+ {
+  "id": 1257,
+  "title": "Splunk SIEM Data Onboarding Engineer",
+  "company": "Booz Allen Hamilton",
+  "location": "Washington, DC, USA",
+  "category": "Data Engineer",
+  "is_remote": false,
+  "salary_min": 99000.0,
+  "salary_max": 225000.0,
+  "salary_interval": "yearly",
+  "salary_currency": "USD",
+  "salary_annual": 225000.0,
+  "dedupe_key": "booz allen hamilton|splunk siem data onboarding engineer|washington dc",
+  "date_posted": "2026-12-31",
+  "first_seen_at": "2027-01-01T18:17:19Z",
+  "last_seen_at": "2027-01-01T18:17:19Z",
+  "sources": [
+   {
+    "platform": "Indeed",
+    "url": "https://www.indeed.com/viewjob?jk=d264a7b66f9ab828",
+    "seen_day": "2027-01-01"
+   }
+  ]
+ },
+ {
+  "id": 1258,
+  "title": "Data Infrastructure Engineer, Query Engine",
+  "company": "CLERA",
+  "location": "San Mateo, CA, USA",
+  "category": "Data Engineer",
+  "is_remote": false,
+  "salary_min": null,
+  "salary_max": null,
+  "salary_interval": null,
+  "salary_currency": null,
+  "salary_annual": null,
+  "dedupe_key": "clera|data infrastructure engineer query engine|san mateo ca",
+  "date_posted": "2026-12-31",
+  "first_seen_at": "2027-01-01T18:17:19Z",
+  "last_seen_at": "2027-01-01T18:17:19Z",
+  "sources": [
+   {
+    "platform": "Indeed",
+    "url": "https://www.indeed.com/viewjob?jk=3bb90b771dec546f",
+    "seen_day": "2027-01-01"
+   }
+  ]
+ },
+ {
+  "id": 1259,
+  "title": "Data & Automation Engineer",
+  "company": "Alpha Omega Integration",
+  "location": "Vienna, VA, USA",
+  "category": "Java",
+  "is_remote": false,
+  "salary_min": 118000.0,
+  "salary_max": 160000.0,
+  "salary_interval": "yearly",
+  "salary_currency": "USD",
+  "salary_annual": 160000.0,
+  "dedupe_key": "alpha omega integration|data and automation engineer|vienna va",
+  "date_posted": "2026-12-31",
+  "first_seen_at": "2027-01-01T18:17:19Z",
+  "last_seen_at": "2027-01-01T18:17:19Z",
+  "sources": [
+   {
+    "platform": "Indeed",
+    "url": "https://www.indeed.com/viewjob?jk=7262d56862f3ccdf",
+    "seen_day": "2027-01-01"
+   }
+  ]
+ },
+ {
+  "id": 1260,
+  "title": "Data Platform Engineer, Senior",
+  "company": "Pacific Gas and Electric",
+  "location": "Oakland, CA, USA",
+  "category": "Data Engineer",
+  "is_remote": false,
+  "salary_min": 132.0,
+  "salary_max": 132.0,
+  "salary_interval": "hourly",
+  "salary_currency": "USD",
+  "salary_annual": 274560.0,
+  "dedupe_key": "pacific gas and electric|data platform engineer senior|oakland ca",
+  "date_posted": "2026-12-31",
+  "first_seen_at": "2027-01-01T18:17:19Z",
+  "last_seen_at": "2027-01-01T18:17:19Z",
+  "sources": [
+   {
+    "platform": "Indeed",
+    "url": "https://www.indeed.com/viewjob?jk=debf50d153d760b4",
+    "seen_day": "2027-01-01"
+   }
+  ]
+ },
+ {
+  "id": 1261,
+  "title": "Junior Software Developer",
+  "company": "Digiziva LLC",
+  "location": "Jackson, MS, USA",
+  "category": "Java",
+  "is_remote": false,
+  "salary_min": 74500.0,
+  "salary_max": 89800.0,
+  "salary_interval": "yearly",
+  "salary_currency": "USD",
+  "salary_annual": 89800.0,
+  "dedupe_key": "digiziva|junior software developer|jackson ms",
+  "date_posted": "2027-01-01",
+  "first_seen_at": "2027-01-01T18:17:19Z",
+  "last_seen_at": "2027-01-01T18:17:19Z",
+  "sources": [
+   {
+    "platform": "Indeed",
+    "url": "https://www.indeed.com/viewjob?jk=1010461986977518",
+    "seen_day": "2027-01-01"
+   }
+  ]
+ },
+ {
+  "id": 1262,
+  "title": "Full-Stack Java React Software Engineer III",
+  "company": "JPMorganChase",
+  "location": "Wilmington, DE, USA",
+  "category": "Java",
+  "is_remote": false,
+  "salary_min": null,
+  "salary_max": null,
+  "salary_interval": null,
+  "salary_currency": null,
+  "salary_annual": null,
+  "dedupe_key": "jpmorganchase|full stack java react software engineer iii|wilmington de",
+  "date_posted": "2027-01-01",
+  "first_seen_at": "2027-01-01T18:17:19Z",
+  "last_seen_at": "2027-01-01T18:17:19Z",
+  "sources": [
+   {
+    "platform": "Indeed",
+    "url": "https://www.indeed.com/viewjob?jk=0e579581c57d3013",
+    "seen_day": "2027-01-01"
+   }
+  ]
+ },
+ {
+  "id": 1263,
+  "title": "Full Stack Java Engineer - Associate",
+  "company": "Deutsche Bank",
+  "location": "Cary, NC, USA",
+  "category": "Java",
+  "is_remote": false,
+  "salary_min": 85000.0,
+  "salary_max": 118000.0,
+  "salary_interval": "yearly",
+  "salary_currency": "USD",
+  "salary_annual": 118000.0,
+  "dedupe_key": "deutsche bank|full stack java engineer associate|cary nc",
+  "date_posted": "2027-01-01",
+  "first_seen_at": "2027-01-01T18:17:19Z",
+  "last_seen_at": "2027-01-01T18:17:42Z",
+  "sources": [
+   {
+    "platform": "Indeed",
+    "url": "https://www.indeed.com/viewjob?jk=d157ea71c30dc092",
+    "seen_day": "2027-01-01"
+   },
+   {
+    "platform": "Dice",
+    "url": "https://www.dice.com/job-detail/077da109-272c-458e-91ab-e5b11fccf946",
+    "seen_day": "2027-01-01"
+   }
+  ]
+ },
+ {
+  "id": 1264,
+  "title": "Junior ServiceNow Developer",
+  "company": "Elite Permanent makeup",
+  "location": "Los Angeles, CA, USA",
+  "category": "Java",
+  "is_remote": false,
+  "salary_min": 35.25,
+  "salary_max": 42.45,
+  "salary_interval": "hourly",
+  "salary_currency": "USD",
+  "salary_annual": 88296.0,
+  "dedupe_key": "elite permanent makeup|junior servicenow developer|los angeles ca",
+  "date_posted": "2027-01-01",
+  "first_seen_at": "2027-01-01T18:17:19Z",
+  "last_seen_at": "2027-01-01T18:17:19Z",
+  "sources": [
+   {
+    "platform": "Indeed",
+    "url": "https://www.indeed.com/viewjob?jk=af42b8265d784d06",
+    "seen_day": "2027-01-01"
+   }
+  ]
+ },
+ {
+  "id": 1265,
+  "title": "Software Engineer",
+  "company": "Control Service Company",
+  "location": "Lee's Summit, MO, USA",
+  "category": "Java",
+  "is_remote": false,
+  "salary_min": 80500.0,
+  "salary_max": 97000.0,
+  "salary_interval": "yearly",
+  "salary_currency": "USD",
+  "salary_annual": 97000.0,
+  "dedupe_key": "control service|software engineer|lee s summit mo",
+  "date_posted": "2027-01-01",
+  "first_seen_at": "2027-01-01T18:17:19Z",
+  "last_seen_at": "2027-01-01T18:17:19Z",
+  "sources": [
+   {
+    "platform": "Indeed",
+    "url": "https://www.indeed.com/viewjob?jk=1cce61c543c9234e",
+    "seen_day": "2027-01-01"
+   }
+  ]
+ },
+ {
+  "id": 1266,
+  "title": "Software Developer",
+  "company": "Clio",
+  "location": "New York, NY, USA",
+  "category": "Java",
+  "is_remote": false,
+  "salary_min": 134000.0,
+  "salary_max": 200000.0,
+  "salary_interval": "yearly",
+  "salary_currency": "USD",
+  "salary_annual": 200000.0,
+  "dedupe_key": "clio|software developer|new york ny",
+  "date_posted": "2027-01-01",
+  "first_seen_at": "2027-01-01T18:17:19Z",
+  "last_seen_at": "2027-01-01T18:17:19Z",
+  "sources": [
+   {
+    "platform": "Indeed",
+    "url": "https://www.indeed.com/viewjob?jk=daba6b6436f36e41",
+    "seen_day": "2027-01-01"
+   }
+  ]
+ },
+ {
+  "id": 1267,
+  "title": "Senior Lead Developer",
+  "company": "Barclays",
+  "location": "Whippany, NJ, USA",
+  "category": "AI/ML",
+  "is_remote": false,
+  "salary_min": 170000.0,
+  "salary_max": 230000.0,
+  "salary_interval": "yearly",
+  "salary_currency": "USD",
+  "salary_annual": 230000.0,
+  "dedupe_key": "barclays|senior lead developer|whippany nj",
+  "date_posted": "2027-01-01",
+  "first_seen_at": "2027-01-01T18:17:19Z",
+  "last_seen_at": "2027-01-01T18:17:19Z",
+  "sources": [
+   {
+    "platform": "Indeed",
+    "url": "https://www.indeed.com/viewjob?jk=868ae7b6d6243c19",
+    "seen_day": "2027-01-01"
+   }
+  ]
+ },
+ {
+  "id": 1268,
+  "title": "Software Developer Principal – Cloud Contact Center & AI Solutions",
+  "company": "General Dynamics Information Technology",
+  "location": "Remote, USA",
+  "category": "AI/ML",
+  "is_remote": true,
+  "salary_min": 115086.0,
+  "salary_max": 143750.0,
+  "salary_interval": "yearly",
+  "salary_currency": "USD",
+  "salary_annual": 143750.0,
+  "dedupe_key": "general dynamics information technology|software developer principal cloud contact center and ai solutions|remote",
+  "date_posted": "2027-01-01",
+  "first_seen_at": "2027-01-01T18:17:19Z",
+  "last_seen_at": "2027-01-01T18:17:19Z",
+  "sources": [
+   {
+    "platform": "Indeed",
+    "url": "https://www.indeed.com/viewjob?jk=f2c76c0070d06d1c",
+    "seen_day": "2027-01-01"
+   }
+  ]
+ },
+ {
+  "id": 1269,
+  "title": "Applications Developer",
+  "company": "Arlington County",
+  "location": "Arlington, VA, USA",
+  "category": "Java",
+  "is_remote": false,
+  "salary_min": null,
+  "salary_max": null,
+  "salary_interval": null,
+  "salary_currency": null,
+  "salary_annual": null,
+  "dedupe_key": "arlington county|applications developer|arlington va",
+  "date_posted": "2027-01-01",
+  "first_seen_at": "2027-01-01T18:17:19Z",
+  "last_seen_at": "2027-01-01T18:17:19Z",
+  "sources": [
+   {
+    "platform": "Indeed",
+    "url": "https://www.indeed.com/viewjob?jk=5938ebc9adf8b9aa",
+    "seen_day": "2027-01-01"
+   }
+  ]
+ },
+ {
+  "id": 1270,
+  "title": "Java Software Engineer (Contract)",
+  "company": "Magellan Jets",
+  "location": "Quincy, MA, USA",
+  "category": "Java",
+  "is_remote": false,
+  "salary_min": null,
+  "salary_max": null,
+  "salary_interval": null,
+  "salary_currency": null,
+  "salary_annual": null,
+  "dedupe_key": "magellan jets|java software engineer contract|quincy ma",
+  "date_posted": "2027-01-01",
+  "first_seen_at": "2027-01-01T18:17:19Z",
+  "last_seen_at": "2027-01-01T18:17:19Z",
+  "sources": [
+   {
+    "platform": "Indeed",
+    "url": "https://www.indeed.com/viewjob?jk=8521d49e02b3dcd0",
+    "seen_day": "2027-01-01"
+   }
+  ]
+ },
+ {
+  "id": 1271,
+  "title": "Senior Software Engineer, Alerts - ThousandEyes (Hybrid)",
+  "company": "Cisco",
+  "location": "Austin, TX, USA",
+  "category": "Data Engineer",
+  "is_remote": false,
+  "salary_min": 139300.0,
+  "salary_max": 250900.0,
+  "salary_interval": "yearly",
+  "salary_currency": "USD",
+  "salary_annual": 250900.0,
+  "dedupe_key": "cisco|senior software engineer alerts thousandeyes hybrid|austin tx",
+  "date_posted": "2027-01-01",
+  "first_seen_at": "2027-01-01T18:17:19Z",
+  "last_seen_at": "2027-01-01T18:17:19Z",
+  "sources": [
+   {
+    "platform": "Indeed",
+    "url": "https://www.indeed.com/viewjob?jk=10c6b1964a0538dd",
+    "seen_day": "2027-01-01"
+   }
+  ]
+ },
+ {
+  "id": 1272,
+  "title": "Senior Web Developer",
+  "company": "Frey Design Group, Inc.",
+  "location": "Roselle, IL, USA",
+  "category": "Java",
+  "is_remote": false,
+  "salary_min": 72000.0,
+  "salary_max": 86800.0,
+  "salary_interval": "yearly",
+  "salary_currency": "USD",
+  "salary_annual": 86800.0,
+  "dedupe_key": "frey design group|senior web developer|roselle il",
+  "date_posted": "2027-01-01",
+  "first_seen_at": "2027-01-01T18:17:19Z",
+  "last_seen_at": "2027-01-01T18:17:19Z",
+  "sources": [
+   {
+    "platform": "Indeed",
+    "url": "https://www.indeed.com/viewjob?jk=5a0a98bd13bf215f",
+    "seen_day": "2027-01-01"
+   }
+  ]
+ },
+ {
+  "id": 1273,
+  "title": "Senior Software Development Engineer in Test - Datacenter Server OS",
+  "company": "NVIDIA",
+  "location": "Santa Clara, CA, USA",
+  "category": "AI/ML",
+  "is_remote": false,
+  "salary_min": 138750.0,
+  "salary_max": 338000.0,
+  "salary_interval": "yearly",
+  "salary_currency": "USD",
+  "salary_annual": 338000.0,
+  "dedupe_key": "nvidia|senior software development engineer in test datacenter server os|santa clara ca",
+  "date_posted": "2027-01-01",
+  "first_seen_at": "2027-01-01T18:17:19Z",
+  "last_seen_at": "2027-01-01T18:17:19Z",
+  "sources": [
+   {
+    "platform": "Indeed",
+    "url": "https://www.indeed.com/viewjob?jk=638fc8001e034f86",
+    "seen_day": "2027-01-01"
+   }
+  ]
+ },
+ {
+  "id": 1274,
+  "title": "Senior Frontend Developer",
+  "company": "The Publishing Desk",
+  "location": "Los Angeles, CA, USA",
+  "category": "Java",
+  "is_remote": false,
+  "salary_min": 101000.0,
+  "salary_max": 123000.0,
+  "salary_interval": "yearly",
+  "salary_currency": "USD",
+  "salary_annual": 123000.0,
+  "dedupe_key": "the publishing desk|senior frontend developer|los angeles ca",
+  "date_posted": "2027-01-01",
+  "first_seen_at": "2027-01-01T18:17:19Z",
+  "last_seen_at": "2027-01-01T18:17:19Z",
+  "sources": [
+   {
+    "platform": "Indeed",
+    "url": "https://www.indeed.com/viewjob?jk=293fb4ba649e2607",
+    "seen_day": "2027-01-01"
+   }
+  ]
+ },
+ {
+  "id": 1275,
+  "title": "Full Stack Engineer III",
+  "company": "Deloitte",
+  "location": "Houston, TX, USA",
+  "category": "AI/ML",
+  "is_remote": false,
+  "salary_min": 110700.0,
+  "salary_max": 218300.0,
+  "salary_interval": "yearly",
+  "salary_currency": "USD",
+  "salary_annual": 218300.0,
+  "dedupe_key": "deloitte|full stack engineer iii|houston tx",
+  "date_posted": "2027-01-01",
+  "first_seen_at": "2027-01-01T18:17:19Z",
+  "last_seen_at": "2027-01-01T18:17:19Z",
+  "sources": [
+   {
+    "platform": "Indeed",
+    "url": "https://www.indeed.com/viewjob?jk=f62c1986aa186f7b",
+    "seen_day": "2027-01-01"
+   }
+  ]
+ },
+ {
+  "id": 1276,
+  "title": "Software Engineer 2",
+  "company": "Base-2 Solutions, LLC",
+  "location": "Bethesda, MD, USA",
+  "category": "Java",
+  "is_remote": false,
+  "salary_min": null,
+  "salary_max": null,
+  "salary_interval": null,
+  "salary_currency": null,
+  "salary_annual": null,
+  "dedupe_key": "base 2 solutions|software engineer 2|bethesda md",
+  "date_posted": "2027-01-01",
+  "first_seen_at": "2027-01-01T18:17:19Z",
+  "last_seen_at": "2027-01-01T18:17:19Z",
+  "sources": [
+   {
+    "platform": "Indeed",
+    "url": "https://www.indeed.com/viewjob?jk=71874968ee55e45f",
+    "seen_day": "2027-01-01"
+   }
+  ]
+ },
+ {
+  "id": 1277,
+  "title": "Senior AWS Developer – NC DHHS (Raleigh, NC | Hybrid)",
+  "company": "Connectdotssolution LLC",
+  "location": "Raleigh, NC, USA",
+  "category": "Data Engineer",
+  "is_remote": false,
+  "salary_min": 65.0,
+  "salary_max": 72.0,
+  "salary_interval": "hourly",
+  "salary_currency": "USD",
+  "salary_annual": 149760.0,
+  "dedupe_key": "connectdotssolution|senior aws developer nc dhhs raleigh nc hybrid|raleigh nc",
+  "date_posted": "2027-01-01",
+  "first_seen_at": "2027-01-01T18:17:19Z",
+  "last_seen_at": "2027-01-01T18:17:19Z",
+  "sources": [
+   {
+    "platform": "Indeed",
+    "url": "https://www.indeed.com/viewjob?jk=b66858b8af307e82",
+    "seen_day": "2027-01-01"
+   }
+  ]
+ },
+ {
+  "id": 1278,
+  "title": "IT Systems Developer IV",
+  "company": "State of Vermont",
+  "location": "Waterbury, VT, USA",
+  "category": "Java",
+  "is_remote": false,
+  "salary_min": 38.56,
+  "salary_max": 60.81,
+  "salary_interval": "hourly",
+  "salary_currency": "USD",
+  "salary_annual": 126484.8,
+  "dedupe_key": "state of vermont|it systems developer iv|waterbury vt",
+  "date_posted": "2027-01-01",
+  "first_seen_at": "2027-01-01T18:17:19Z",
+  "last_seen_at": "2027-01-01T18:17:19Z",
+  "sources": [
+   {
+    "platform": "Indeed",
+    "url": "https://www.indeed.com/viewjob?jk=f1552220a0310fbf",
+    "seen_day": "2027-01-01"
+   }
+  ]
+ },
+ {
+  "id": 1279,
+  "title": "Senior Software Engineer, Growth Engineering",
+  "company": "Workiva",
+  "location": "Remote, USA",
+  "category": "AI/ML",
+  "is_remote": true,
+  "salary_min": 111000.0,
+  "salary_max": 180000.0,
+  "salary_interval": "yearly",
+  "salary_currency": "USD",
+  "salary_annual": 180000.0,
+  "dedupe_key": "workiva|senior software engineer growth engineering|remote",
+  "date_posted": "2027-01-01",
+  "first_seen_at": "2027-01-01T18:17:19Z",
+  "last_seen_at": "2027-01-01T18:17:19Z",
+  "sources": [
+   {
+    "platform": "Indeed",
+    "url": "https://www.indeed.com/viewjob?jk=5ad47e0194a6c273",
+    "seen_day": "2027-01-01"
+   }
+  ]
+ },
+ {
+  "id": 1280,
+  "title": "Staff Software Engineer",
+  "company": "GE Aerospace",
+  "location": "Evendale, OH, USA",
+  "category": "Data Engineer",
+  "is_remote": true,
+  "salary_min": 114000.0,
+  "salary_max": 152000.0,
+  "salary_interval": "yearly",
+  "salary_currency": "USD",
+  "salary_annual": 152000.0,
+  "dedupe_key": "ge aerospace|staff software engineer|evendale oh",
+  "date_posted": "2027-01-01",
+  "first_seen_at": "2027-01-01T18:17:19Z",
+  "last_seen_at": "2027-01-01T18:17:19Z",
+  "sources": [
+   {
+    "platform": "Indeed",
+    "url": "https://www.indeed.com/viewjob?jk=ad7282ec17ffa775",
+    "seen_day": "2027-01-01"
+   }
+  ]
+ },
+ {
+  "id": 1281,
+  "title": "Senior Software Engineer, Red Team Chaos Engineering",
+  "company": "Microsoft",
+  "location": "Redmond, WA, USA",
+  "category": "Java",
+  "is_remote": false,
+  "salary_min": 119800.0,
+  "salary_max": 261000.0,
+  "salary_interval": "yearly",
+  "salary_currency": "USD",
+  "salary_annual": 261000.0,
+  "dedupe_key": "microsoft|senior software engineer red team chaos engineering|redmond wa",
+  "date_posted": "2027-01-01",
+  "first_seen_at": "2027-01-01T18:17:19Z",
+  "last_seen_at": "2027-01-01T18:17:19Z",
+  "sources": [
+   {
+    "platform": "Indeed",
+    "url": "https://www.indeed.com/viewjob?jk=f8324cc813dba763",
+    "seen_day": "2027-01-01"
+   }
+  ]
+ },
+ {
+  "id": 1282,
+  "title": "Software Engineer Associate",
+  "company": "SAIC",
+  "location": "Houston, TX, USA",
+  "category": "Java",
+  "is_remote": false,
+  "salary_min": 40001.0,
+  "salary_max": 80000.0,
+  "salary_interval": "yearly",
+  "salary_currency": "USD",
+  "salary_annual": 80000.0,
+  "dedupe_key": "saic|software engineer associate|houston tx",
+  "date_posted": "2027-01-01",
+  "first_seen_at": "2027-01-01T18:17:19Z",
+  "last_seen_at": "2027-01-01T18:17:19Z",
+  "sources": [
+   {
+    "platform": "Indeed",
+    "url": "https://www.indeed.com/viewjob?jk=24f0e1e2c161d976",
+    "seen_day": "2027-01-01"
+   }
+  ]
+ },
+ {
+  "id": 1283,
+  "title": "Senior Software Engineer",
+  "company": "Wide Merchant Group",
+  "location": "Los Angeles, CA, USA",
+  "category": "Java",
+  "is_remote": false,
+  "salary_min": 124000.0,
+  "salary_max": 151000.0,
+  "salary_interval": "yearly",
+  "salary_currency": "USD",
+  "salary_annual": 151000.0,
+  "dedupe_key": "wide merchant group|senior software engineer|los angeles ca",
+  "date_posted": "2027-01-01",
+  "first_seen_at": "2027-01-01T18:17:19Z",
+  "last_seen_at": "2027-01-01T18:17:19Z",
+  "sources": [
+   {
+    "platform": "Indeed",
+    "url": "https://www.indeed.com/viewjob?jk=2ac83f4f22bdc503",
+    "seen_day": "2027-01-01"
+   }
+  ]
+ },
+ {
+  "id": 1284,
+  "title": "Software Development Manager, Software Defined Network Control Plane",
+  "company": "Amazon.com",
+  "location": "Redmond, WA, USA",
+  "category": "Java",
+  "is_remote": false,
+  "salary_min": 184900.0,
+  "salary_max": 250200.0,
+  "salary_interval": "yearly",
+  "salary_currency": "USD",
+  "salary_annual": 250200.0,
+  "dedupe_key": "amazon com|software development manager software defined network control plane|redmond wa",
+  "date_posted": "2027-01-01",
+  "first_seen_at": "2027-01-01T18:17:19Z",
+  "last_seen_at": "2027-01-01T18:17:19Z",
+  "sources": [
+   {
+    "platform": "Indeed",
+    "url": "https://www.indeed.com/viewjob?jk=dcd093f4a0eec182",
+    "seen_day": "2027-01-01"
+   }
+  ]
+ },
+ {
+  "id": 1285,
+  "title": "Software Engineer",
+  "company": "Cheap Sweep",
+  "location": "San Francisco, CA, USA",
+  "category": "AI/ML",
+  "is_remote": false,
+  "salary_min": 15000000.0,
+  "salary_max": 25000000.0,
+  "salary_interval": "yearly",
+  "salary_currency": "USD",
+  "salary_annual": 25000000.0,
+  "dedupe_key": "cheap sweep|software engineer|san francisco ca",
+  "date_posted": "2027-01-01",
+  "first_seen_at": "2027-01-01T18:17:19Z",
+  "last_seen_at": "2027-01-01T18:17:19Z",
+  "sources": [
+   {
+    "platform": "Indeed",
+    "url": "https://www.indeed.com/viewjob?jk=06b249ace7fe4d69",
+    "seen_day": "2027-01-01"
+   }
+  ]
+ },
+ {
+  "id": 1286,
+  "title": "Software Engineer III - Guidewire (ClaimCenter)",
+  "company": "AF Group",
+  "location": "USA",
+  "category": "Java",
+  "is_remote": false,
+  "salary_min": null,
+  "salary_max": null,
+  "salary_interval": null,
+  "salary_currency": null,
+  "salary_annual": null,
+  "dedupe_key": "af group|software engineer iii guidewire claimcenter|",
+  "date_posted": "2027-01-01",
+  "first_seen_at": "2027-01-01T18:17:19Z",
+  "last_seen_at": "2027-01-01T18:17:19Z",
+  "sources": [
+   {
+    "platform": "Indeed",
+    "url": "https://www.indeed.com/viewjob?jk=1e4c01cf779e7ff5",
+    "seen_day": "2027-01-01"
+   }
+  ]
+ },
+ {
+  "id": 1287,
+  "title": "Junior Software Developer",
+  "company": "Hilltop Tech, Inc.",
+  "location": "Spring, TX, USA",
+  "category": "Java",
+  "is_remote": false,
+  "salary_min": 71300.0,
+  "salary_max": 86000.0,
+  "salary_interval": "yearly",
+  "salary_currency": "USD",
+  "salary_annual": 86000.0,
+  "dedupe_key": "hilltop tech|junior software developer|spring tx",
+  "date_posted": "2026-12-31",
+  "first_seen_at": "2027-01-01T18:17:19Z",
+  "last_seen_at": "2027-01-01T18:17:19Z",
+  "sources": [
+   {
+    "platform": "Indeed",
+    "url": "https://www.indeed.com/viewjob?jk=cad07ea3cd0f6a5a",
+    "seen_day": "2027-01-01"
+   }
+  ]
+ },
+ {
+  "id": 1288,
+  "title": "Software Engineer II - Java",
+  "company": "MeridianLink",
+  "location": "Remote, USA",
+  "category": "Java",
+  "is_remote": true,
+  "salary_min": 84480.0,
+  "salary_max": 133400.0,
+  "salary_interval": "yearly",
+  "salary_currency": "USD",
+  "salary_annual": 133400.0,
+  "dedupe_key": "meridianlink|software engineer ii java|remote",
+  "date_posted": "2026-12-31",
+  "first_seen_at": "2027-01-01T18:17:19Z",
+  "last_seen_at": "2027-01-01T18:17:19Z",
+  "sources": [
+   {
+    "platform": "Indeed",
+    "url": "https://www.indeed.com/viewjob?jk=9b530bf762d3e978",
+    "seen_day": "2027-01-01"
+   }
+  ]
+ },
+ {
+  "id": 1289,
+  "title": "Infrastructure Software Engineer, Fleet Automation",
+  "company": "Dropbox",
+  "location": "Remote, USA",
+  "category": "Java",
+  "is_remote": true,
+  "salary_min": 168000.0,
+  "salary_max": 255600.0,
+  "salary_interval": "yearly",
+  "salary_currency": "USD",
+  "salary_annual": 255600.0,
+  "dedupe_key": "dropbox|infrastructure software engineer fleet automation|remote",
+  "date_posted": "2026-12-31",
+  "first_seen_at": "2027-01-01T18:17:19Z",
+  "last_seen_at": "2027-01-01T18:17:19Z",
+  "sources": [
+   {
+    "platform": "Indeed",
+    "url": "https://www.indeed.com/viewjob?jk=ebee6709618ab257",
+    "seen_day": "2027-01-01"
+   }
+  ]
+ },
+ {
+  "id": 1290,
+  "title": "Senior Java/AI Developer - Vice President",
+  "company": "Citi",
+  "location": "Tampa, FL, USA",
+  "category": "AI/ML",
+  "is_remote": false,
+  "salary_min": 113840.0,
+  "salary_max": 170760.0,
+  "salary_interval": "yearly",
+  "salary_currency": "USD",
+  "salary_annual": 170760.0,
+  "dedupe_key": "citi|senior java ai developer vice president|tampa fl",
+  "date_posted": "2026-12-31",
+  "first_seen_at": "2027-01-01T18:17:19Z",
+  "last_seen_at": "2027-01-01T18:17:42Z",
+  "sources": [
+   {
+    "platform": "Indeed",
+    "url": "https://www.indeed.com/viewjob?jk=b12b034fac6cdd6d",
+    "seen_day": "2027-01-01"
+   },
+   {
+    "platform": "Dice",
+    "url": "https://www.dice.com/job-detail/23ea4fff-6a8e-4b41-adaa-242927055cd9",
+    "seen_day": "2027-01-01"
+   }
+  ]
+ },
+ {
+  "id": 1291,
+  "title": "(USA) Principal Software Engineer - Tech",
+  "company": "Walmart",
+  "location": "Bentonville, AR, USA",
+  "category": "Java",
+  "is_remote": false,
+  "salary_min": 95000.0,
+  "salary_max": 165000.0,
+  "salary_interval": "yearly",
+  "salary_currency": "USD",
+  "salary_annual": 165000.0,
+  "dedupe_key": "walmart|usa principal software engineer tech|bentonville ar",
+  "date_posted": "2026-12-31",
+  "first_seen_at": "2027-01-01T18:17:19Z",
+  "last_seen_at": "2027-01-01T18:17:19Z",
+  "sources": [
+   {
+    "platform": "Indeed",
+    "url": "https://www.indeed.com/viewjob?jk=6caaabf91dc1371e",
+    "seen_day": "2027-01-01"
+   }
+  ]
+ },
+ {
+  "id": 1292,
+  "title": "Software Engineer",
+  "company": "ITZ",
+  "location": "Lexington Park, MD, USA",
+  "category": "Java",
+  "is_remote": false,
+  "salary_min": 120000.0,
+  "salary_max": 180000.0,
+  "salary_interval": "yearly",
+  "salary_currency": "USD",
+  "salary_annual": 180000.0,
+  "dedupe_key": "itz|software engineer|lexington park md",
+  "date_posted": "2026-12-31",
+  "first_seen_at": "2027-01-01T18:17:19Z",
+  "last_seen_at": "2027-01-01T18:17:19Z",
+  "sources": [
+   {
+    "platform": "Indeed",
+    "url": "https://www.indeed.com/viewjob?jk=bdffdb425eb1a4e7",
+    "seen_day": "2027-01-01"
+   }
+  ]
+ },
+ {
+  "id": 1293,
+  "title": "Intermediate Software Developer",
+  "company": "Trillion Technology Solutions",
+  "location": "Fort Meade, MD, USA",
+  "category": "AI/ML",
+  "is_remote": false,
+  "salary_min": 100000.0,
+  "salary_max": 115000.0,
+  "salary_interval": "yearly",
+  "salary_currency": "USD",
+  "salary_annual": 115000.0,
+  "dedupe_key": "trillion technology solutions|intermediate software developer|fort meade md",
+  "date_posted": "2026-12-31",
+  "first_seen_at": "2027-01-01T18:17:19Z",
+  "last_seen_at": "2027-01-01T18:17:19Z",
+  "sources": [
+   {
+    "platform": "Indeed",
+    "url": "https://www.indeed.com/viewjob?jk=f2f48ea63bae01e5",
+    "seen_day": "2027-01-01"
+   }
+  ]
+ },
+ {
+  "id": 1294,
+  "title": "Agile Developer 3",
+  "company": "Base-2 Solutions, LLC",
+  "location": "Annapolis Junction, MD, USA",
+  "category": "Java",
+  "is_remote": false,
+  "salary_min": null,
+  "salary_max": null,
+  "salary_interval": null,
+  "salary_currency": null,
+  "salary_annual": null,
+  "dedupe_key": "base 2 solutions|agile developer 3|annapolis junction md",
+  "date_posted": "2026-12-31",
+  "first_seen_at": "2027-01-01T18:17:19Z",
+  "last_seen_at": "2027-01-01T18:17:19Z",
+  "sources": [
+   {
+    "platform": "Indeed",
+    "url": "https://www.indeed.com/viewjob?jk=ff61fcdd86f60282",
+    "seen_day": "2027-01-01"
+   }
+  ]
+ },
+ {
+  "id": 1295,
+  "title": "Senior Software Developer",
+  "company": "Trillion Technology Solutions",
+  "location": "Fort Meade, MD, USA",
+  "category": "AI/ML",
+  "is_remote": false,
+  "salary_min": 120000.0,
+  "salary_max": 140000.0,
+  "salary_interval": "yearly",
+  "salary_currency": "USD",
+  "salary_annual": 140000.0,
+  "dedupe_key": "trillion technology solutions|senior software developer|fort meade md",
+  "date_posted": "2026-12-31",
+  "first_seen_at": "2027-01-01T18:17:19Z",
+  "last_seen_at": "2027-01-01T18:17:19Z",
+  "sources": [
+   {
+    "platform": "Indeed",
+    "url": "https://www.indeed.com/viewjob?jk=1bb7b9010c7fc8f9",
+    "seen_day": "2027-01-01"
+   }
+  ]
+ },
+ {
+  "id": 1296,
+  "title": "Senior Test Automation Engineer (Selenium, Java & Playwright)",
+  "company": "Cognizant",
+  "location": "Atlanta, GA, USA",
+  "category": "Java",
+  "is_remote": false,
+  "salary_min": 70000.0,
+  "salary_max": 117000.0,
+  "salary_interval": "yearly",
+  "salary_currency": "USD",
+  "salary_annual": 117000.0,
+  "dedupe_key": "cognizant|senior test automation engineer selenium java and playwright|atlanta ga",
+  "date_posted": "2026-12-31",
+  "first_seen_at": "2027-01-01T18:17:19Z",
+  "last_seen_at": "2027-01-01T18:17:19Z",
+  "sources": [
+   {
+    "platform": "Indeed",
+    "url": "https://www.indeed.com/viewjob?jk=41f864e31cf3de67",
+    "seen_day": "2027-01-01"
+   }
+  ]
+ },
+ {
+  "id": 1297,
+  "title": "Software Engineer (GoLang) - 2 Days ONSITE - Chicago, IL - FreeWheel",
+  "company": "Comcast",
+  "location": "Chicago, IL, USA",
+  "category": "Data Engineer",
+  "is_remote": false,
+  "salary_min": 111649.46,
+  "salary_max": 167474.2,
+  "salary_interval": "yearly",
+  "salary_currency": "USD",
+  "salary_annual": 167474.2,
+  "dedupe_key": "comcast|software engineer golang 2 days onsite chicago il freewheel|chicago il",
+  "date_posted": "2026-12-31",
+  "first_seen_at": "2027-01-01T18:17:19Z",
+  "last_seen_at": "2027-01-01T18:17:19Z",
+  "sources": [
+   {
+    "platform": "Indeed",
+    "url": "https://www.indeed.com/viewjob?jk=35e871e0feb3c367",
+    "seen_day": "2027-01-01"
+   }
+  ]
+ },
+ {
+  "id": 1298,
+  "title": "ArcGIS Developer in Brooklyn NY – Local Candidates Only",
+  "company": "Talentfactor Inc",
+  "location": "Brooklyn, NY, USA",
+  "category": "Java",
+  "is_remote": false,
+  "salary_min": null,
+  "salary_max": null,
+  "salary_interval": null,
+  "salary_currency": null,
+  "salary_annual": null,
+  "dedupe_key": "talentfactor|arcgis developer in brooklyn ny local candidates only|brooklyn ny",
+  "date_posted": "2026-12-31",
+  "first_seen_at": "2027-01-01T18:17:19Z",
+  "last_seen_at": "2027-01-01T18:17:19Z",
+  "sources": [
+   {
+    "platform": "Indeed",
+    "url": "https://www.indeed.com/viewjob?jk=9d76c7063b37abac",
+    "seen_day": "2027-01-01"
+   }
+  ]
+ },
+ {
+  "id": 1299,
+  "title": "Senior Full Stack Developer",
+  "company": "CACI International",
+  "location": "Tampa, FL, USA",
+  "category": "Java",
+  "is_remote": false,
+  "salary_min": 85800.0,
+  "salary_max": 180200.0,
+  "salary_interval": "yearly",
+  "salary_currency": "USD",
+  "salary_annual": 180200.0,
+  "dedupe_key": "caci international|senior full stack developer|tampa fl",
+  "date_posted": "2026-12-31",
+  "first_seen_at": "2027-01-01T18:17:19Z",
+  "last_seen_at": "2027-01-01T18:17:19Z",
+  "sources": [
+   {
+    "platform": "Indeed",
+    "url": "https://www.indeed.com/viewjob?jk=fc875f7465f5fbaa",
+    "seen_day": "2027-01-01"
+   }
+  ]
+ },
+ {
+  "id": 1300,
+  "title": "Workday Software Engineer",
+  "company": "Advocate Aurora Health",
+  "location": "Allenton, WI, USA",
+  "category": "Java",
+  "is_remote": true,
+  "salary_min": 38.2,
+  "salary_max": 57.3,
+  "salary_interval": "hourly",
+  "salary_currency": "USD",
+  "salary_annual": 119184.0,
+  "dedupe_key": "advocate aurora health|workday software engineer|allenton wi",
+  "date_posted": "2026-12-31",
+  "first_seen_at": "2027-01-01T18:17:19Z",
+  "last_seen_at": "2027-01-01T18:17:19Z",
+  "sources": [
+   {
+    "platform": "Indeed",
+    "url": "https://www.indeed.com/viewjob?jk=8823c820b9f3443f",
+    "seen_day": "2027-01-01"
+   }
+  ]
+ },
+ {
+  "id": 1301,
+  "title": "IT Systems Developer V",
+  "company": "State of Vermont",
+  "location": "Waterbury, VT, USA",
+  "category": "Java",
+  "is_remote": false,
+  "salary_min": 43.97,
+  "salary_max": 69.26,
+  "salary_interval": "hourly",
+  "salary_currency": "USD",
+  "salary_annual": 144060.80000000002,
+  "dedupe_key": "state of vermont|it systems developer v|waterbury vt",
+  "date_posted": "2026-12-31",
+  "first_seen_at": "2027-01-01T18:17:19Z",
+  "last_seen_at": "2027-01-01T18:17:19Z",
+  "sources": [
+   {
+    "platform": "Indeed",
+    "url": "https://www.indeed.com/viewjob?jk=98a5d2256f7a9e1f",
+    "seen_day": "2027-01-01"
+   }
+  ]
+ },
+ {
+  "id": 1302,
+  "title": "Senior DevOps Software Engineer",
+  "company": "Base-2 Solutions, LLC",
+  "location": "Bethesda, MD, USA",
+  "category": "AI/ML",
+  "is_remote": false,
+  "salary_min": null,
+  "salary_max": null,
+  "salary_interval": null,
+  "salary_currency": null,
+  "salary_annual": null,
+  "dedupe_key": "base 2 solutions|senior devops software engineer|bethesda md",
+  "date_posted": "2026-12-31",
+  "first_seen_at": "2027-01-01T18:17:19Z",
+  "last_seen_at": "2027-01-01T18:17:19Z",
+  "sources": [
+   {
+    "platform": "Indeed",
+    "url": "https://www.indeed.com/viewjob?jk=c1d525d139c7d748",
+    "seen_day": "2027-01-01"
+   }
+  ]
+ },
+ {
+  "id": 1303,
+  "title": "Senior Software Engineer",
+  "company": "Koniag Government Services",
+  "location": "Montgomery, AL, USA",
+  "category": "Java",
+  "is_remote": false,
+  "salary_min": 180000.0,
+  "salary_max": 230000.0,
+  "salary_interval": "yearly",
+  "salary_currency": "USD",
+  "salary_annual": 230000.0,
+  "dedupe_key": "koniag government services|senior software engineer|montgomery al",
+  "date_posted": "2026-12-31",
+  "first_seen_at": "2027-01-01T18:17:19Z",
+  "last_seen_at": "2027-01-01T18:17:19Z",
+  "sources": [
+   {
+    "platform": "Indeed",
+    "url": "https://www.indeed.com/viewjob?jk=9397ce5a61f89137",
+    "seen_day": "2027-01-01"
+   }
+  ]
+ },
+ {
+  "id": 1304,
+  "title": "Software Engineer Level 5",
+  "company": "Base-2 Solutions, LLC",
+  "location": "Reston, VA, USA",
+  "category": "Data Engineer",
+  "is_remote": false,
+  "salary_min": null,
+  "salary_max": null,
+  "salary_interval": null,
+  "salary_currency": null,
+  "salary_annual": null,
+  "dedupe_key": "base 2 solutions|software engineer level 5|reston va",
+  "date_posted": "2026-12-31",
+  "first_seen_at": "2027-01-01T18:17:19Z",
+  "last_seen_at": "2027-01-01T18:17:19Z",
+  "sources": [
+   {
+    "platform": "Indeed",
+    "url": "https://www.indeed.com/viewjob?jk=970d6b65d1b28015",
+    "seen_day": "2027-01-01"
+   }
+  ]
+ },
+ {
+  "id": 1305,
+  "title": "DevOps Engineer",
+  "company": "Booz Allen Hamilton",
+  "location": "Shaw AFB, SC, USA",
+  "category": "Python",
+  "is_remote": false,
+  "salary_min": 77500.0,
+  "salary_max": 176000.0,
+  "salary_interval": "yearly",
+  "salary_currency": "USD",
+  "salary_annual": 176000.0,
+  "dedupe_key": "booz allen hamilton|devops engineer|shaw afb sc",
+  "date_posted": "2026-12-31",
+  "first_seen_at": "2027-01-01T18:17:19Z",
+  "last_seen_at": "2027-01-01T18:17:19Z",
+  "sources": [
+   {
+    "platform": "Indeed",
+    "url": "https://www.indeed.com/viewjob?jk=0df975ce20a497ef",
+    "seen_day": "2027-01-01"
+   }
+  ]
+ },
+ {
+  "id": 1306,
+  "title": "Mid-Level Machine Learning Engineer – Multilingual NLP",
+  "company": "Caddis Solutions",
+  "location": "Annapolis Junction, MD, USA",
+  "category": "AI/ML",
+  "is_remote": false,
+  "salary_min": 210000.0,
+  "salary_max": 230000.0,
+  "salary_interval": "yearly",
+  "salary_currency": "USD",
+  "salary_annual": 230000.0,
+  "dedupe_key": "caddis solutions|mid level machine learning engineer multilingual nlp|annapolis junction md",
+  "date_posted": "2027-01-01",
+  "first_seen_at": "2027-01-01T18:17:19Z",
+  "last_seen_at": "2027-01-01T18:17:19Z",
+  "sources": [
+   {
+    "platform": "Indeed",
+    "url": "https://www.indeed.com/viewjob?jk=dc413d9427fa0654",
+    "seen_day": "2027-01-01"
+   }
+  ]
+ },
+ {
+  "id": 1307,
+  "title": "Analytics Engineer II",
+  "company": "HCA Healthcare",
+  "location": "Nashville, TN, USA",
+  "category": "AI/ML",
+  "is_remote": false,
+  "salary_min": null,
+  "salary_max": null,
+  "salary_interval": null,
+  "salary_currency": null,
+  "salary_annual": null,
+  "dedupe_key": "hca healthcare|analytics engineer ii|nashville tn",
+  "date_posted": "2027-01-01",
+  "first_seen_at": "2027-01-01T18:17:19Z",
+  "last_seen_at": "2027-01-01T18:17:19Z",
+  "sources": [
+   {
+    "platform": "Indeed",
+    "url": "https://www.indeed.com/viewjob?jk=0e2378021dee25f0",
+    "seen_day": "2027-01-01"
+   }
+  ]
+ },
+ {
+  "id": 1308,
+  "title": "Graphics Software Engineer - Personas, Vision Products Software",
+  "company": "Apple",
+  "location": "Sunnyvale, CA, USA",
+  "category": "AI/ML",
+  "is_remote": false,
+  "salary_min": 184700.0,
+  "salary_max": 324800.0,
+  "salary_interval": "yearly",
+  "salary_currency": "USD",
+  "salary_annual": 324800.0,
+  "dedupe_key": "apple|graphics software engineer personas vision products software|sunnyvale ca",
+  "date_posted": "2027-01-01",
+  "first_seen_at": "2027-01-01T18:17:19Z",
+  "last_seen_at": "2027-01-01T18:17:19Z",
+  "sources": [
+   {
+    "platform": "Indeed",
+    "url": "https://www.indeed.com/viewjob?jk=f1ba180f1970d38f",
+    "seen_day": "2027-01-01"
+   }
+  ]
+ },
+ {
+  "id": 1309,
+  "title": "Principal Software Engineering Manager",
+  "company": "Microsoft",
+  "location": "Redmond, WA, USA",
+  "category": "AI/ML",
+  "is_remote": false,
+  "salary_min": 165600.0,
+  "salary_max": 331200.0,
+  "salary_interval": "yearly",
+  "salary_currency": "USD",
+  "salary_annual": 331200.0,
+  "dedupe_key": "microsoft|principal software engineering manager|redmond wa",
+  "date_posted": "2027-01-01",
+  "first_seen_at": "2027-01-01T18:17:19Z",
+  "last_seen_at": "2027-01-01T18:17:19Z",
+  "sources": [
+   {
+    "platform": "Indeed",
+    "url": "https://www.indeed.com/viewjob?jk=6444246986eafd16",
+    "seen_day": "2027-01-01"
+   }
+  ]
+ },
+ {
+  "id": 1310,
+  "title": "Transistor Reliability and Quality Engineer",
+  "company": "Intel Corporation",
+  "location": "Hillsboro, OR, USA",
+  "category": "AI/ML",
+  "is_remote": false,
+  "salary_min": 103730.0,
+  "salary_max": 170630.0,
+  "salary_interval": "yearly",
+  "salary_currency": "USD",
+  "salary_annual": 170630.0,
+  "dedupe_key": "intel|transistor reliability and quality engineer|hillsboro or",
+  "date_posted": "2027-01-01",
+  "first_seen_at": "2027-01-01T18:17:19Z",
+  "last_seen_at": "2027-01-01T18:17:19Z",
+  "sources": [
+   {
+    "platform": "Indeed",
+    "url": "https://www.indeed.com/viewjob?jk=698763e67385c4cb",
+    "seen_day": "2027-01-01"
+   }
+  ]
+ },
+ {
+  "id": 1311,
+  "title": "Chief Technology Officer (CTO)Miami, FL",
+  "company": "Atomic Robotics 88, Inc.",
+  "location": "Miami, FL, USA",
+  "category": "AI/ML",
+  "is_remote": false,
+  "salary_min": null,
+  "salary_max": null,
+  "salary_interval": null,
+  "salary_currency": null,
+  "salary_annual": null,
+  "dedupe_key": "atomic robotics 88|chief technology officer cto miami fl|miami fl",
+  "date_posted": "2027-01-01",
+  "first_seen_at": "2027-01-01T18:17:19Z",
+  "last_seen_at": "2027-01-01T18:17:19Z",
+  "sources": [
+   {
+    "platform": "Indeed",
+    "url": "https://www.indeed.com/viewjob?jk=f57ae92f6d3aff2e",
+    "seen_day": "2027-01-01"
+   }
+  ]
+ },
+ {
+  "id": 1312,
+  "title": "Project Manager",
+  "company": "ALTEN",
+  "location": "Mobile, AL, USA",
+  "category": "AI/ML",
+  "is_remote": false,
+  "salary_min": null,
+  "salary_max": null,
+  "salary_interval": null,
+  "salary_currency": null,
+  "salary_annual": null,
+  "dedupe_key": "alten|project manager|mobile al",
+  "date_posted": "2027-01-01",
+  "first_seen_at": "2027-01-01T18:17:19Z",
+  "last_seen_at": "2027-01-01T18:17:19Z",
+  "sources": [
+   {
+    "platform": "Indeed",
+    "url": "https://www.indeed.com/viewjob?jk=409e17e8d50ae5e2",
+    "seen_day": "2027-01-01"
+   }
+  ]
+ },
+ {
+  "id": 1313,
+  "title": "SW Engineer",
+  "company": "Visa",
+  "location": "Foster City, CA, USA",
+  "category": "AI/ML",
+  "is_remote": false,
+  "salary_min": 101800.0,
+  "salary_max": 158100.0,
+  "salary_interval": "yearly",
+  "salary_currency": "USD",
+  "salary_annual": 158100.0,
+  "dedupe_key": "visa|sw engineer|foster city ca",
+  "date_posted": "2026-12-31",
+  "first_seen_at": "2027-01-01T18:17:19Z",
+  "last_seen_at": "2027-01-01T18:17:19Z",
+  "sources": [
+   {
+    "platform": "Indeed",
+    "url": "https://www.indeed.com/viewjob?jk=90720dadd972166c",
+    "seen_day": "2027-01-01"
+   }
+  ]
+ },
+ {
+  "id": 1314,
+  "title": "Senior Software Engineer (Backend) - ML and Experimentation",
+  "company": "GoDaddy",
+  "location": "Tempe, AZ, USA",
+  "category": "AI/ML",
+  "is_remote": false,
+  "salary_min": 100500.0,
+  "salary_max": 195500.0,
+  "salary_interval": "yearly",
+  "salary_currency": "USD",
+  "salary_annual": 195500.0,
+  "dedupe_key": "godaddy|senior software engineer backend ml and experimentation|tempe az",
+  "date_posted": "2026-12-31",
+  "first_seen_at": "2027-01-01T18:17:19Z",
+  "last_seen_at": "2027-01-01T18:17:19Z",
+  "sources": [
+   {
+    "platform": "Indeed",
+    "url": "https://www.indeed.com/viewjob?jk=29b70fd5c7efdbbb",
+    "seen_day": "2027-01-01"
+   }
+  ]
+ },
+ {
+  "id": 1315,
+  "title": "Systems Staff Architect",
+  "company": "Zimmer Biomet",
+  "location": "Minnetonka, MN, USA",
+  "category": "AI/ML",
+  "is_remote": false,
+  "salary_min": 160000.0,
+  "salary_max": 190000.0,
+  "salary_interval": "yearly",
+  "salary_currency": "USD",
+  "salary_annual": 190000.0,
+  "dedupe_key": "zimmer biomet|systems staff architect|minnetonka mn",
+  "date_posted": "2026-12-31",
+  "first_seen_at": "2027-01-01T18:17:19Z",
+  "last_seen_at": "2027-01-01T18:17:19Z",
+  "sources": [
+   {
+    "platform": "Indeed",
+    "url": "https://www.indeed.com/viewjob?jk=ba836d5a5becfdaf",
+    "seen_day": "2027-01-01"
+   }
+  ]
+ },
+ {
+  "id": 1316,
+  "title": "Substation Project Engineer",
+  "company": "Pacific Gas and Electric",
+  "location": "Oakland, CA, USA",
+  "category": "AI/ML",
+  "is_remote": false,
+  "salary_min": 122000.0,
+  "salary_max": 194000.0,
+  "salary_interval": "yearly",
+  "salary_currency": "USD",
+  "salary_annual": 194000.0,
+  "dedupe_key": "pacific gas and electric|substation project engineer|oakland ca",
+  "date_posted": "2026-12-31",
+  "first_seen_at": "2027-01-01T18:17:19Z",
+  "last_seen_at": "2027-01-01T18:17:19Z",
+  "sources": [
+   {
+    "platform": "Indeed",
+    "url": "https://www.indeed.com/viewjob?jk=90e7348bd174136a",
+    "seen_day": "2027-01-01"
+   }
+  ]
+ },
+ {
+  "id": 1317,
+  "title": "Applications Devleoper - III - ESW03",
+  "company": "Farfield Systems, Inc",
+  "location": "Arlington, VA, USA",
+  "category": "AI/ML",
+  "is_remote": false,
+  "salary_min": null,
+  "salary_max": 117929.0,
+  "salary_interval": "yearly",
+  "salary_currency": "USD",
+  "salary_annual": 117929.0,
+  "dedupe_key": "farfield systems|applications devleoper iii esw03|arlington va",
+  "date_posted": "2026-12-31",
+  "first_seen_at": "2027-01-01T18:17:19Z",
+  "last_seen_at": "2027-01-01T18:17:19Z",
+  "sources": [
+   {
+    "platform": "Indeed",
+    "url": "https://www.indeed.com/viewjob?jk=a5638e841909f5ee",
+    "seen_day": "2027-01-01"
+   }
+  ]
+ },
+ {
+  "id": 1318,
+  "title": "Subject Matter Expert I - SME01",
+  "company": "Farfield Systems, Inc",
+  "location": "Arlington, VA, USA",
+  "category": "AI/ML",
+  "is_remote": false,
+  "salary_min": null,
+  "salary_max": 155697.0,
+  "salary_interval": "yearly",
+  "salary_currency": "USD",
+  "salary_annual": 155697.0,
+  "dedupe_key": "farfield systems|subject matter expert i sme01|arlington va",
+  "date_posted": "2026-12-31",
+  "first_seen_at": "2027-01-01T18:17:19Z",
+  "last_seen_at": "2027-01-01T18:17:19Z",
+  "sources": [
+   {
+    "platform": "Indeed",
+    "url": "https://www.indeed.com/viewjob?jk=65b7b4db7036583c",
+    "seen_day": "2027-01-01"
+   }
+  ]
+ },
+ {
+  "id": 1319,
+  "title": "Senior Security Engineer",
+  "company": "Veeam Software",
+  "location": "San Jose, CA, USA",
+  "category": "AI/ML",
+  "is_remote": false,
+  "salary_min": 234840.0,
+  "salary_max": 436080.0,
+  "salary_interval": "yearly",
+  "salary_currency": "USD",
+  "salary_annual": 436080.0,
+  "dedupe_key": "veeam software|senior security engineer|san jose ca",
+  "date_posted": "2026-12-31",
+  "first_seen_at": "2027-01-01T18:17:19Z",
+  "last_seen_at": "2027-01-01T18:17:19Z",
+  "sources": [
+   {
+    "platform": "Indeed",
+    "url": "https://www.indeed.com/viewjob?jk=3b747f60c6cb0d75",
+    "seen_day": "2027-01-01"
+   }
+  ]
+ },
+ {
+  "id": 1320,
+  "title": "Machine Learning Engineer",
+  "company": "CLERA",
+  "location": "USA",
+  "category": "AI/ML",
+  "is_remote": true,
+  "salary_min": 175000.0,
+  "salary_max": 180000.0,
+  "salary_interval": "yearly",
+  "salary_currency": "USD",
+  "salary_annual": 180000.0,
+  "dedupe_key": "clera|machine learning engineer|",
+  "date_posted": "2026-12-31",
+  "first_seen_at": "2027-01-01T18:17:19Z",
+  "last_seen_at": "2027-01-01T18:17:19Z",
+  "sources": [
+   {
+    "platform": "Indeed",
+    "url": "https://www.indeed.com/viewjob?jk=f882a7cd254dc568",
+    "seen_day": "2027-01-01"
+   }
+  ]
+ },
+ {
+  "id": 1321,
+  "title": "VP Data Science",
+  "company": "Monogram Health",
+  "location": "USA",
+  "category": "AI/ML",
+  "is_remote": true,
+  "salary_min": 230769.0,
+  "salary_max": 300000.0,
+  "salary_interval": "yearly",
+  "salary_currency": "USD",
+  "salary_annual": 300000.0,
+  "dedupe_key": "monogram health|vp data science|",
+  "date_posted": "2026-12-31",
+  "first_seen_at": "2027-01-01T18:17:19Z",
+  "last_seen_at": "2027-01-01T18:17:19Z",
+  "sources": [
+   {
+    "platform": "Indeed",
+    "url": "https://www.indeed.com/viewjob?jk=d36dde5efebf0213",
+    "seen_day": "2027-01-01"
+   }
+  ]
+ },
+ {
+  "id": 1322,
+  "title": "Applied Researcher 4 (AI Foundations, LLM Core and Agentic AI)",
+  "company": "Capital One",
+  "location": "New York, New York, USA",
+  "category": "AI/ML",
+  "is_remote": false,
+  "salary_min": null,
+  "salary_max": null,
+  "salary_interval": null,
+  "salary_currency": null,
+  "salary_annual": null,
+  "dedupe_key": "capital one|applied researcher 4 ai foundations llm core and agentic ai|new york ny",
+  "date_posted": "2027-01-01",
+  "first_seen_at": "2027-01-01T18:17:42Z",
+  "last_seen_at": "2027-01-01T18:17:42Z",
+  "sources": [
+   {
+    "platform": "Dice",
+    "url": "https://www.dice.com/direct-apply/06c84c82-75bd-4079-80f6-4d29a4851127",
+    "seen_day": "2027-01-01"
+   }
+  ]
+ },
+ {
+  "id": 1323,
+  "title": "AI Engineer (Senior/Staff)",
+  "company": "Seekr",
+  "location": "Austin, Texas, USA",
+  "category": "AI/ML",
+  "is_remote": false,
+  "salary_min": 180000.0,
+  "salary_max": 230000.0,
+  "salary_interval": "yearly",
+  "salary_currency": "USD",
+  "salary_annual": 230000.0,
+  "dedupe_key": "seekr|ai engineer senior staff|austin tx",
+  "date_posted": "2027-01-01",
+  "first_seen_at": "2027-01-01T18:17:42Z",
+  "last_seen_at": "2027-01-01T18:17:42Z",
+  "sources": [
+   {
+    "platform": "Dice",
+    "url": "https://www.dice.com/job-detail/061002fb-b74a-4f13-8e59-142c747dd278",
+    "seen_day": "2027-01-01"
+   }
+  ]
+ },
+ {
+  "id": 1324,
+  "title": "Director of Artificial Intelligence - Enterprise AI Strategy",
+  "company": "ilocatum",
+  "location": "Pittsburgh, Pennsylvania, USA",
+  "category": "AI/ML",
+  "is_remote": false,
+  "salary_min": null,
+  "salary_max": null,
+  "salary_interval": null,
+  "salary_currency": null,
+  "salary_annual": null,
+  "dedupe_key": "ilocatum|director of artificial intelligence enterprise ai strategy|pittsburgh pa",
+  "date_posted": "2027-01-01",
+  "first_seen_at": "2027-01-01T18:17:42Z",
+  "last_seen_at": "2027-01-01T18:17:42Z",
+  "sources": [
+   {
+    "platform": "Dice",
+    "url": "https://www.dice.com/direct-apply/bc06992f-e2ec-43f7-9f8c-ab1a1c2cb236",
+    "seen_day": "2027-01-01"
+   }
+  ]
+ },
+ {
+  "id": 1325,
+  "title": "Senior Director, Enterprise & AI Architecture",
+  "company": "PayPal, Inc.",
+  "location": "San Jose, California, USA",
+  "category": "AI/ML",
+  "is_remote": false,
+  "salary_min": null,
+  "salary_max": null,
+  "salary_interval": null,
+  "salary_currency": null,
+  "salary_annual": null,
+  "dedupe_key": "paypal|senior director enterprise and ai architecture|san jose ca",
+  "date_posted": "2027-01-01",
+  "first_seen_at": "2027-01-01T18:17:42Z",
+  "last_seen_at": "2027-01-01T18:17:42Z",
+  "sources": [
+   {
+    "platform": "Dice",
+    "url": "https://www.dice.com/job-detail/82f30bdc-a9b4-4028-9c06-f6e3bb9c0b88",
+    "seen_day": "2027-01-01"
+   }
+  ]
+ },
+ {
+  "id": 1326,
+  "title": "BCG Platinion | Principal AI Tech Architect - AI Platforms",
+  "company": "Boston Consulting Group",
+  "location": "Atlanta, Georgia, USA",
+  "category": "AI/ML",
+  "is_remote": false,
+  "salary_min": 240000.0,
+  "salary_max": 240000.0,
+  "salary_interval": "yearly",
+  "salary_currency": "USD",
+  "salary_annual": 240000.0,
+  "dedupe_key": "boston consulting group|bcg platinion principal ai tech architect ai platforms|atlanta ga",
+  "date_posted": "2027-01-01",
+  "first_seen_at": "2027-01-01T18:17:42Z",
+  "last_seen_at": "2027-01-01T18:17:42Z",
+  "sources": [
+   {
+    "platform": "Dice",
+    "url": "https://www.dice.com/job-detail/7eae9a49-4100-4150-afd1-555c060c8c60",
+    "seen_day": "2027-01-01"
+   }
+  ]
+ },
+ {
+  "id": 1327,
+  "title": "Senior Applied AI Engineer",
+  "company": "Hologic",
+  "location": "San Diego, California, USA",
+  "category": "AI/ML",
+  "is_remote": false,
+  "salary_min": null,
+  "salary_max": null,
+  "salary_interval": null,
+  "salary_currency": null,
+  "salary_annual": null,
+  "dedupe_key": "hologic|senior applied ai engineer|san diego ca",
+  "date_posted": "2027-01-01",
+  "first_seen_at": "2027-01-01T18:17:42Z",
+  "last_seen_at": "2027-01-01T18:17:42Z",
+  "sources": [
+   {
+    "platform": "Dice",
+    "url": "https://www.dice.com/direct-apply/30999f2a-96b8-4aa9-87a2-d02d7b6056ce",
+    "seen_day": "2027-01-01"
+   }
+  ]
+ },
+ {
+  "id": 1328,
+  "title": "Senior Applied AI Engineer",
+  "company": "Hologic",
+  "location": "Marlborough, Massachusetts, USA",
+  "category": "AI/ML",
+  "is_remote": false,
+  "salary_min": null,
+  "salary_max": null,
+  "salary_interval": null,
+  "salary_currency": null,
+  "salary_annual": null,
+  "dedupe_key": "hologic|senior applied ai engineer|marlborough ma",
+  "date_posted": "2027-01-01",
+  "first_seen_at": "2027-01-01T18:17:42Z",
+  "last_seen_at": "2027-01-01T18:17:42Z",
+  "sources": [
+   {
+    "platform": "Dice",
+    "url": "https://www.dice.com/direct-apply/9e7b250d-09d4-41df-babd-b80b0dbba174",
+    "seen_day": "2027-01-01"
+   }
+  ]
+ },
+ {
+  "id": 1329,
+  "title": "Voice AI Staff Machine Learning Engineer - Remote/Hybrid",
+  "company": "ServiceNow, Inc.",
+  "location": "Santa Clara, California, USA",
+  "category": "AI/ML",
+  "is_remote": true,
+  "salary_min": 176100.0,
+  "salary_max": 308200.0,
+  "salary_interval": "yearly",
+  "salary_currency": "USD",
+  "salary_annual": 308200.0,
+  "dedupe_key": "servicenow|voice ai staff machine learning engineer remote hybrid|santa clara ca",
+  "date_posted": "2027-01-01",
+  "first_seen_at": "2027-01-01T18:17:42Z",
+  "last_seen_at": "2027-01-01T18:17:42Z",
+  "sources": [
+   {
+    "platform": "Dice",
+    "url": "https://www.dice.com/job-detail/7f296522-77c9-442a-9b56-bfa9b6723b87",
+    "seen_day": "2027-01-01"
+   }
+  ]
+ },
+ {
+  "id": 1330,
+  "title": "Voice AI Senior Staff Machine Learning Engineer - Remote/Hybrid",
+  "company": "ServiceNow, Inc.",
+  "location": "Santa Clara, California, USA",
+  "category": "AI/ML",
+  "is_remote": true,
+  "salary_min": 201300.0,
+  "salary_max": 352300.0,
+  "salary_interval": "yearly",
+  "salary_currency": "USD",
+  "salary_annual": 352300.0,
+  "dedupe_key": "servicenow|voice ai senior staff machine learning engineer remote hybrid|santa clara ca",
+  "date_posted": "2027-01-01",
+  "first_seen_at": "2027-01-01T18:17:42Z",
+  "last_seen_at": "2027-01-01T18:17:42Z",
+  "sources": [
+   {
+    "platform": "Dice",
+    "url": "https://www.dice.com/job-detail/3ea3ae71-1c10-455f-8546-308a4ddef167",
+    "seen_day": "2027-01-01"
+   }
+  ]
+ },
+ {
+  "id": 1331,
+  "title": "Staff Voice AI Engineer - SRE/DevOps",
+  "company": "ServiceNow, Inc.",
+  "location": "Santa Clara, California, USA",
+  "category": "AI/ML",
+  "is_remote": false,
+  "salary_min": 176100.0,
+  "salary_max": 308200.0,
+  "salary_interval": "yearly",
+  "salary_currency": "USD",
+  "salary_annual": 308200.0,
+  "dedupe_key": "servicenow|staff voice ai engineer sre devops|santa clara ca",
+  "date_posted": "2027-01-01",
+  "first_seen_at": "2027-01-01T18:17:42Z",
+  "last_seen_at": "2027-01-01T18:17:42Z",
+  "sources": [
+   {
+    "platform": "Dice",
+    "url": "https://www.dice.com/job-detail/c1a43595-0192-4ba4-a205-437859313b3f",
+    "seen_day": "2027-01-01"
+   }
+  ]
+ },
+ {
+  "id": 1332,
+  "title": "Staff Machine Learning Engineer",
+  "company": "ServiceNow, Inc.",
+  "location": "Santa Clara, California, USA",
+  "category": "AI/ML",
+  "is_remote": false,
+  "salary_min": 176100.0,
+  "salary_max": 308200.0,
+  "salary_interval": "yearly",
+  "salary_currency": "USD",
+  "salary_annual": 308200.0,
+  "dedupe_key": "servicenow|staff machine learning engineer|santa clara ca",
+  "date_posted": "2027-01-01",
+  "first_seen_at": "2027-01-01T18:17:42Z",
+  "last_seen_at": "2027-01-01T18:17:42Z",
+  "sources": [
+   {
+    "platform": "Dice",
+    "url": "https://www.dice.com/job-detail/30f2a552-17ca-4c84-84ae-450d13649686",
+    "seen_day": "2027-01-01"
+   }
+  ]
+ },
+ {
+  "id": 1333,
+  "title": "Staff Machine Learning Engineer - VoIP Infrastructure",
+  "company": "ServiceNow, Inc.",
+  "location": "Santa Clara, California, USA",
+  "category": "AI/ML",
+  "is_remote": false,
+  "salary_min": 176100.0,
+  "salary_max": 308200.0,
+  "salary_interval": "yearly",
+  "salary_currency": "USD",
+  "salary_annual": 308200.0,
+  "dedupe_key": "servicenow|staff machine learning engineer voip infrastructure|santa clara ca",
+  "date_posted": "2027-01-01",
+  "first_seen_at": "2027-01-01T18:17:42Z",
+  "last_seen_at": "2027-01-01T18:17:42Z",
+  "sources": [
+   {
+    "platform": "Dice",
+    "url": "https://www.dice.com/job-detail/f2b789cc-1e7c-47e1-9345-b4d4771d9ec7",
+    "seen_day": "2027-01-01"
+   }
+  ]
+ },
+ {
+  "id": 1334,
+  "title": "Staff AI Engineer, Agentic AI Harness & Quality - Moveworks",
+  "company": "ServiceNow, Inc.",
+  "location": "Mountain View, California, USA",
+  "category": "AI/ML",
+  "is_remote": false,
+  "salary_min": 176100.0,
+  "salary_max": 308200.0,
+  "salary_interval": "yearly",
+  "salary_currency": "USD",
+  "salary_annual": 308200.0,
+  "dedupe_key": "servicenow|staff ai engineer agentic ai harness and quality moveworks|mountain view ca",
+  "date_posted": "2027-01-01",
+  "first_seen_at": "2027-01-01T18:17:42Z",
+  "last_seen_at": "2027-01-01T18:17:42Z",
+  "sources": [
+   {
+    "platform": "Dice",
+    "url": "https://www.dice.com/job-detail/787484fd-9fc3-49f8-802b-0cb494d5d004",
+    "seen_day": "2027-01-01"
+   }
+  ]
+ },
+ {
+  "id": 1335,
+  "title": "Data Engineer Databricks Junior 6685235",
+  "company": "Accenture LLP",
+  "location": "Walnut Creek, California, USA",
+  "category": "Data Engineer",
+  "is_remote": true,
+  "salary_min": 22.4,
+  "salary_max": 32.4,
+  "salary_interval": "hourly",
+  "salary_currency": "USD",
+  "salary_annual": 67392.0,
+  "dedupe_key": "accenture|data engineer databricks junior 6685235|walnut creek ca",
+  "date_posted": "2027-01-01",
+  "first_seen_at": "2027-01-01T18:17:42Z",
+  "last_seen_at": "2027-01-01T18:17:42Z",
+  "sources": [
+   {
+    "platform": "Dice",
+    "url": "https://www.dice.com/job-detail/c4a4241a-6a19-4e9f-b6c3-6618bb4cc3bf",
+    "seen_day": "2027-01-01"
+   }
+  ]
+ },
+ {
+  "id": 1336,
+  "title": "Senior Data Engineer",
+  "company": "LaunchCode",
+  "location": "St. Louis, Missouri, USA",
+  "category": "Data Engineer",
+  "is_remote": false,
+  "salary_min": null,
+  "salary_max": null,
+  "salary_interval": null,
+  "salary_currency": null,
+  "salary_annual": null,
+  "dedupe_key": "launchcode|senior data engineer|st louis mo",
+  "date_posted": "2027-01-01",
+  "first_seen_at": "2027-01-01T18:17:42Z",
+  "last_seen_at": "2027-01-01T18:17:42Z",
+  "sources": [
+   {
+    "platform": "Dice",
+    "url": "https://www.dice.com/job-detail/245a4735-89a1-4cfb-a02c-8e6b1ec524c4",
+    "seen_day": "2027-01-01"
+   }
+  ]
+ },
+ {
+  "id": 1337,
+  "title": "Senior Data Infrastructure and Quality Engineer",
+  "company": "Ouster",
+  "location": "San Francisco, California, USA",
+  "category": "AI/ML",
+  "is_remote": false,
+  "salary_min": null,
+  "salary_max": null,
+  "salary_interval": null,
+  "salary_currency": null,
+  "salary_annual": null,
+  "dedupe_key": "ouster|senior data infrastructure and quality engineer|san francisco ca",
+  "date_posted": "2027-01-01",
+  "first_seen_at": "2027-01-01T18:17:42Z",
+  "last_seen_at": "2027-01-01T18:17:42Z",
+  "sources": [
+   {
+    "platform": "Dice",
+    "url": "https://www.dice.com/job-detail/f4510b50-001b-4c73-ac24-0514b79e1e56",
+    "seen_day": "2027-01-01"
+   }
+  ]
+ },
+ {
+  "id": 1338,
+  "title": "Data Engineer I",
+  "company": "Northwestern Mutual",
+  "location": "Milwaukee, Wisconsin, USA",
+  "category": "Data Engineer",
+  "is_remote": false,
+  "salary_min": 75600.0,
+  "salary_max": 75600.0,
+  "salary_interval": "yearly",
+  "salary_currency": "USD",
+  "salary_annual": 75600.0,
+  "dedupe_key": "northwestern mutual|data engineer i|milwaukee wi",
+  "date_posted": "2027-01-01",
+  "first_seen_at": "2027-01-01T18:17:42Z",
+  "last_seen_at": "2027-01-01T18:17:42Z",
+  "sources": [
+   {
+    "platform": "Dice",
+    "url": "https://www.dice.com/job-detail/dedc77c3-b0f4-4715-8bf7-d3cb88b06cf0",
+    "seen_day": "2027-01-01"
+   }
+  ]
+ },
+ {
+  "id": 1339,
+  "title": "Software Engineer - Data Engineering",
+  "company": "Akuna Capital",
+  "location": "Chicago, Illinois, USA",
+  "category": "Data Engineer",
+  "is_remote": false,
+  "salary_min": 150000.0,
+  "salary_max": 150000.0,
+  "salary_interval": "yearly",
+  "salary_currency": "USD",
+  "salary_annual": 150000.0,
+  "dedupe_key": "akuna capital|software engineer data engineering|chicago il",
+  "date_posted": "2027-01-01",
+  "first_seen_at": "2027-01-01T18:17:42Z",
+  "last_seen_at": "2027-01-01T18:17:42Z",
+  "sources": [
+   {
+    "platform": "Dice",
+    "url": "https://www.dice.com/job-detail/621b6d5d-0a83-4a3f-a4be-b7ccf08651b2",
+    "seen_day": "2027-01-01"
+   }
+  ]
+ },
+ {
+  "id": 1340,
+  "title": "Forward Deployed Data Engineer - Hybrid (Acton, MA or San Diego, CA)",
+  "company": "Insulet",
+  "location": "Acton, Massachusetts, USA",
+  "category": "Data Engineer",
+  "is_remote": false,
+  "salary_min": 143700.0,
+  "salary_max": 143700.0,
+  "salary_interval": "yearly",
+  "salary_currency": "USD",
+  "salary_annual": 143700.0,
+  "dedupe_key": "insulet|forward deployed data engineer hybrid acton ma or san diego ca|acton ma",
+  "date_posted": "2027-01-01",
+  "first_seen_at": "2027-01-01T18:17:42Z",
+  "last_seen_at": "2027-01-01T18:17:42Z",
+  "sources": [
+   {
+    "platform": "Dice",
+    "url": "https://www.dice.com/job-detail/da9abb28-a942-4531-9956-1554105e57d8",
+    "seen_day": "2027-01-01"
+   }
+  ]
+ },
+ {
+  "id": 1341,
+  "title": "Principal Data Migration Engineer",
+  "company": "OutSystems",
+  "location": "San Francisco, California, USA",
+  "category": "Data Engineer",
+  "is_remote": false,
+  "salary_min": null,
+  "salary_max": null,
+  "salary_interval": null,
+  "salary_currency": null,
+  "salary_annual": null,
+  "dedupe_key": "outsystems|principal data migration engineer|san francisco ca",
+  "date_posted": "2027-01-01",
+  "first_seen_at": "2027-01-01T18:17:42Z",
+  "last_seen_at": "2027-01-01T18:17:42Z",
+  "sources": [
+   {
+    "platform": "Dice",
+    "url": "https://www.dice.com/job-detail/536aa3b3-3669-41ce-ab93-2258d450f6b0",
+    "seen_day": "2027-01-01"
+   }
+  ]
+ },
+ {
+  "id": 1342,
+  "title": "Staff Data Engineer",
+  "company": "PayPal, Inc.",
+  "location": "San Jose, California, USA",
+  "category": "Data Engineer",
+  "is_remote": false,
+  "salary_min": null,
+  "salary_max": null,
+  "salary_interval": null,
+  "salary_currency": null,
+  "salary_annual": null,
+  "dedupe_key": "paypal|staff data engineer|san jose ca",
+  "date_posted": "2027-01-01",
+  "first_seen_at": "2027-01-01T18:17:42Z",
+  "last_seen_at": "2027-01-01T18:17:42Z",
+  "sources": [
+   {
+    "platform": "Dice",
+    "url": "https://www.dice.com/job-detail/102563ba-9e7d-46e9-9cdf-5b66a91c478b",
+    "seen_day": "2027-01-01"
+   }
+  ]
+ },
+ {
+  "id": 1343,
+  "title": "Sr Data Engineer",
+  "company": "PayPal, Inc.",
+  "location": "San Jose, California, USA",
+  "category": "Data Engineer",
+  "is_remote": false,
+  "salary_min": null,
+  "salary_max": null,
+  "salary_interval": null,
+  "salary_currency": null,
+  "salary_annual": null,
+  "dedupe_key": "paypal|senior data engineer|san jose ca",
+  "date_posted": "2027-01-01",
+  "first_seen_at": "2027-01-01T18:17:42Z",
+  "last_seen_at": "2027-01-01T18:17:42Z",
+  "sources": [
+   {
+    "platform": "Dice",
+    "url": "https://www.dice.com/job-detail/94058258-176a-411f-8cf4-d005f65cbd6d",
+    "seen_day": "2027-01-01"
+   }
+  ]
+ },
+ {
+  "id": 1344,
+  "title": "Data Engineer - VC Backed Startups",
+  "company": "SignalFire",
+  "location": "San Francisco, California, USA",
+  "category": "Data Engineer",
+  "is_remote": false,
+  "salary_min": null,
+  "salary_max": null,
+  "salary_interval": null,
+  "salary_currency": null,
+  "salary_annual": null,
+  "dedupe_key": "signalfire|data engineer vc backed startups|san francisco ca",
+  "date_posted": "2027-01-01",
+  "first_seen_at": "2027-01-01T18:17:42Z",
+  "last_seen_at": "2027-01-01T18:17:42Z",
+  "sources": [
+   {
+    "platform": "Dice",
+    "url": "https://www.dice.com/job-detail/ddf7c2be-db48-4dcd-a920-4258bab0a842",
+    "seen_day": "2027-01-01"
+   }
+  ]
+ },
+ {
+  "id": 1345,
+  "title": "Data Engineer Architect / Remote",
+  "company": "Apetan Consulting",
+  "location": "Jackson Township, New Jersey, USA",
+  "category": "Data Engineer",
+  "is_remote": false,
+  "salary_min": null,
+  "salary_max": null,
+  "salary_interval": null,
+  "salary_currency": null,
+  "salary_annual": null,
+  "dedupe_key": "apetan consulting|data engineer architect remote|jackson township nj",
+  "date_posted": "2027-01-01",
+  "first_seen_at": "2027-01-01T18:17:42Z",
+  "last_seen_at": "2027-01-01T18:17:42Z",
+  "sources": [
+   {
+    "platform": "Dice",
+    "url": "https://www.dice.com/job-detail/a720513a-c84b-4f95-99b3-3d51839076b9",
+    "seen_day": "2027-01-01"
+   }
+  ]
+ },
+ {
+  "id": 1346,
+  "title": "Senior Data Engineer",
+  "company": "Mom\\'s Meals",
+  "location": "Ankeny, Iowa, USA",
+  "category": "Data Engineer",
+  "is_remote": false,
+  "salary_min": null,
+  "salary_max": null,
+  "salary_interval": null,
+  "salary_currency": null,
+  "salary_annual": null,
+  "dedupe_key": "mom s meals|senior data engineer|ankeny ia",
+  "date_posted": "2027-01-01",
+  "first_seen_at": "2027-01-01T18:17:42Z",
+  "last_seen_at": "2027-01-01T18:17:42Z",
+  "sources": [
+   {
+    "platform": "Dice",
+    "url": "https://www.dice.com/direct-apply/4fcc3f4a-cd4f-4125-9d4f-4dbd1ea02063",
+    "seen_day": "2027-01-01"
+   }
+  ]
+ },
+ {
+  "id": 1347,
+  "title": "Data Engineer II",
+  "company": "Northwestern Mutual",
+  "location": "Milwaukee, Wisconsin, USA",
+  "category": "Data Engineer",
+  "is_remote": false,
+  "salary_min": 89360.0,
+  "salary_max": 89360.0,
+  "salary_interval": "yearly",
+  "salary_currency": "USD",
+  "salary_annual": 89360.0,
+  "dedupe_key": "northwestern mutual|data engineer ii|milwaukee wi",
+  "date_posted": "2026-12-31",
+  "first_seen_at": "2027-01-01T18:17:42Z",
+  "last_seen_at": "2027-01-01T18:17:42Z",
+  "sources": [
+   {
+    "platform": "Dice",
+    "url": "https://www.dice.com/job-detail/2679fcfe-5ae0-454f-9077-2594efbfaa92",
+    "seen_day": "2027-01-01"
+   }
+  ]
+ },
+ {
+  "id": 1348,
+  "title": "Data & BI Solutions Engineer - Remote",
+  "company": "ApTask Global Workforce",
+  "location": "Rahway, New Jersey, USA",
+  "category": "Data Engineer",
+  "is_remote": true,
+  "salary_min": 55.41,
+  "salary_max": 55.41,
+  "salary_interval": "hourly",
+  "salary_currency": "USD",
+  "salary_annual": 115252.79999999999,
+  "dedupe_key": "aptask global workforce|data and bi solutions engineer remote|rahway nj",
+  "date_posted": "2026-12-31",
+  "first_seen_at": "2027-01-01T18:17:42Z",
+  "last_seen_at": "2027-01-01T18:17:42Z",
+  "sources": [
+   {
+    "platform": "Dice",
+    "url": "https://www.dice.com/job-detail/ce36c3d0-ad8d-4aea-8ce7-87d7d2d019f8",
+    "seen_day": "2027-01-01"
+   }
+  ]
+ },
+ {
+  "id": 1349,
+  "title": "Data Engineer",
+  "company": "SGS Consulting",
+  "location": null,
+  "category": "Data Engineer",
+  "is_remote": true,
+  "salary_min": null,
+  "salary_max": null,
+  "salary_interval": null,
+  "salary_currency": null,
+  "salary_annual": null,
+  "dedupe_key": "sgs consulting|data engineer|",
+  "date_posted": "2026-12-31",
+  "first_seen_at": "2027-01-01T18:17:42Z",
+  "last_seen_at": "2027-01-01T18:17:42Z",
+  "sources": [
+   {
+    "platform": "Dice",
+    "url": "https://www.dice.com/job-detail/4c000815-fe45-4841-9bff-939881ca0686",
+    "seen_day": "2027-01-01"
+   }
+  ]
+ },
+ {
+  "id": 1350,
+  "title": "Data Engineer Architect",
+  "company": "Apex Systems",
+  "location": "Charlotte, North Carolina, USA",
+  "category": "Data Engineer",
+  "is_remote": false,
+  "salary_min": 68.0,
+  "salary_max": 70.0,
+  "salary_interval": "hourly",
+  "salary_currency": "USD",
+  "salary_annual": 145600.0,
+  "dedupe_key": "apex systems|data engineer architect|charlotte nc",
+  "date_posted": "2026-12-31",
+  "first_seen_at": "2027-01-01T18:17:42Z",
+  "last_seen_at": "2027-01-01T18:17:42Z",
+  "sources": [
+   {
+    "platform": "Dice",
+    "url": "https://www.dice.com/job-detail/c8869ba8-5800-4d1c-8d1d-65fa65bf8c80",
+    "seen_day": "2027-01-01"
+   }
+  ]
+ },
+ {
+  "id": 1351,
+  "title": "Hybrid Data Engineer / Data Scientist-Revenue Recognition",
+  "company": "Apex Systems",
+  "location": "Woonsocket, Rhode Island, USA",
+  "category": "Data Engineer",
+  "is_remote": false,
+  "salary_min": 65.0,
+  "salary_max": 75.0,
+  "salary_interval": "hourly",
+  "salary_currency": "USD",
+  "salary_annual": 156000.0,
+  "dedupe_key": "apex systems|hybrid data engineer data scientist revenue recognition|woonsocket ri",
+  "date_posted": "2026-12-31",
+  "first_seen_at": "2027-01-01T18:17:42Z",
+  "last_seen_at": "2027-01-01T18:17:42Z",
+  "sources": [
+   {
+    "platform": "Dice",
+    "url": "https://www.dice.com/job-detail/0550c75c-f5d4-4629-b024-68d4b45a99ef",
+    "seen_day": "2027-01-01"
+   }
+  ]
+ },
+ {
+  "id": 1352,
+  "title": "Principal Data Engineering",
+  "company": "Thinking Minds Inc.",
+  "location": "Atlanta, Georgia, USA",
+  "category": "Data Engineer",
+  "is_remote": false,
+  "salary_min": null,
+  "salary_max": null,
+  "salary_interval": null,
+  "salary_currency": null,
+  "salary_annual": null,
+  "dedupe_key": "thinking minds|principal data engineering|atlanta ga",
+  "date_posted": "2026-12-31",
+  "first_seen_at": "2027-01-01T18:17:42Z",
+  "last_seen_at": "2027-01-01T18:17:42Z",
+  "sources": [
+   {
+    "platform": "Dice",
+    "url": "https://www.dice.com/job-detail/3c4af76a-064a-434b-bb13-c87a6c6d4ee5",
+    "seen_day": "2027-01-01"
+   }
+  ]
+ },
+ {
+  "id": 1353,
+  "title": "Data Engineer",
+  "company": "Union Planters Bank",
+  "location": "Birmingham, Alabama, USA",
+  "category": "Data Engineer",
+  "is_remote": false,
+  "salary_min": null,
+  "salary_max": null,
+  "salary_interval": null,
+  "salary_currency": null,
+  "salary_annual": null,
+  "dedupe_key": "union planters bank|data engineer|birmingham al",
+  "date_posted": "2026-12-31",
+  "first_seen_at": "2027-01-01T18:17:42Z",
+  "last_seen_at": "2027-01-01T18:17:42Z",
+  "sources": [
+   {
+    "platform": "Dice",
+    "url": "https://www.dice.com/job-detail/2b308f98-1645-46af-92f3-25ce3069ba53",
+    "seen_day": "2027-01-01"
+   }
+  ]
+ },
+ {
+  "id": 1354,
+  "title": "Data Engineer",
+  "company": "Booz Allen Hamilton",
+  "location": "Arlington, Virginia, USA",
+  "category": "Data Engineer",
+  "is_remote": false,
+  "salary_min": 62000.0,
+  "salary_max": 141000.0,
+  "salary_interval": "yearly",
+  "salary_currency": "USD",
+  "salary_annual": 141000.0,
+  "dedupe_key": "booz allen hamilton|data engineer|arlington va",
+  "date_posted": "2026-12-31",
+  "first_seen_at": "2027-01-01T18:17:42Z",
+  "last_seen_at": "2027-01-01T18:17:42Z",
+  "sources": [
+   {
+    "platform": "Dice",
+    "url": "https://www.dice.com/job-detail/1ed2e875-87aa-4d3b-8af3-2553b954ea08",
+    "seen_day": "2027-01-01"
+   }
+  ]
+ },
+ {
+  "id": 1355,
+  "title": "Senior Software Engineer, Java | Compliance",
+  "company": "NinjaOne",
+  "location": "California, USA",
+  "category": "Java",
+  "is_remote": false,
+  "salary_min": 140000.0,
+  "salary_max": 200000.0,
+  "salary_interval": "yearly",
+  "salary_currency": "USD",
+  "salary_annual": 200000.0,
+  "dedupe_key": "ninjaone|senior software engineer java compliance|ca",
+  "date_posted": "2027-01-01",
+  "first_seen_at": "2027-01-01T18:17:42Z",
+  "last_seen_at": "2027-01-01T18:17:42Z",
+  "sources": [
+   {
+    "platform": "Dice",
+    "url": "https://www.dice.com/job-detail/eaee6d7c-97d1-4529-93f7-1bc35882d103",
+    "seen_day": "2027-01-01"
+   }
+  ]
+ },
+ {
+  "id": 1356,
+  "title": "Software Engineer (Java/Spring Boot, Azure Cloud & DevOps)",
+  "company": "StaffRight Associates, LLC",
+  "location": "Buffalo, New York, USA",
+  "category": "Java",
+  "is_remote": false,
+  "salary_min": null,
+  "salary_max": null,
+  "salary_interval": null,
+  "salary_currency": null,
+  "salary_annual": null,
+  "dedupe_key": "staffright associates|software engineer java spring boot azure cloud and devops|buffalo ny",
+  "date_posted": "2027-01-01",
+  "first_seen_at": "2027-01-01T18:17:42Z",
+  "last_seen_at": "2027-01-01T18:17:42Z",
+  "sources": [
+   {
+    "platform": "Dice",
+    "url": "https://www.dice.com/job-detail/f393889d-ac4d-4839-bdf6-91e5325600aa",
+    "seen_day": "2027-01-01"
+   }
+  ]
+ },
+ {
+  "id": 1357,
+  "title": "Full-Stack Java React Software Engineer III",
+  "company": "JPMorgan Chase & Co.",
+  "location": "Wilmington, North Carolina, USA",
+  "category": "Java",
+  "is_remote": false,
+  "salary_min": null,
+  "salary_max": null,
+  "salary_interval": null,
+  "salary_currency": null,
+  "salary_annual": null,
+  "dedupe_key": "jpmorgan chase and|full stack java react software engineer iii|wilmington nc",
+  "date_posted": "2027-01-01",
+  "first_seen_at": "2027-01-01T18:17:42Z",
+  "last_seen_at": "2027-01-01T18:17:42Z",
+  "sources": [
+   {
+    "platform": "Dice",
+    "url": "https://www.dice.com/job-detail/d61cca0c-2355-4177-94c9-93322a669514",
+    "seen_day": "2027-01-01"
+   }
+  ]
+ },
+ {
+  "id": 1358,
+  "title": "Full-Stack Java React Software Engineer III",
+  "company": "JPMorgan Chase & Co.",
+  "location": "Hoboken, New Jersey, USA",
+  "category": "Java",
+  "is_remote": false,
+  "salary_min": null,
+  "salary_max": null,
+  "salary_interval": null,
+  "salary_currency": null,
+  "salary_annual": null,
+  "dedupe_key": "jpmorgan chase and|full stack java react software engineer iii|hoboken nj",
+  "date_posted": "2027-01-01",
+  "first_seen_at": "2027-01-01T18:17:42Z",
+  "last_seen_at": "2027-01-01T18:17:42Z",
+  "sources": [
+   {
+    "platform": "Dice",
+    "url": "https://www.dice.com/job-detail/549de37d-0089-42ea-aec2-6e390cd9f907",
+    "seen_day": "2027-01-01"
+   }
+  ]
+ },
+ {
+  "id": 1359,
+  "title": "Sr Backend Engineer - Java",
+  "company": "PayPal, Inc.",
+  "location": "San Jose, California, USA",
+  "category": "Java",
+  "is_remote": false,
+  "salary_min": null,
+  "salary_max": null,
+  "salary_interval": null,
+  "salary_currency": null,
+  "salary_annual": null,
+  "dedupe_key": "paypal|senior backend engineer java|san jose ca",
+  "date_posted": "2027-01-01",
+  "first_seen_at": "2027-01-01T18:17:42Z",
+  "last_seen_at": "2027-01-01T18:17:42Z",
+  "sources": [
+   {
+    "platform": "Dice",
+    "url": "https://www.dice.com/job-detail/ba839aa2-ac3b-4d8e-8bd6-6cd7b1c684a7",
+    "seen_day": "2027-01-01"
+   }
+  ]
+ },
+ {
+  "id": 1360,
+  "title": "Senior Java Full-Stack Developer / Remote",
+  "company": "Apetan Consulting",
+  "location": "Jackson Township, New Jersey, USA",
+  "category": "Java",
+  "is_remote": false,
+  "salary_min": null,
+  "salary_max": null,
+  "salary_interval": null,
+  "salary_currency": null,
+  "salary_annual": null,
+  "dedupe_key": "apetan consulting|senior java full stack developer remote|jackson township nj",
+  "date_posted": "2027-01-01",
+  "first_seen_at": "2027-01-01T18:17:42Z",
+  "last_seen_at": "2027-01-01T18:17:42Z",
+  "sources": [
+   {
+    "platform": "Dice",
+    "url": "https://www.dice.com/job-detail/4ac00e6d-8517-4bde-918c-dabfc52917b7",
+    "seen_day": "2027-01-01"
+   }
+  ]
+ },
+ {
+  "id": 1361,
+  "title": "Full-Stack Java React Software Engineer III",
+  "company": "JPMorgan Chase & Co.",
+  "location": "Wilmington, Delaware, USA",
+  "category": "Java",
+  "is_remote": false,
+  "salary_min": null,
+  "salary_max": null,
+  "salary_interval": null,
+  "salary_currency": null,
+  "salary_annual": null,
+  "dedupe_key": "jpmorgan chase and|full stack java react software engineer iii|wilmington de",
+  "date_posted": "2026-12-31",
+  "first_seen_at": "2027-01-01T18:17:42Z",
+  "last_seen_at": "2027-01-01T18:17:42Z",
+  "sources": [
+   {
+    "platform": "Dice",
+    "url": "https://www.dice.com/job-detail/9fa63c59-38f0-4f0b-851c-4d0f58c2daac",
+    "seen_day": "2027-01-01"
+   }
+  ]
+ },
+ {
+  "id": 1362,
+  "title": "Lead Java Developer",
+  "company": "TEKsystems c/o Allegis Group",
+  "location": "Sioux Falls, South Dakota, USA",
+  "category": "Java",
+  "is_remote": false,
+  "salary_min": 125000.0,
+  "salary_max": 150000.0,
+  "salary_interval": "yearly",
+  "salary_currency": "USD",
+  "salary_annual": 150000.0,
+  "dedupe_key": "teksystems c o allegis group|lead java developer|sioux falls sd",
+  "date_posted": "2026-12-31",
+  "first_seen_at": "2027-01-01T18:17:42Z",
+  "last_seen_at": "2027-01-01T18:17:42Z",
+  "sources": [
+   {
+    "platform": "Dice",
+    "url": "https://www.dice.com/job-detail/9171ea70-2c18-43a1-805f-32c8d0359f20",
+    "seen_day": "2027-01-01"
+   }
+  ]
+ },
+ {
+  "id": 1363,
+  "title": "IT - Java Developer - Senior",
+  "company": "Randstad Digital",
+  "location": "Southlake, Texas, USA",
+  "category": "Java",
+  "is_remote": false,
+  "salary_min": null,
+  "salary_max": null,
+  "salary_interval": null,
+  "salary_currency": null,
+  "salary_annual": null,
+  "dedupe_key": "randstad digital|it java developer senior|southlake tx",
+  "date_posted": "2026-12-31",
+  "first_seen_at": "2027-01-01T18:17:42Z",
+  "last_seen_at": "2027-01-01T18:17:42Z",
+  "sources": [
+   {
+    "platform": "Dice",
+    "url": "https://www.dice.com/job-detail/930bab70-1687-4f3a-8037-0dca310bf75f",
+    "seen_day": "2027-01-01"
+   }
+  ]
+ },
+ {
+  "id": 1364,
+  "title": "Senior Machine Learning Engineer",
+  "company": "WorldQuant",
+  "location": "New York, New York, USA",
+  "category": "AI/ML",
+  "is_remote": false,
+  "salary_min": 175000.0,
+  "salary_max": 250000.0,
+  "salary_interval": "yearly",
+  "salary_currency": "USD",
+  "salary_annual": 250000.0,
+  "dedupe_key": "worldquant|senior machine learning engineer|new york ny",
+  "date_posted": "2027-01-01",
+  "first_seen_at": "2027-01-01T18:17:42Z",
+  "last_seen_at": "2027-01-01T18:17:42Z",
+  "sources": [
+   {
+    "platform": "Dice",
+    "url": "https://www.dice.com/job-detail/6993e05a-94b7-482a-a43c-50353be22a95",
+    "seen_day": "2027-01-01"
+   }
+  ]
+ },
+ {
+  "id": 1365,
+  "title": "Senior Python Software Engineer (Onsite)",
+  "company": "Freddie Mac",
+  "location": "McLean, Texas, USA",
+  "category": "Python",
+  "is_remote": false,
+  "salary_min": 130000.0,
+  "salary_max": 196000.0,
+  "salary_interval": "yearly",
+  "salary_currency": "USD",
+  "salary_annual": 196000.0,
+  "dedupe_key": "freddie mac|senior python software engineer onsite|mclean tx",
+  "date_posted": "2027-01-01",
+  "first_seen_at": "2027-01-01T18:17:42Z",
+  "last_seen_at": "2027-01-01T18:17:42Z",
+  "sources": [
+   {
+    "platform": "Dice",
+    "url": "https://www.dice.com/job-detail/213d4920-5b31-47fe-ae2c-cf102e35ae09",
+    "seen_day": "2027-01-01"
+   }
+  ]
+ },
+ {
+  "id": 1366,
+  "title": "Software Engineer, Backend Python",
+  "company": "PayPal, Inc.",
+  "location": "Austin, Texas, USA",
+  "category": "Python",
+  "is_remote": false,
+  "salary_min": null,
+  "salary_max": null,
+  "salary_interval": null,
+  "salary_currency": null,
+  "salary_annual": null,
+  "dedupe_key": "paypal|software engineer backend python|austin tx",
+  "date_posted": "2027-01-01",
+  "first_seen_at": "2027-01-01T18:17:42Z",
+  "last_seen_at": "2027-01-01T18:17:42Z",
+  "sources": [
+   {
+    "platform": "Dice",
+    "url": "https://www.dice.com/job-detail/67165808-421b-4ecc-bedd-104f91219d73",
+    "seen_day": "2027-01-01"
+   }
+  ]
+ },
+ {
+  "id": 1367,
+  "title": "Senior Python Engineer/Developer",
+  "company": "Galax-Esystems Corp",
+  "location": "Pasadena, California, USA",
+  "category": "Python",
+  "is_remote": false,
+  "salary_min": null,
+  "salary_max": null,
+  "salary_interval": null,
+  "salary_currency": null,
+  "salary_annual": null,
+  "dedupe_key": "galax esystems|senior python engineer developer|pasadena ca",
+  "date_posted": "2026-12-31",
+  "first_seen_at": "2027-01-01T18:17:42Z",
+  "last_seen_at": "2027-01-01T18:17:42Z",
+  "sources": [
+   {
+    "platform": "Dice",
+    "url": "https://www.dice.com/job-detail/b01bdaaf-0cd8-4267-acb4-3be05467af53",
+    "seen_day": "2027-01-01"
+   }
+  ]
+ },
+ {
+  "id": 1368,
+  "title": "Applied Researcher 5",
+  "company": "Capital One",
+  "location": "New York, New York, USA",
+  "category": "AI/ML",
+  "is_remote": false,
+  "salary_min": null,
+  "salary_max": null,
+  "salary_interval": null,
+  "salary_currency": null,
+  "salary_annual": null,
+  "dedupe_key": "capital one|applied researcher 5|new york ny",
+  "date_posted": "2027-01-01",
+  "first_seen_at": "2027-01-01T18:17:42Z",
+  "last_seen_at": "2027-01-01T18:17:42Z",
+  "sources": [
+   {
+    "platform": "Dice",
+    "url": "https://www.dice.com/direct-apply/31ad6f1f-cb77-4078-afe5-9c76c2169d77",
+    "seen_day": "2027-01-01"
+   }
+  ]
+ },
+ {
+  "id": 1369,
+  "title": "Sr Machine Learning Engineer",
+  "company": "PayPal, Inc.",
+  "location": "San Jose, California, USA",
+  "category": "AI/ML",
+  "is_remote": false,
+  "salary_min": null,
+  "salary_max": null,
+  "salary_interval": null,
+  "salary_currency": null,
+  "salary_annual": null,
+  "dedupe_key": "paypal|senior machine learning engineer|san jose ca",
+  "date_posted": "2027-01-01",
+  "first_seen_at": "2027-01-01T18:17:42Z",
+  "last_seen_at": "2027-01-01T18:17:42Z",
+  "sources": [
+   {
+    "platform": "Dice",
+    "url": "https://www.dice.com/job-detail/92b8dd72-6ccf-4ef1-9893-397655cd3996",
+    "seen_day": "2027-01-01"
+   }
+  ]
+ },
+ {
+  "id": 1370,
+  "title": "Machine Learning Engineer PhD Intern - Summer 2027",
+  "company": "PayPal, Inc.",
+  "location": "San Jose, California, USA",
+  "category": "AI/ML",
+  "is_remote": false,
+  "salary_min": null,
+  "salary_max": null,
+  "salary_interval": null,
+  "salary_currency": null,
+  "salary_annual": null,
+  "dedupe_key": "paypal|machine learning engineer phd intern summer 2027|san jose ca",
+  "date_posted": "2027-01-01",
+  "first_seen_at": "2027-01-01T18:17:42Z",
+  "last_seen_at": "2027-01-01T18:17:42Z",
+  "sources": [
+   {
+    "platform": "Dice",
+    "url": "https://www.dice.com/job-detail/9a3eaa79-7f65-4cc3-850b-bb5daf8f8146",
+    "seen_day": "2027-01-01"
+   }
+  ]
+ },
+ {
+  "id": 1371,
+  "title": "Staff Machine Learning Engineer",
+  "company": "PayPal, Inc.",
+  "location": "San Jose, California, USA",
+  "category": "AI/ML",
+  "is_remote": false,
+  "salary_min": null,
+  "salary_max": null,
+  "salary_interval": null,
+  "salary_currency": null,
+  "salary_annual": null,
+  "dedupe_key": "paypal|staff machine learning engineer|san jose ca",
+  "date_posted": "2027-01-01",
+  "first_seen_at": "2027-01-01T18:17:42Z",
+  "last_seen_at": "2027-01-01T18:17:42Z",
+  "sources": [
+   {
+    "platform": "Dice",
+    "url": "https://www.dice.com/job-detail/7e854690-c349-4a93-b5af-11956f7affe7",
+    "seen_day": "2027-01-01"
+   }
+  ]
+ },
+ {
+  "id": 1372,
+  "title": "Sr Staff Machine Learning Engineer",
+  "company": "PayPal, Inc.",
+  "location": "San Jose, California, USA",
+  "category": "AI/ML",
+  "is_remote": false,
+  "salary_min": null,
+  "salary_max": null,
+  "salary_interval": null,
+  "salary_currency": null,
+  "salary_annual": null,
+  "dedupe_key": "paypal|senior staff machine learning engineer|san jose ca",
+  "date_posted": "2027-01-01",
+  "first_seen_at": "2027-01-01T18:17:42Z",
+  "last_seen_at": "2027-01-01T18:17:42Z",
+  "sources": [
+   {
+    "platform": "Dice",
+    "url": "https://www.dice.com/job-detail/b284d79e-b136-43e4-a663-22da97b9b57b",
+    "seen_day": "2027-01-01"
+   }
+  ]
+ },
+ {
+  "id": 1373,
+  "title": "Manager, Machine Learning Engineering",
+  "company": "PayPal, Inc.",
+  "location": "San Jose, California, USA",
+  "category": "AI/ML",
+  "is_remote": false,
+  "salary_min": null,
+  "salary_max": null,
+  "salary_interval": null,
+  "salary_currency": null,
+  "salary_annual": null,
+  "dedupe_key": "paypal|manager machine learning engineering|san jose ca",
+  "date_posted": "2027-01-01",
+  "first_seen_at": "2027-01-01T18:17:42Z",
+  "last_seen_at": "2027-01-01T18:17:42Z",
+  "sources": [
+   {
+    "platform": "Dice",
+    "url": "https://www.dice.com/job-detail/62f7fc68-c863-45ee-b1ea-6909837fc320",
+    "seen_day": "2027-01-01"
+   }
+  ]
+ },
+ {
+  "id": 1374,
+  "title": "Staff Machine Learning Engineer - Machine Learning - Search Relevance",
+  "company": "ServiceNow, Inc.",
+  "location": "Mountain View, California, USA",
+  "category": "AI/ML",
+  "is_remote": false,
+  "salary_min": 176100.0,
+  "salary_max": 308200.0,
+  "salary_interval": "yearly",
+  "salary_currency": "USD",
+  "salary_annual": 308200.0,
+  "dedupe_key": "servicenow|staff machine learning engineer machine learning search relevance|mountain view ca",
+  "date_posted": "2027-01-01",
+  "first_seen_at": "2027-01-01T18:17:42Z",
+  "last_seen_at": "2027-01-01T18:17:42Z",
+  "sources": [
+   {
+    "platform": "Dice",
+    "url": "https://www.dice.com/job-detail/7de00b70-a185-4aef-bee8-059807aaaf97",
+    "seen_day": "2027-01-01"
+   }
+  ]
+ },
+ {
+  "id": 1375,
+  "title": "Staff Machine Learning Engineer - Machine Learning",
+  "company": "ServiceNow, Inc.",
+  "location": "Mountain View, California, USA",
+  "category": "AI/ML",
+  "is_remote": false,
+  "salary_min": 176100.0,
+  "salary_max": 308200.0,
+  "salary_interval": "yearly",
+  "salary_currency": "USD",
+  "salary_annual": 308200.0,
+  "dedupe_key": "servicenow|staff machine learning engineer machine learning|mountain view ca",
+  "date_posted": "2027-01-01",
+  "first_seen_at": "2027-01-01T18:17:42Z",
+  "last_seen_at": "2027-01-01T18:17:42Z",
+  "sources": [
+   {
+    "platform": "Dice",
+    "url": "https://www.dice.com/job-detail/2900a731-0b34-46f4-9b18-c73754690a57",
+    "seen_day": "2027-01-01"
+   }
+  ]
+ },
+ {
+  "id": 1376,
+  "title": "Staff Machine Learning Engineer, Agentic App Platform",
+  "company": "ServiceNow, Inc.",
+  "location": "Mountain View, California, USA",
+  "category": "AI/ML",
+  "is_remote": false,
+  "salary_min": 176100.0,
+  "salary_max": 308200.0,
+  "salary_interval": "yearly",
+  "salary_currency": "USD",
+  "salary_annual": 308200.0,
+  "dedupe_key": "servicenow|staff machine learning engineer agentic app platform|mountain view ca",
+  "date_posted": "2027-01-01",
+  "first_seen_at": "2027-01-01T18:17:42Z",
+  "last_seen_at": "2027-01-01T18:17:42Z",
+  "sources": [
+   {
+    "platform": "Dice",
+    "url": "https://www.dice.com/job-detail/c48f0187-f602-4372-8fe9-5c8fb6b004f3",
+    "seen_day": "2027-01-01"
+   }
+  ]
+ },
+ {
+  "id": 1377,
+  "title": "Staff Machine Learning Engineer, Agent Eval Platform",
+  "company": "ServiceNow, Inc.",
+  "location": "Mountain View, California, USA",
+  "category": "AI/ML",
+  "is_remote": false,
+  "salary_min": 176100.0,
+  "salary_max": 308200.0,
+  "salary_interval": "yearly",
+  "salary_currency": "USD",
+  "salary_annual": 308200.0,
+  "dedupe_key": "servicenow|staff machine learning engineer agent eval platform|mountain view ca",
+  "date_posted": "2027-01-01",
+  "first_seen_at": "2027-01-01T18:17:42Z",
+  "last_seen_at": "2027-01-01T18:17:42Z",
+  "sources": [
+   {
+    "platform": "Dice",
+    "url": "https://www.dice.com/job-detail/8894fa58-d4e2-4391-8057-93d1ad901b4b",
+    "seen_day": "2027-01-01"
+   }
+  ]
+ },
+ {
+  "id": 1378,
+  "title": "Staff Engineer, Machine Learning Systems & Reliability - Moveworks",
+  "company": "ServiceNow, Inc.",
+  "location": "Mountain View, California, USA",
+  "category": "AI/ML",
+  "is_remote": false,
+  "salary_min": null,
+  "salary_max": null,
+  "salary_interval": null,
+  "salary_currency": null,
+  "salary_annual": null,
+  "dedupe_key": "servicenow|staff engineer machine learning systems and reliability moveworks|mountain view ca",
+  "date_posted": "2027-01-01",
+  "first_seen_at": "2027-01-01T18:17:42Z",
+  "last_seen_at": "2027-01-01T18:17:42Z",
+  "sources": [
+   {
+    "platform": "Dice",
+    "url": "https://www.dice.com/job-detail/258fa846-58cd-4fd3-9eee-c667aea48f32",
+    "seen_day": "2027-01-01"
+   }
+  ]
+ },
+ {
+  "id": 1379,
+  "title": "Senior Staff Software Engineer - AI/ML Inference Engineering",
+  "company": "ServiceNow, Inc.",
+  "location": "Santa Clara, California, USA",
+  "category": "AI/ML",
+  "is_remote": false,
+  "salary_min": 201300.0,
+  "salary_max": 352300.0,
+  "salary_interval": "yearly",
+  "salary_currency": "USD",
+  "salary_annual": 352300.0,
+  "dedupe_key": "servicenow|senior staff software engineer ai ml inference engineering|santa clara ca",
+  "date_posted": "2027-01-01",
+  "first_seen_at": "2027-01-01T18:17:42Z",
+  "last_seen_at": "2027-01-01T18:17:42Z",
+  "sources": [
+   {
+    "platform": "Dice",
+    "url": "https://www.dice.com/job-detail/c7ccc91b-7321-409e-adad-82d5a39624b0",
+    "seen_day": "2027-01-01"
+   }
+  ]
+ },
+ {
+  "id": 1380,
+  "title": "Senior Staff Machine Learning Engineer",
+  "company": "ServiceNow, Inc.",
+  "location": "Santa Clara, California, USA",
+  "category": "AI/ML",
+  "is_remote": false,
+  "salary_min": 201300.0,
+  "salary_max": 352300.0,
+  "salary_interval": "yearly",
+  "salary_currency": "USD",
+  "salary_annual": 352300.0,
+  "dedupe_key": "servicenow|senior staff machine learning engineer|santa clara ca",
+  "date_posted": "2027-01-01",
+  "first_seen_at": "2027-01-01T18:17:42Z",
+  "last_seen_at": "2027-01-01T18:17:42Z",
+  "sources": [
+   {
+    "platform": "Dice",
+    "url": "https://www.dice.com/job-detail/87b8e187-37e6-4229-8eea-44dff4aac9d3",
+    "seen_day": "2027-01-01"
+   }
+  ]
+ },
+ {
+  "id": 1381,
+  "title": "Senior Staff Machine Learning Engineer - Machine Learning",
+  "company": "ServiceNow, Inc.",
+  "location": "Santa Clara, California, USA",
+  "category": "AI/ML",
+  "is_remote": false,
+  "salary_min": 201300.0,
+  "salary_max": 352300.0,
+  "salary_interval": "yearly",
+  "salary_currency": "USD",
+  "salary_annual": 352300.0,
+  "dedupe_key": "servicenow|senior staff machine learning engineer machine learning|santa clara ca",
+  "date_posted": "2027-01-01",
+  "first_seen_at": "2027-01-01T18:17:42Z",
+  "last_seen_at": "2027-01-01T18:17:42Z",
+  "sources": [
+   {
+    "platform": "Dice",
+    "url": "https://www.dice.com/job-detail/065ac823-7f47-4e64-98da-68b1ac566df8",
+    "seen_day": "2027-01-01"
+   }
+  ]
+ },
+ {
+  "id": 1382,
+  "title": "Senior Staff Machine Learning Engineer, Agentic Systems - Moveworks",
+  "company": "ServiceNow, Inc.",
+  "location": "Mountain View, California, USA",
+  "category": "AI/ML",
+  "is_remote": false,
+  "salary_min": null,
+  "salary_max": null,
+  "salary_interval": null,
+  "salary_currency": null,
+  "salary_annual": null,
+  "dedupe_key": "servicenow|senior staff machine learning engineer agentic systems moveworks|mountain view ca",
+  "date_posted": "2027-01-01",
+  "first_seen_at": "2027-01-01T18:17:42Z",
+  "last_seen_at": "2027-01-01T18:17:42Z",
+  "sources": [
+   {
+    "platform": "Dice",
+    "url": "https://www.dice.com/job-detail/b0c24e05-d4a9-4af1-8e42-d4a978f8154b",
+    "seen_day": "2027-01-01"
+   }
+  ]
+ },
+ {
+  "id": 1383,
+  "title": "Senior Staff Machine Learning Engineer, Agentic Application",
+  "company": "ServiceNow, Inc.",
+  "location": "Mountain View, California, USA",
+  "category": "AI/ML",
+  "is_remote": false,
+  "salary_min": 201300.0,
+  "salary_max": 352300.0,
+  "salary_interval": "yearly",
+  "salary_currency": "USD",
+  "salary_annual": 352300.0,
+  "dedupe_key": "servicenow|senior staff machine learning engineer agentic application|mountain view ca",
+  "date_posted": "2027-01-01",
+  "first_seen_at": "2027-01-01T18:17:42Z",
+  "last_seen_at": "2027-01-01T18:17:42Z",
+  "sources": [
+   {
+    "platform": "Dice",
+    "url": "https://www.dice.com/job-detail/d0b37711-11a6-49cf-b161-8c262d2fadc6",
+    "seen_day": "2027-01-01"
+   }
+  ]
+ },
+ {
+  "id": 1384,
+  "title": "Senior Staff ML Engineer, AI Safeguards - Moveworks",
+  "company": "ServiceNow, Inc.",
+  "location": "Mountain View, California, USA",
+  "category": "AI/ML",
+  "is_remote": false,
+  "salary_min": 201300.0,
+  "salary_max": 352300.0,
+  "salary_interval": "yearly",
+  "salary_currency": "USD",
+  "salary_annual": 352300.0,
+  "dedupe_key": "servicenow|senior staff ml engineer ai safeguards moveworks|mountain view ca",
+  "date_posted": "2027-01-01",
+  "first_seen_at": "2027-01-01T18:17:42Z",
+  "last_seen_at": "2027-01-01T18:17:42Z",
+  "sources": [
+   {
+    "platform": "Dice",
+    "url": "https://www.dice.com/job-detail/ef23fea4-f0c0-40a8-b139-65c9b7eebb0f",
+    "seen_day": "2027-01-01"
+   }
+  ]
+ },
+ {
+  "id": 1385,
+  "title": "Senior Machine Learning Engineer",
+  "company": "ServiceNow, Inc.",
+  "location": "Santa Clara, California, USA",
+  "category": "AI/ML",
+  "is_remote": false,
+  "salary_min": 161300.0,
+  "salary_max": 274200.0,
+  "salary_interval": "yearly",
+  "salary_currency": "USD",
+  "salary_annual": 274200.0,
+  "dedupe_key": "servicenow|senior machine learning engineer|santa clara ca",
+  "date_posted": "2027-01-01",
+  "first_seen_at": "2027-01-01T18:17:42Z",
+  "last_seen_at": "2027-01-01T18:17:42Z",
+  "sources": [
+   {
+    "platform": "Dice",
+    "url": "https://www.dice.com/job-detail/85fce49a-3c18-4a8a-ae25-18ac8980b758",
+    "seen_day": "2027-01-01"
+   }
+  ]
+ },
+ {
+  "id": 1386,
+  "title": "Senior Machine Learning Engineer - Machine Learning",
+  "company": "ServiceNow, Inc.",
+  "location": "Mountain View, California, USA",
+  "category": "AI/ML",
+  "is_remote": false,
+  "salary_min": 161300.0,
+  "salary_max": 274200.0,
+  "salary_interval": "yearly",
+  "salary_currency": "USD",
+  "salary_annual": 274200.0,
+  "dedupe_key": "servicenow|senior machine learning engineer machine learning|mountain view ca",
+  "date_posted": "2027-01-01",
+  "first_seen_at": "2027-01-01T18:17:42Z",
+  "last_seen_at": "2027-01-01T18:17:42Z",
+  "sources": [
+   {
+    "platform": "Dice",
+    "url": "https://www.dice.com/job-detail/72644449-b451-4133-9cdf-adafc1675292",
+    "seen_day": "2027-01-01"
+   }
+  ]
+ },
+ {
+  "id": 1387,
+  "title": "Senior Machine Learning Engineer, Agent Eval Platform",
+  "company": "ServiceNow, Inc.",
+  "location": "Santa Clara, California, USA",
+  "category": "AI/ML",
+  "is_remote": false,
+  "salary_min": 161300.0,
+  "salary_max": 274200.0,
+  "salary_interval": "yearly",
+  "salary_currency": "USD",
+  "salary_annual": 274200.0,
+  "dedupe_key": "servicenow|senior machine learning engineer agent eval platform|santa clara ca",
+  "date_posted": "2027-01-01",
+  "first_seen_at": "2027-01-01T18:17:42Z",
+  "last_seen_at": "2027-01-01T18:17:42Z",
+  "sources": [
+   {
+    "platform": "Dice",
+    "url": "https://www.dice.com/job-detail/bfc4c4d1-48ef-40fe-8b00-5f55202ab88c",
+    "seen_day": "2027-01-01"
+   }
+  ]
+ },
+ {
+  "id": 1388,
+  "title": "Principal Machine Learning Engineer - Machine Learning",
+  "company": "ServiceNow, Inc.",
+  "location": "Santa Clara, California, USA",
+  "category": "AI/ML",
+  "is_remote": false,
+  "salary_min": 268700.0,
+  "salary_max": 470400.0,
+  "salary_interval": "yearly",
+  "salary_currency": "USD",
+  "salary_annual": 470400.0,
+  "dedupe_key": "servicenow|principal machine learning engineer machine learning|santa clara ca",
+  "date_posted": "2027-01-01",
+  "first_seen_at": "2027-01-01T18:17:42Z",
+  "last_seen_at": "2027-01-01T18:17:42Z",
+  "sources": [
+   {
+    "platform": "Dice",
+    "url": "https://www.dice.com/job-detail/9dc7a5dd-d438-4c83-b121-46ee7a6f3908",
+    "seen_day": "2027-01-01"
+   }
+  ]
+ },
+ {
+  "id": 1389,
+  "title": "Principal Machine Learning Engineer - Machine Learning",
+  "company": "ServiceNow, Inc.",
+  "location": "Mountain View, California, USA",
+  "category": "AI/ML",
+  "is_remote": false,
+  "salary_min": 240100.0,
+  "salary_max": 420200.0,
+  "salary_interval": "yearly",
+  "salary_currency": "USD",
+  "salary_annual": 420200.0,
+  "dedupe_key": "servicenow|principal machine learning engineer machine learning|mountain view ca",
+  "date_posted": "2027-01-01",
+  "first_seen_at": "2027-01-01T18:17:42Z",
+  "last_seen_at": "2027-01-01T18:17:42Z",
+  "sources": [
+   {
+    "platform": "Dice",
+    "url": "https://www.dice.com/job-detail/71402cd7-a39b-4381-882c-35f50cb3e2f6",
+    "seen_day": "2027-01-01"
+   }
+  ]
+ },
+ {
+  "id": 1390,
+  "title": "Machine Learning Engineer, GAI Search Platform - Moveworks",
+  "company": "ServiceNow, Inc.",
+  "location": "Mountain View, California, USA",
+  "category": "AI/ML",
+  "is_remote": false,
+  "salary_min": 139700.0,
+  "salary_max": 216500.0,
+  "salary_interval": "yearly",
+  "salary_currency": "USD",
+  "salary_annual": 216500.0,
+  "dedupe_key": "servicenow|machine learning engineer gai search platform moveworks|mountain view ca",
+  "date_posted": "2027-01-01",
+  "first_seen_at": "2027-01-01T18:17:42Z",
+  "last_seen_at": "2027-01-01T18:17:42Z",
+  "sources": [
+   {
+    "platform": "Dice",
+    "url": "https://www.dice.com/job-detail/c8dbf9b8-eb4b-4b3d-a95c-0d825e8465f1",
+    "seen_day": "2027-01-01"
+   }
+  ]
+ },
+ {
+  "id": 1391,
+  "title": "Machine Learning Engineer 4",
+  "company": "Capital One",
+  "location": "New York, New York, USA",
+  "category": "AI/ML",
+  "is_remote": false,
+  "salary_min": null,
+  "salary_max": null,
+  "salary_interval": null,
+  "salary_currency": null,
+  "salary_annual": null,
+  "dedupe_key": "capital one|machine learning engineer 4|new york ny",
+  "date_posted": "2027-01-01",
+  "first_seen_at": "2027-01-01T18:17:42Z",
+  "last_seen_at": "2027-01-01T18:17:42Z",
+  "sources": [
+   {
+    "platform": "Dice",
+    "url": "https://www.dice.com/direct-apply/cdb3fb7b-f287-4a23-abfc-97d239d59b77",
+    "seen_day": "2027-01-01"
+   }
+  ]
+ },
+ {
+  "id": 1392,
+  "title": "Applied Researcher 4",
+  "company": "Capital One",
+  "location": "McLean, Virginia, USA",
+  "category": "AI/ML",
+  "is_remote": false,
+  "salary_min": null,
+  "salary_max": null,
+  "salary_interval": null,
+  "salary_currency": null,
+  "salary_annual": null,
+  "dedupe_key": "capital one|applied researcher 4|mclean va",
+  "date_posted": "2027-01-01",
+  "first_seen_at": "2027-01-01T18:17:42Z",
+  "last_seen_at": "2027-01-01T18:17:42Z",
+  "sources": [
+   {
+    "platform": "Dice",
+    "url": "https://www.dice.com/direct-apply/4e820287-07cc-4a08-bb2c-824985ac6c1d",
+    "seen_day": "2027-01-01"
+   }
+  ]
+ },
+ {
+  "id": 1393,
+  "title": "Applied Researcher 5",
+  "company": "Capital One",
+  "location": "McLean, Virginia, USA",
+  "category": "AI/ML",
+  "is_remote": false,
+  "salary_min": null,
+  "salary_max": null,
+  "salary_interval": null,
+  "salary_currency": null,
+  "salary_annual": null,
+  "dedupe_key": "capital one|applied researcher 5|mclean va",
+  "date_posted": "2027-01-01",
+  "first_seen_at": "2027-01-01T18:17:42Z",
+  "last_seen_at": "2027-01-01T18:17:42Z",
+  "sources": [
+   {
+    "platform": "Dice",
+    "url": "https://www.dice.com/direct-apply/92953946-7113-4b78-84bd-69cdf91ba94f",
+    "seen_day": "2027-01-01"
+   }
+  ]
+ },
+ {
+  "id": 1394,
+  "title": "Sr. Director, Applied Researcher",
+  "company": "Capital One",
+  "location": "New York, New York, USA",
+  "category": "AI/ML",
+  "is_remote": false,
+  "salary_min": null,
+  "salary_max": null,
+  "salary_interval": null,
+  "salary_currency": null,
+  "salary_annual": null,
+  "dedupe_key": "capital one|senior director applied researcher|new york ny",
+  "date_posted": "2027-01-01",
+  "first_seen_at": "2027-01-01T18:17:42Z",
+  "last_seen_at": "2027-01-01T18:17:42Z",
+  "sources": [
+   {
+    "platform": "Dice",
+    "url": "https://www.dice.com/direct-apply/61984a22-bb10-4a3e-b90a-cbf71f2732ff",
+    "seen_day": "2027-01-01"
+   }
+  ]
+ },
+ {
+  "id": 1395,
+  "title": "Senior Manager, Machine Learning Engineer (People Leader)",
+  "company": "Capital One",
+  "location": "New York, New York, USA",
+  "category": "AI/ML",
+  "is_remote": false,
+  "salary_min": null,
+  "salary_max": null,
+  "salary_interval": null,
+  "salary_currency": null,
+  "salary_annual": null,
+  "dedupe_key": "capital one|senior manager machine learning engineer people leader|new york ny",
+  "date_posted": "2027-01-01",
+  "first_seen_at": "2027-01-01T18:17:42Z",
+  "last_seen_at": "2027-01-01T18:17:42Z",
+  "sources": [
+   {
+    "platform": "Dice",
+    "url": "https://www.dice.com/direct-apply/4695f6bf-ed24-4eff-bc44-b1b161ebb85a",
+    "seen_day": "2027-01-01"
+   }
+  ]
+ },
+ {
+  "id": 1396,
+  "title": "Machine Learning Engineer 5 - Finance Tech",
+  "company": "Capital One",
+  "location": "New York, New York, USA",
+  "category": "AI/ML",
+  "is_remote": false,
+  "salary_min": null,
+  "salary_max": null,
+  "salary_interval": null,
+  "salary_currency": null,
+  "salary_annual": null,
+  "dedupe_key": "capital one|machine learning engineer 5 finance tech|new york ny",
+  "date_posted": "2027-01-01",
+  "first_seen_at": "2027-01-01T18:17:42Z",
+  "last_seen_at": "2027-01-01T18:17:42Z",
+  "sources": [
+   {
+    "platform": "Dice",
+    "url": "https://www.dice.com/direct-apply/9d16df33-d543-4c9f-8433-02c4d5b44f95",
+    "seen_day": "2027-01-01"
+   }
+  ]
+ },
+ {
+  "id": 1397,
+  "title": "Machine Learning Engineer 4 (Risk Tech)",
+  "company": "Capital One",
+  "location": "New York, New York, USA",
+  "category": "AI/ML",
+  "is_remote": false,
+  "salary_min": null,
+  "salary_max": null,
+  "salary_interval": null,
+  "salary_currency": null,
+  "salary_annual": null,
+  "dedupe_key": "capital one|machine learning engineer 4 risk tech|new york ny",
+  "date_posted": "2027-01-01",
+  "first_seen_at": "2027-01-01T18:17:42Z",
+  "last_seen_at": "2027-01-01T18:17:42Z",
+  "sources": [
+   {
+    "platform": "Dice",
+    "url": "https://www.dice.com/direct-apply/30a88991-4bd4-4a33-848a-a3667162dcc0",
+    "seen_day": "2027-01-01"
+   }
+  ]
+ }
+]

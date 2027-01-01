@@ -1987,7 +1987,7 @@
   "dedupe_key": "microsoft|principal software engineer|redmond wa",
   "date_posted": "2026-12-31",
   "first_seen_at": "2026-12-31T17:56:36Z",
-  "last_seen_at": "2026-12-31T17:56:36Z",
+  "last_seen_at": "2027-01-01T18:17:19Z",
   "sources": [
    {
     "platform": "Indeed",
@@ -2779,12 +2779,17 @@
   "dedupe_key": "freddie mac|senior python software engineer onsite|mclean va",
   "date_posted": "2026-12-30",
   "first_seen_at": "2026-12-31T17:56:36Z",
-  "last_seen_at": "2026-12-31T17:56:36Z",
+  "last_seen_at": "2027-01-01T18:17:42Z",
   "sources": [
    {
     "platform": "Indeed",
     "url": "https://www.indeed.com/viewjob?jk=83555fe03e56eed1",
     "seen_day": "2026-12-31"
+   },
+   {
+    "platform": "Dice",
+    "url": "https://www.dice.com/job-detail/1674cda7-3b72-4dd2-8f16-66e414582d7e",
+    "seen_day": "2027-01-01"
    }
   ]
  },
@@ -3187,7 +3192,7 @@
   "dedupe_key": "capital one|applied researcher 5 ai foundations llm core and agentic ai|new york ny",
   "date_posted": "2026-12-31",
   "first_seen_at": "2026-12-31T17:57:26Z",
-  "last_seen_at": "2026-12-31T17:57:26Z",
+  "last_seen_at": "2027-01-01T18:17:42Z",
   "sources": [
    {
     "platform": "Dice",
